@@ -8,7 +8,7 @@
       <span><h2>The steps below describe how to download and install the SAP Customer Data Cloud toolkit Chrome extension.</h2></span>
     </p>
     <p>
-      <span><h3>1.  Navigate to the releases page to download the latest release: <a href="https://github.tools.sap/sap/sap-customer-data-cloud-toolkit/releases">https://github.tools.sap/cx-servicesautomation/cdc-tools-chrome-extension/releases</h3></a>
+      <span><h3>1.  Navigate to the releases page to download the latest release: <a href="https://github.tools.sap/sap/sap-customer-data-cloud-toolkit/releases">https://github.tools.sap/SAP/sap-customer-data-cloud-toolkit/releases</h3></a>
       </span>
     </p>
     <p><h3>2. Expand the </h3><strong>
