@@ -22,15 +22,15 @@ Site deployer integration with Copy Configuration: Reduces the duration of the t
 ## Main Features Description
 It is a chrome extension for the SAP Customer Data Cloud console. The design language is the same used in the SAP Customer Data Cloud console, to decrease learning time and to facilitate the add-ons integration in the existing UI.
 
-Site Deployer : Easily create big and complex site structures with patterns based on existing best practices instead of creating sites one by one manually.
+### Site Deployer : Easily create big and complex site structures with patterns based on existing best practices instead of creating sites one by one manually.
 
-Copy Configuration Extended : The same functionality of "Copy Configuration" but with a "1 to many" approach, adding missing functionalities (copy Site Policies, Social Providers, E-mail Templates).
+### Copy Configuration Extended : The same functionality of "Copy Configuration" but with a "1 to many" approach, adding missing functionalities (copy Site Policies, Social Providers, E-mail Templates).
 
-Export / Import E-mail Templates : Export and import e-mail templates in bulk, reducing human error and increasing productivity
+### Export / Import E-mail Templates : Export and import e-mail templates in bulk, reducing human error and increasing productivity
 
-Export / Import SMS Templates : Export and import sms templates in bulk, reducing human error and increasing productivity
+### Export / Import SMS Templates : Export and import sms templates in bulk, reducing human error and increasing productivity
 
-Site deployer integration with Copy Configuration: Integration with “Copy Configuration Extended” using a “Main Template” to deploy sites with custom configurations.
+### Site deployer integration with Copy Configuration: Integration with “Copy Configuration Extended” using a “Main Template” to deploy sites with custom configurations.
 
 ## Solution Approach: Target Architecture
 
