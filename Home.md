@@ -37,6 +37,121 @@ Site deployer integration with Copy Configuration: Integration with “Copy Conf
 ![CDC Toolbox Architecture 3 drawio](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/92848022/186b34a7-255a-4981-b2c2-8c8e6d9e95bd)
 
 ## Project Deliverables – Site Deployer
-
+<table class="wrapped">
+  <colgroup>
+    <col/>
+    <col/>
+  </colgroup>
+  <tbody>
+    <tr>
+      <td>
+        <p>
+          <strong>Deliverable</strong>
+        </p>
+      </td>
+      <td>
+        <p>
+          <strong>Short Description</strong>
+        </p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <p>Prepare Architecture</p>
+      </td>
+      <td>
+        <p>Validate and prepare the proposed architecture</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <p>Development of back-end endpoint</p>
+      </td>
+      <td>
+        <p>Development of the endpoint used by the UI to create sites in bulk (<em>admin.deploySites</em>), extending the existing REST API of Gigya</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <p>Testing of back-end endpoint</p>
+      </td>
+      <td>
+        <p>Create unit tests to cover most of the code</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <p>Documentation of back-end</p>
+      </td>
+      <td>
+        <p>Documentation for developers to explain the front-end architecture including diagrams</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <p>Documentation of back-end for REST API users</p>
+      </td>
+      <td>
+        <p>Documentation to use the endpoint for example with Postman</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <p>Development of UX</p>
+      </td>
+      <td>
+        <p>Development of the chrome extension to inject UX features to the Gigya console</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <p>Testing of UX</p>
+      </td>
+      <td>
+        <p>Create unit tests and e2e tests to cover most of the code</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <p>Documentation of UX</p>
+      </td>
+      <td>
+        <p>Documentation to explain how to use the interface to the end user</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <p>Documentation front-end for developers</p>
+      </td>
+      <td>
+        <p>Documentation for developers to explain the front-end architecture including diagrams</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <p>Setup chrome extension distribution</p>
+      </td>
+      <td>
+        <p>Define the best mechanist do distribute the chrome extension in a secure way</p>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="1">Site deployer integration with Copy Configuration</td>
+      <td colspan="1">
+        <span class="TextRun SCXP25325214 BCX9" style="color: rgb(0,0,0);">
+          <span class="NormalTextRun SCXP25325214 BCX9">Integration with “Copy Configuration” using a “Main Template” to deploy sites with custom configurations.</span>
+        </span>
+        <span class="EOP SCXP25325214 BCX9" style="color: rgb(0,0,0);">​</span>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p>
+  <br/>
+</p>
+<p>In this project we should adapt as much as possible the Quality Framework : <ac:link>
+    <ri:page ri:content-title="C/4 Commerce Quality Framework" ri:space-key="Commerce"/>
+  </ac:link>
+</p>
 
 More info about SAP Customer Data Cloud: https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/2da86a02352940de9e0946bc7f1b4e53/4d83300f0ac949828f9604a8abb44065.html?locale=en-US&state=DRAFT
