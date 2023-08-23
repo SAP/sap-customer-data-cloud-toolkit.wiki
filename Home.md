@@ -149,9 +149,6 @@ Site deployer integration with Copy Configuration: Integration with “Copy Conf
 <p>
   <br/>
 </p>
-<p>In this project we should adapt as much as possible the Quality Framework : <ac:link>
-    <ri:page ri:content-title="C/4 Commerce Quality Framework" ri:space-key="Commerce"/>
-  </ac:link>
-</p>
+
 
 More info about SAP Customer Data Cloud: https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/2da86a02352940de9e0946bc7f1b4e53/4d83300f0ac949828f9604a8abb44065.html?locale=en-US&state=DRAFT
