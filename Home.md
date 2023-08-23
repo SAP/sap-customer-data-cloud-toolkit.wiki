@@ -33,8 +33,8 @@ Export / Import SMS Templates : Export and import sms templates in bulk, reducin
 Site deployer integration with Copy Configuration: Integration with “Copy Configuration Extended” using a “Main Template” to deploy sites with custom configurations.
 
 ## Solution Approach: Target Architecture
-Architecture Diagram v3
 
+![CDC Toolbox Architecture 3 drawio](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/92848022/186b34a7-255a-4981-b2c2-8c8e6d9e95bd)
 
 ## Project Deliverables – Site Deployer
 
