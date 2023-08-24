@@ -567,9 +567,11 @@
 <p>Select the option <strong>Microsoft Exchange</strong> and fill your <strong>SAP e-mail address</strong>.</p>
 <p>After configured, the email window will be something like this:</p>
 <p>
-  <ac:image ac:height="250">
-    <ri:attachment ri:filename="image2023-4-12_18-23-24.png"/>
-  </ac:image>
+
+   
+![image2023-4-12_18-23-24](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/92848022/5bee129c-470e-4d34-bb2c-898d07291c95)
+
+
 </p>
 <p>Just fill with the name of the project you are working on and hit send.</p>
 <p class="auto-cursor-target">
