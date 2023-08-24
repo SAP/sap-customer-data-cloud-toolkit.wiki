@@ -559,7 +559,10 @@
 <h2>Usage Tracker</h2>
 <p>After a successful use of the tool, you are prompt to send a tracking e-mail to measure usage so that we can continue to improve this project.</p>
 <p>If you don't have a default e-mail client application configured, this popup will appear:</p>
-![image-2023-5-22_11-54-51](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/92848022/ca4c23dd-3aa0-4944-8a5c-3c2d61f4aab6)
+      <ac:image ac:height="250" ac:thumbnail="true">
+
+![image-2023-5-22_11-54-51](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/92848022/9153443d-38e8-4cc5-9b0a-f90161e498ca)
+      </ac:image>
 
 
 
