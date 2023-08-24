@@ -547,9 +547,7 @@
     <p><h3>3. Please set your SAP Customer Data Cloud user credentials</h3></p>
     <p>
       <ac:image ac:height="250" ac:thumbnail="true">
-       
-![filledCredentials](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/92848022/c9bec690-65df-4d0b-8ae3-7a1af48a8f21)
-
+        <ri:attachment ri:filename="filledCredentials.png"/>
       </ac:image>
     </p>
     <p><h3>4. You can now use SAP Customer Data Cloud  toolkit</h3></p>
