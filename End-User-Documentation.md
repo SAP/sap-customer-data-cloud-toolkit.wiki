@@ -15,11 +15,9 @@
         <code>Assets></code>
       </strong> and click <strong>sap-customer-data-cloud-toolkit<span class="s1">-&lt;version&gt;.zip</span>
       </strong> to download the file</p>
-    <p>
       
 ![release](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/92848022/6e7f724a-d6be-4e86-9dc8-f2e4f596f02c)
 
-    </p>
     <p>
       <br/>
     </p>
