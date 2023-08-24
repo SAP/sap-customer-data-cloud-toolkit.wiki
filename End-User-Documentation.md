@@ -560,9 +560,7 @@
 <p>After a successful use of the tool, you are prompt to send a tracking e-mail to measure usage so that we can continue to improve this project.</p>
 <p>If you don't have a default e-mail client application configured, this popup will appear:</p>
 <p>
-  <ac:image ac:height="250">
-    <ri:attachment ri:filename="image-2023-5-22_11-54-51.png"/>
-  </ac:image>
+![image-2023-5-22_11-54-51](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/92848022/a7400e89-a1c4-4e58-a66e-db21b4cedf5e)
 </p>
 <p>Select the option <strong>Microsoft Exchange</strong> and fill your <strong>SAP e-mail address</strong>.</p>
 <p>After configured, the email window will be something like this:</p>
