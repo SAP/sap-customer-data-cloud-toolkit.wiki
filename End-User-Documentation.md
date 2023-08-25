@@ -8,13 +8,13 @@
       <span><h2>The steps below describe how to download and install the SAP Customer Data Cloud toolkit Chrome extension.</h2></span>
     </p>
     <p>
-      <span><h3>1.  Navigate to the releases page to download the latest release: <a href="https://github.tools.sap/sap/sap-customer-data-cloud-toolkit/releases">https://github.tools.sap/SAP/sap-customer-data-cloud-toolkit/releases</h3></a>
+      <span><h3>1.  Navigate to the releases page to download the latest release: <a href="https://github.tools.sap/sap/sap-customer-data-cloud-toolkit/releases">https://github.tools.sap/SAP/sap-customer-data-cloud-toolkit/releases</h3></a> 
       </span>
     </p>
-    <p><h3>2. Expand the </h3><strong>
+    <p><h3>2. Expand the <strong>
         <code>Assets></code>
       </strong> and click <strong>sap-customer-data-cloud-toolkit<span class="s1">-&lt;version&gt;.zip</span>
-      </strong> to download the file</p>
+      </strong> to download the file</p></h3>
     <p>
       <ac:image ac:width="741">
         <ri:attachment ri:filename="release.png"/>
@@ -23,15 +23,10 @@
     <p>
       <br/>
     </p>
-    <p><h3>3. Unzip the <strong>sap-customer-data-cloud-toolkit</h3></strong>
-      <strong>
-        <span class="s1">-&lt;version&gt;.zip</span>
-      </strong> file</p>
+    <p><h3>3. Unzip the <strong>sap-customer-data-cloud-toolkit-&lt;version&gt;.zip file</h3></strong></p>
     <p><h3>4. Navigate to Google Chrome extensions (<a href="chrome://extensions/">chrome://extensions/</a>)</h3></p>
     <p>
-      <span><h3>5. Enable the </h3><strong>
-          <code>Developer mode</code>
-        </strong> by clicking the switch in the top right of the window</span>
+     <h3>5. Enable the <code>Developer mode</code> by clicking the switch in the top right of the window     </h3>  
     </p>
     <p>
       <span>
@@ -52,24 +47,8 @@
         <ri:attachment ri:filename="Screenshot 2022-11-18 at 11.27.35.png"/>
       </ac:image>
     </p>
-    <p><h3>8. Go to the<span></h3> </span>
-      <code>the</code>
-      <span> </span>directory where you unziped the <strong>sap-customer-data-cloud-toolkit-&lt;version&gt;.</strong>
-      <strong>
-        <code>zip</code>
-      </strong> file in the step 3 and select the<span> </span>
-      <strong>
-        <code>build</code>
-      </strong>
-      <span> </span>directory to load the extension</p>
-    <p>
-      <ac:image ac:height="400">
-        <ri:attachment ri:filename="Screenshot 2022-11-18 at 11.30.35.png"/>
-      </ac:image>
-    </p>
-    <p><h3>9. Navigate to<span> </h3> </span>
-      <a href="https://console.gigya.com/" rel="nofollow" style="text-decoration: none;">https://console.gigya.com/</a>
-      <span> and login, then check if the SAP Customer Data Cloud toolkit Chrome extension was loaded successfully</span>
+    <p><h3>8. Go to the <code>the</code> <strong>sap-customer-data-cloud-toolkit-&lt;version&gt;</strong> <code>zip</code> file in the step 3 and select the <strong><code>build</code></strong> directory to load the extension</h3>
+    <p><h3>9. Navigate to <a href="https://console.gigya.com/" rel="nofollow" style="text-decoration: none;">https://console.gigya.com/</a> and login, then check if the SAP Customer Data Cloud toolkit Chrome extension was loaded successfully </h3> 
     </p>
     <p>
       <ac:image ac:height="250" ac:thumbnail="true">
@@ -85,24 +64,23 @@
   <br/>
 </p>
 <ac:structured-macro ac:macro-id="aadce6a0-0a6a-48ec-a9b7-6d0800f1489d" ac:name="expand" ac:schema-version="1">
-  <ac:parameter ac:name="title">Site Deployer</ac:parameter>
+  <ac:parameter ac:name="title"><h1>Site Deployer</h1></ac:parameter>
   <ac:rich-text-body>
     <p><h2>The Site Deployer functionality can be used to create sites in bulk and also generate site structures based on best practices.</h2></p>
-    <p><h3>1. Open the </h3><span>
-        <strong>
+    <p><h3>1. Open the <strong>
           <code>Site Deployer</code>
-        </strong>
-      </span> tab on the main menu</p>
+        </strong>  tab on the main menu </h3></p>
     <p>
       <ac:image ac:height="250" ac:thumbnail="true">
         <ri:attachment ri:filename="Screenshot 2022-11-18 at 11.00.14.png"/>
       </ac:image>
     </p>
-    <p><h3>2. Specify the site domain, choose the data centers, select the site structure you want to generate and click on </h3><span>
+    <p><h3>2. Specify the site domain, choose the data centers, select the site structure you want to generate and click on <span>
         <strong>
           <code>Create Structure</code>
         </strong>
       </span>
+</h3>
     </p>
     <p>
       <ac:image ac:height="250">
@@ -115,7 +93,7 @@
         <ri:attachment ri:filename="Screenshot 2023-04-14 at 15.31.12.png"/>
       </ac:image>
     </p>
-    <p><h3>4. You can also add parent and child sites manually by clicking </h3> <span>
+    <p><h3>4. You can also add parent and child sites manually by clicking  <span>
         <strong>
           <code>Add Parent Site</code>
         </strong>
@@ -127,7 +105,7 @@
         <strong>
           <code>...</code>
         </strong>
-      </span> popover menu.</p>
+      </span> popover menu.</p></h3>
     <p>
       <ac:image ac:width="776">
         <ri:attachment ri:filename="Screenshot 2023-04-14 at 15.32.51.png"/>
@@ -175,7 +153,7 @@
     <p>
       <br/>
     </p>
-    <p><h3>6. After you're happy with the structure, click on </h3><span>
+    <p><h3>6. After you're happy with the structure, click on <span>
         <strong>
           <code>Save</code>
         </strong>
@@ -183,7 +161,7 @@
         <strong>
           <code>Cancel</code>
         </strong>
-      </span> to clear the preview table</p>
+      </span> to clear the preview table</p></h3>
     <p>
       <ac:image ac:width="776">
         <ri:attachment ri:filename="Screenshot 2022-11-18 at 10.57.50.png"/>
@@ -219,7 +197,7 @@
   <br/>
 </p>
 <ac:structured-macro ac:macro-id="e0eb1665-be9e-4a4a-a191-31ca6d47bf95" ac:name="expand" ac:schema-version="1">
-  <ac:parameter ac:name="title">Email Templates</ac:parameter>
+ <ac:parameter ac:name="title"><h1>Email Templates</h1></ac:parameter>
   <ac:rich-text-body>
     <p><h2>The Email Templates functionality can be used to import and export custom email templates.</h2></p>
     <ol>
@@ -237,7 +215,7 @@
     </ol>
     <p>     </p>
     <p>
-      <em> <h3>      4. To import a new email template click on the button </h3><strong>
+      <em> <h3> 4. To import a new email template click on the button </h3><strong>
           <code>Import All</code>
         </strong>
       </em>
@@ -339,7 +317,7 @@
         <ri:attachment ri:filename="image2023-1-19_15-54-7.png"/>
       </ac:image>
     </p>
-    <p>   <h3>    5.After you choose the zip file you can click on the <strong>Import </strong>button to continue </ h3></p>
+    <p>   <h3>    5.After you choose the zip file you can click on the <strong>Import </strong>button to continue </h3></p>
     <p>    <ac:image ac:height="204">
         <ri:attachment ri:filename="image2023-1-19_16-27-24.png"/>
       </ac:image>
