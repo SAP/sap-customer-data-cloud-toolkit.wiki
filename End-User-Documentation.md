@@ -15,11 +15,10 @@
         <code>Assets></code>
       </strong> and click <strong>sap-customer-data-cloud-toolkit<span class="s1">-&lt;version&gt;.zip</span>
       </strong> to download the file</p></h3>
-    <p>
-      <ac:image ac:width="741">
-        <ri:attachment ri:filename="release.png"/>
-      </ac:image>
-    </p>
+<span>
+
+![release](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/47e7d8af-66e3-4321-991f-c7f024463962)
+      </span>
     <p>
       <br/>
     </p>
@@ -27,36 +26,33 @@
     <p><h3>4. Navigate to Google Chrome extensions (<a href="chrome://extensions/">chrome://extensions/</a>)</h3></p>
     <p>
      <h3>5. Enable the <code>Developer mode</code> by clicking the switch in the top right of the window     </h3>  
-    </p>
-    <p>
-      <span>
-        <ac:image ac:thumbnail="true" ac:width="200">
-          <ri:attachment ri:filename="Screenshot 2022-11-18 at 11.26.32.png"/>
-        </ac:image>
+<span>
+
+![developer_mode](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/34c5f861-6be6-4757-8ebc-fd9e5fdf2272)
       </span>
     </p>
     <p><h3>6. If you are already using the SAP Customer Data Cloud toolkit chrome extension then click the "Remove" button; otherwise ignore this step.</h3></p>
-    <p>
-      <ac:image ac:height="218">
-        <ri:attachment ri:filename="chromeExtension.png"/>
-      </ac:image>
-    </p>
+<span>
+
+![chromeExtension](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/1628afc1-2541-48fe-a384-5c58cdd8bec0)
+      </span>
     <p><h3>7. Click the "Load unpacked" button in top left of the window<🪟 /h3></p>
-    <p>
-      <ac:image ac:height="150">
-        <ri:attachment ri:filename="Screenshot 2022-11-18 at 11.27.35.png"/>
-      </ac:image>
-    </p>
+<span>
+
+![ExtensionsLoadUnpacked](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/af32db6f-6096-45ed-b25d-03794d856edd)
+      </span>
     <p><h3>8. Go to the <code>the</code> <strong>sap-customer-data-cloud-toolkit-&lt;version&gt;</strong> <code>zip</code> file in the step 3 and select the <strong><code>build</code></strong> directory to load the extension</h3>
+<span>
+
+![buildDirectory](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/91091c40-cc8d-49ab-8cdb-57b4d5225e2b)
+      </span>
     <p><h3>9. Navigate to <a href="https://console.gigya.com/" rel="nofollow" style="text-decoration: none;">https://console.gigya.com/</a> and login, then check if the SAP Customer Data Cloud toolkit Chrome extension was loaded successfully </h3> 
     </p>
-    <p>
-      <ac:image ac:height="250" ac:thumbnail="true">
-        <ri:attachment ri:filename="newVersion.png"/>
-      </ac:image>
-    </p>
-  </ac:rich-text-body>
-</ac:structured-macro>
+<span>
+
+
+![newVersion](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/21b04cf8-9a49-41fa-a248-b4e6aa97a9bb)
+      </span>
 <p class="auto-cursor-target">
   <br/>
 </p>
@@ -71,9 +67,10 @@
           <code>Site Deployer</code>
         </strong>  tab on the main menu </h3></p>
     <p>
-      <ac:image ac:height="250" ac:thumbnail="true">
-        <ri:attachment ri:filename="Screenshot 2022-11-18 at 11.00.14.png"/>
-      </ac:image>
+<span>
+
+![siteDeployer](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/05f0b482-e7f3-4e68-bea1-5504b645b3c7)
+      </span>
     </p>
     <p><h3>2. Specify the site domain, choose the data centers, select the site structure you want to generate and click on <span>
         <strong>
@@ -81,18 +78,16 @@
         </strong>
       </span>
 </h3>
-    </p>
-    <p>
-      <ac:image ac:height="250">
-        <ri:attachment ri:filename="Screenshot 2022-11-18 at 10.55.44.png"/>
-      </ac:image>
+<span>
+
+![siteStructures](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/72ebc3da-b5c5-481c-ae73-4996695e565a)
+      </span>
     </p>
     <p><h3>3. You can personalize the sites that will be created on the preview table </h3> </p>
-    <p>
-      <ac:image ac:width="776">
-        <ri:attachment ri:filename="Screenshot 2023-04-14 at 15.31.12.png"/>
-      </ac:image>
-    </p>
+<span>
+
+![SiteTable](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/c21f968c-88e4-4e01-988a-f4e775e80d78)
+      </span>
     <p><h3>4. You can also add parent and child sites manually by clicking  <span>
         <strong>
           <code>Add Parent Site</code>
@@ -106,50 +101,43 @@
           <code>...</code>
         </strong>
       </span> popover menu.</p></h3>
-    <p>
-      <ac:image ac:width="776">
-        <ri:attachment ri:filename="Screenshot 2023-04-14 at 15.32.51.png"/>
-      </ac:image>
-    </p>
+<span>
+
+![createChildAndParent](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/fee5871c-7013-4557-bfeb-df181d46b072)
+      </span>
     <p><h3>5. You can choose configurations from a source site to be copied to the new site </h3> </p>
-    <p>
-      <ac:image ac:width="776">
-        <ri:attachment ri:filename="Screenshot 2023-04-14 at 15.33.37.png"/>
-      </ac:image>
-    </p>
+<span>
+
+![copyConfigurationSiteDeployer](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/2448fdcb-4416-4312-b410-f57f79957301)
+      </span>
     <p>5.1 By clicking on Add button the Copy Configuration Dialog is displayed. There, you can select the source site from where you want to copy configurations to the new site</p>
-    <p>
-      <ac:image ac:width="776">
-        <ri:attachment ri:filename="Screenshot 2023-04-14 at 15.35.53.png"/>
-      </ac:image>
-    </p>
+<span>
+
+![sourceSiteCopyConfiguration](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/aa9f2592-8526-4b78-abd2-649edf7a0e4f)
+      </span>
     <p>5.2 After selecting a source site, you can choose which configurations you want to copy to the new Site. Once you are done, press the Save button. If you press the Cancel button, the dialog is closed</p>
-    <p>
-      <ac:image>
-        <ri:attachment ri:filename="image-2023-5-31_9-0-58.png"/>
-      </ac:image>
-    </p>
+<span>
+
+![SelectConfiguration](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/10429723-7376-4b14-87e7-75435f019099)
+      </span>
     <p>5.4. When copying the dataflows configuration, to attribute a value to the variables for the dataflow you will need to click on the gear icon that's after the dataflow name.  </p>
-    <p>
-      <ac:image ac:height="235">
-        <ri:attachment ri:filename="image-2023-5-31_9-11-59.png"/>
-      </ac:image>
-    </p>
+<span>
+
+![copyingDataflows](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/e011af0a-3c56-457c-b43d-4ab0ba90f4ab)
+      </span>
     <p>5.5. When you are happy with the name, you can press the Save button.</p>
-    <p>
-      <ac:image ac:height="400">
-        <ri:attachment ri:filename="image-2023-5-31_9-19-26.png"/>
-      </ac:image>
-    </p>
+<span>
+
+![DataflowVariables](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/df732e49-4e4d-4c03-857e-613daf181179)
+      </span>
     <p>
       <br/>
     </p>
     <p>5.6 If a configuration was set to be copied to the new site, you can edit it or remove it by pressing one of the corresponding buttons</p>
-    <p>
-      <ac:image ac:width="776">
-        <ri:attachment ri:filename="Screenshot 2023-04-14 at 15.37.07.png"/>
-      </ac:image>
-    </p>
+<span>
+
+![CopyConfigurationEditAndDeleteButtons](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/a2011f27-5932-415f-91d5-775299b60323)
+      </span>
     <p>
       <br/>
     </p>
@@ -162,37 +150,30 @@
           <code>Cancel</code>
         </strong>
       </span> to clear the preview table</p></h3>
-    <p>
-      <ac:image ac:width="776">
-        <ri:attachment ri:filename="Screenshot 2022-11-18 at 10.57.50.png"/>
-      </ac:image>
-    </p>
+<span>
+
+![SaveButton](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/2a229f38-6263-48c9-894b-63f17514f9d4)
+      </span>
     <p><h3>7. If there is any error, you will receive an error message</h3></p>
-    <p>
-      <ac:image ac:width="776">
-        <ri:attachment ri:filename="Screenshot 2022-11-18 at 11.02.58.png"/>
-      </ac:image>
-    </p>
+<span>
+
+![Error_USERKEY_Not_Found](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/dc88fdf4-af79-4ab1-92fa-50850ece4aae)
+      </span>
     <p>7.1. To see more details, just click the error message</p>
-    <p>
-      <ac:image ac:width="776">
-        <ri:attachment ri:filename="Screenshot 2022-11-18 at 11.03.16.png"/>
-      </ac:image>
-    </p>
+<span>
+
+![ERROR_DETAILS](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/2365a828-5cff-4dae-9e47-37ede7ecda10)
+      </span>
     <p><h3>8. If all sites were created successfully, a success message will appear</h3></p>
-    <p>
-      <ac:image ac:height="150">
-        <ri:attachment ri:filename="Screenshot 2022-11-18 at 11.04.27.png"/>
-      </ac:image>
-    </p>
+<span>
+
+![Success_Message_SiteDeployer](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/feb1cc26-6d58-42b9-9f7a-427a7c48e793)
+      </span>
     <p><h3>9. If all sites were created successfully, but an error occurred while copying the site configurations, you will receive a success message followed by the error message</h3></p>
-    <p>
-      <ac:image ac:width="776">
-        <ri:attachment ri:filename="Screenshot 2023-04-14 at 16.05.57.png"/>
-      </ac:image>
-    </p>
-  </ac:rich-text-body>
-</ac:structured-macro>
+<span>
+
+![Site_Were_created_sucessfully_with_warning](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/4f104ba0-3627-4ac1-ad05-e0ee59fdded2)
+      </span>
 <p class="auto-cursor-target">
   <br/>
 </p>
@@ -200,15 +181,19 @@
  <ac:parameter ac:name="title"><h1>Email Templates</h1></ac:parameter>
   <ac:rich-text-body>
     <p><h2>The Email Templates functionality can be used to import and export custom email templates.</h2></p>
+<span>
+
+![EmailTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/64c4a9aa-82b4-4aa6-b31f-e18aae6d2422)
+      </span>
     <ol>
-      <li>Open the <em>Email Templates tab on the main menu</em>   <ac:image ac:height="250" ac:thumbnail="true">
-          <ri:attachment ri:filename="image2023-1-19_10-59-4.png"/>
-        </ac:image>
+      <li>Open the <em>Email Templates tab on the main menu</em>
       </li>
+<span>
+
+![EmailTemplates_TabMenu](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/58b77731-025d-41ba-bacd-97f771852272)
+      </span>
       <li>
-        <em>You can choose to export the templates that are already implemented or you can import new email templates   <ac:image ac:height="250">
-            <ri:attachment ri:filename="image2023-1-19_16-38-18.png"/>
-          </ac:image>
+        <em>You can choose to export the templates that are already implemented or you can import new email templates
         </em>
       </li>
       <li>If you choose to export the email templates the current email templates folder <em>cdc-toolkit-email-templates.zip </em>will be downloaded</li>
@@ -219,25 +204,24 @@
           <code>Import All</code>
         </strong>
       </em>
-    </p>      <ac:image ac:thumbnail="true" ac:width="200">
-      <ri:attachment ri:filename="image2023-1-19_15-29-36.png"/>
-    </ac:image>
-    <p>
+<span>
+
+![Import_button](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/0d07445f-3be5-4ec3-86f6-1268adb1c4f6)
+      </span>
+<span>
+
+![ImportEmailTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/7f7c24e5-dcd2-4f29-85fa-cec24d46521e)
+      </span>
+<p>
       <br/>
     </p>
-    <p>     <ac:image ac:height="204">
-        <ri:attachment ri:filename="image2023-1-19_12-2-6.png"/>
-      </ac:image>
-    </p>
     <p> <h3>      5. Choose the zip file that you want to import and click on the <strong>Import</strong> button</p></h3>
-    <p>     <ac:image ac:height="204">
-        <ri:attachment ri:filename="image2023-1-19_12-3-19.png"/>
-      </ac:image>
-    </p>
+<span>
+
+![ImportEmailTemplates_FromExistingSite](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/98c32f72-e87e-4003-a8af-dd84e2e3401c)
+      </span>
     <p>
-      <br/>          <ac:image ac:height="202">
-        <ri:attachment ri:filename="image2023-1-19_14-40-14.png"/>
-      </ac:image>
+      <br/>
     </p>
     <p>
       <br/>
@@ -245,38 +229,32 @@
     <p>
       <em> <h3>      6. If there is any error with the html files you will receive an error, but you can still continue with the import, to continue click on the <strong>Continue </strong>button </h3></em>
     </p>
+<span>
+
+![Error_importing_email_templates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/6250c461-a787-418c-b84e-4aa017f655a3)
+      </span>
     <p>
       <br/>
     </p>
     <p>
-      <em>     <ac:image ac:height="150">
-          <ri:attachment ri:filename="image2023-1-19_15-6-29.png"/>
-        </ac:image>
-      </em>
-    </p>
-    <p>
       <em>       6.1. To see more details, just click on the error message </em>
     </p>
-    <p>
-      <em>    <ac:image ac:height="250">
-          <ri:attachment ri:filename="image2023-1-19_15-7-11.png"/>
-        </ac:image>
-      </em>
-    </p>
+<span>
+
+![Error_details_email_templates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/4adde494-1378-459c-bff3-13692e8064c2)
+      </span>
     <p>
       <em>       6.2. If there's an error with the other files there will appear an error message that will not let you continue with the import </em>
     </p>
-    <p>
-      <em>    <ac:image ac:height="178">
-          <ri:attachment ri:filename="image2023-1-19_15-15-32.png"/>
-        </ac:image>
-      </em>
-    </p>
+ <span>
+
+![EmailTemplates_wereNotImported](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/5d7b998f-9eeb-4c75-ab32-7e2445857838)
+      </span>
     <p> <h3>      7. If all email templates are imported successfully, a success message will appear</h3></p>
-    <p>    <ac:image ac:height="143">
-        <ri:attachment ri:filename="image2023-1-19_15-11-15.png"/>
-      </ac:image>
-    </p>
+ <span>
+
+![EmailTemplatesWereImportedSuccessfully](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/ea7452cd-6dcf-4b63-998a-f86b0ccd1e24)
+      </span>
     <p>
       <br/>
     </p>
@@ -287,8 +265,6 @@
     <p>
       <br/>
     </p>
-  </ac:rich-text-body>
-</ac:structured-macro>
 <p class="auto-cursor-target">
   <br/>
 </p>
@@ -302,49 +278,44 @@
     <ol>
       <li><h3>Open the <strong>SMS Templates</strong> tab on the main menu</h3></li>
     </ol>
-    <p>    <ac:image ac:height="250" ac:thumbnail="true">
-        <ri:attachment ri:filename="image2023-1-19_15-25-45.png"/>
-      </ac:image>
-    </p>
+    <span>
+
+![SMSTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/34254bd2-a870-4943-b24a-7f1199e07ae8)
+      </span>
     <p><h3>       2. Here you can choose to export the templates that are already in use by clicking on the <strong>Export All </strong>button or you can import a new set of sms templates by clicking on the <strong>Import All </strong>button </h3></p>
-    <p>           <ac:image ac:height="250">
-        <ri:attachment ri:filename="image2023-1-19_15-48-23.png"/>
-      </ac:image>
-    </p>
+      <span>
+
+![SMS_Export_Import_Button](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/04369b96-7347-460a-8a83-a9a2611d92bb)
+      </span>
     <p> <h3>      3. If you choose to click on the <strong>Export All </strong>button the <em>cdc-toolkit-sms-templates.zip </em>file will be downloaded </h3> </p>
     <p>   <h3>    4. If you choose to click on the <strong>Import All </strong>button the <em>Import SMS templates window </em>will open up and you need to choose the zip file that you want to import </h3> </p>
-    <p>    <ac:image ac:height="203">
-        <ri:attachment ri:filename="image2023-1-19_15-54-7.png"/>
-      </ac:image>
-    </p>
-    <p>   <h3>    5.After you choose the zip file you can click on the <strong>Import </strong>button to continue </h3></p>
-    <p>    <ac:image ac:height="204">
-        <ri:attachment ri:filename="image2023-1-19_16-27-24.png"/>
-      </ac:image>
-    </p>
-    <p>  <h3>     6. If there's an error with your import file, an error message will appear </h3> </p>
-    <p>    <ac:image ac:height="176">
-        <ri:attachment ri:filename="image2023-1-19_16-32-44.png"/>
-      </ac:image>
-    </p>
-    <p>       6.1. <span style="color: rgb(0,0,0);">To see more details, just click on the error message</span>
-    </p>
-    <p>
-      <span style="color: rgb(0,0,0);">    <ac:image ac:height="250">
-          <ri:attachment ri:filename="image2023-1-19_16-34-26.png"/>
-        </ac:image>
+    <span>
+
+![Import_SMS_Templates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/027f5b84-1366-4776-b2b0-635dcb705923)
       </span>
-    </p>
-    <p>
+    <p>   <h3>    5.After you choose the zip file you can click on the <strong>Import </strong>button to continue </h3></p>
+    <span>
+
+![Import_Existing_SMS_templates_](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/811a2501-1729-4c31-b505-42f7a2320249)
+      </span>
+    <p>  <h3>     6. If there's an error with your import file, an error message will appear </h3> </p>
+    <span>
+
+![ERROR_SMS_Templates_were_not_imported](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/5734fff5-fc56-4866-8a19-33274504c1b0)
+      </span>
+    <p>       6.1. <span style="color: rgb(0,0,0);">To see more details, just click on the error message</span>
+    <span>
+
+![SMS_TEMPLATES_ERROR_DETAILS](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/c757d0ae-20e6-411e-97e3-376c930730b8)
+      </span>
       <br/>
     </p>
     <p> <h3>      7. <span style="color: rgb(0,0,0);">If the SMS templates are imported successfully, a success message will appear</span>
-    </h3> </p>
-    <p>    <ac:image ac:height="143">
-        <ri:attachment ri:filename="image2023-1-19_16-27-59.png"/>
-      </ac:image>
-    </p>
-    <p>
+    </h3> 
+    <span>
+
+![SMS_SUCCESS_MESSAGE](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/fa0f4d86-6ad8-4171-8e3e-4ba14f4acfa0)
+      </span>
       <br/>
     </p>
     <p>
@@ -356,8 +327,6 @@
     <p>
       <br/>
     </p>
-  </ac:rich-text-body>
-</ac:structured-macro>
 <p class="auto-cursor-target">
   <br/>
 </p>
@@ -368,66 +337,51 @@
     <ol>
       <li><h/3>Open the Copy Configuration Extended tab in the main menu</h3></li>
     </ol>
-    <p>
-      <ac:image ac:width="230">
-        <ri:attachment ri:filename="Screenshot 2023-04-14 at 16.33.05.png"/>
-      </ac:image>
-    </p>
+  <span>
+
+![CopyConfigurationExtended](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/9d896b0f-316f-4739-90ed-c91934ac4e7d)
+      </span>
     <p><h3>2. You can choose multiple target to sites to copy the configurations. A list of the available target sites is present as suggestions that allow auto complete on input</h3></p>
-    <p>
-      <ac:image ac:width="776">
-        <ri:attachment ri:filename="Screenshot 2023-04-14 at 16.38.23.png"/>
-      </ac:image>
-    </p>
+  <span>
+
+![CopyConfigurationExtended_SelectTargetSites](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/f9ee3c3e-abe2-4e93-be7b-ef1500e6d1a4)
+      </span>
     <p><h3>3. You are not allowed to choose the current site as a target site, or to choose the same target site more than once. If you try, an error message is presented</h3></p>
-    <p>
-      <ac:image ac:width="500">
-        <ri:attachment ri:filename="Screenshot 2023-04-14 at 16.41.37.png"/>
-      </ac:image>
-    </p>
-    <p>
-      <ac:image ac:width="502">
-        <ri:attachment ri:filename="Screenshot 2023-04-14 at 16.41.56.png"/>
-      </ac:image>
-    </p>
+  <span>
+
+![Error_CopyConfiguration](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/302cf5c0-8e08-4093-9302-a3a1857fc664)
+      </span>
     <p><h3>4. You can select which configurations you want to copy. When all target sites and configurations are set, you can press the Save button </h3> </p>
-    <p>
-      <ac:image ac:width="776">
-        <ri:attachment ri:filename="Screenshot 2023-04-14 at 16.39.00.png"/>
-      </ac:image>
-    </p>
+  <span>
+
+![SelectConfigurations](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/2b4d6d4b-2af1-4aac-b6b9-b79b9dd28cc8)
+      </span>
     <p><h3> 6. To copy the dataflows you can just select the Dataflow checkbox, and if you need to attribute a value to the variables for the dataflow you will need to click on the gear icon after the dataflow name. </h3> </p>
-    <p>
-      <ac:image ac:height="400">
-        <ri:attachment ri:filename="image-2023-5-30_17-47-9.png"/>
-      </ac:image>
-    </p>
+    <span>
+
+![CopyConfiguration_SelectDataflows](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/4cfaa90d-10c7-4386-ba4d-bb91ab7ce9cb)
+      </span>
     <p><h3> 7.After clicking on the gear icon the user will need to insert the name of the variables on the textboxes. When all inputs are written, you can press the Save button. </h3> </p>
-    <p>
-      <ac:image ac:height="250">
-        <ri:attachment ri:filename="image-2023-5-30_17-52-48.png"/>
-      </ac:image>
-    </p>
+    <span>
+
+![CopyConfiguration_InputDataflowVariables](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/49f4346f-bcbf-4aef-adab-8b5425b18786)
+      </span>
     <p><h3> 5. If all configurations are copied without errors, a success message is presented </h3> </p>
-    <p>
-      <ac:image ac:width="400">
-        <ri:attachment ri:filename="Screenshot 2023-04-14 at 16.39.33.png"/>
-      </ac:image>
-    </p>
+    <span>
+
+![CopyConfiguration_SuccessMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/8add5ee2-0990-4e18-b33a-0ae30a9bd1df)
+      </span>
     <p><h3>6. If an error occurs, an error message is presented and also associated to the corresponding configuration and target site </h3> </p>
+  <span>
+
+![CopyConfiguration_ErrorMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/d5de357c-f264-4103-b91b-ad54fc7a62ee)
+      </span>
     <p>
-      <ac:image ac:width="776">
-        <ri:attachment ri:filename="Screenshot 2023-04-14 at 17.07.52.png"/>
-      </ac:image>
+      <br/>
     </p>
     <p>
       <br/>
     </p>
-    <p>
-      <br/>
-    </p>
-  </ac:rich-text-body>
-</ac:structured-macro>
 <p class="auto-cursor-target">
   <br/>
 </p>
@@ -442,20 +396,21 @@
       <li><h3>If you notice a red exclamation point above the <em>Customer Data Cloud toolkit </em>that means that there's a new version and you should upgrade your extension, to do that click on the link that says <em>Download SAP Customer Data Cloud toolkit</h3></em>
       </li>
     </ol>
-    <p>        <ac:image ac:height="250" ac:thumbnail="true">
-        <ri:attachment ri:filename="MicrosoftTeams-image.png"/>
-      </ac:image>
-    </p>
+   <span>
+
+![UpgradeChromeExtension_RedExclamation](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/56ca66d5-66f2-4447-bce9-88e22be7532c)
+      </span>
     <p>    <h3>    2.That will take you to the github page that contains the newer version and you just have to click on the <em>build </em>file that's inside <strong>Assets </strong>and the <em>cdc-tools-chrome-extension-1.1.0.zip</em> will be downloaded. </h3></p>
-    <p>        <ac:image ac:height="250">
-        <ri:attachment ri:filename="image2023-1-20_15-56-28.png"/>
-      </ac:image>  </p>
+   <span>
+
+![UpgradeChrome_Release](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/f993fa93-dbba-4998-8008-994379ec1c41)
+      </span>
     <p>  <h3>     3. The next will be replacing the previous extension with the newer one that was downloaded, for that click on puzzle piece that is on the top right corner of your browser and go to <em>Manage extensions</em> </h3>
     </p>
-    <p>        <ac:image ac:height="250" ac:thumbnail="true">
-        <ri:attachment ri:filename="image2023-1-20_16-2-6.png"/>
-      </ac:image>
-    </p>
+    <span>
+
+![UpgradeChrome_Extension](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/5af48121-abf5-49ed-9837-ff457b162b90)
+      </span>
     <p>
       <br/>
     </p>
@@ -463,26 +418,24 @@
       <em> </em>
          </h3>
     </p>
-    <p>
-      <em>       <ac:image ac:height="150" ac:thumbnail="true">
-          <ri:attachment ri:filename="image2023-1-20_16-7-25.png"/>
-        </ac:image>
-      </em>
-    </p>
+   <span>
+
+![UpgradeChrome_RemoveExtension](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/1592be94-1e7f-416d-b062-38d55bbebd48)
+      </span>
     <p>  <h3>   5. Then after you extract the zip folder click on the <em>Load unpacked</em> option to load the new version </h3> </p>
-    <p>        <ac:image ac:height="150">
-        <ri:attachment ri:filename="image2023-1-20_16-8-53.png"/>
-      </ac:image>
-    </p>
+ <span>
+
+![UpgradeChrome_LoadUnpacked](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/cbdd727f-5b63-435b-b5ac-1994e0a64600)
+      </span>
     <p>
       <br/>
     </p>
     <p>  <h3>     6. To finalize, pick the <em>Build </em>folder that's inside the <em>cdc-tools-chrome-extension-1.1.0 </h3> </em>
     </p>
-    <p>        <ac:image ac:height="250">
-        <ri:attachment ri:filename="image2023-1-20_16-13-8.png"/>
-      </ac:image>
-    </p>
+  <span>
+
+![UpgradeChrome_PickBuildFolder](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/28ff4278-baa3-4aec-9531-aa5d81d5ee22)
+      </span>
     <p>
       <br/>
     </p>
@@ -493,8 +446,6 @@
     <p>
       <br/>
     </p>
-  </ac:rich-text-body>
-</ac:structured-macro>
 <p class="auto-cursor-target">
   <br/>
 </p>
@@ -511,26 +462,21 @@
         </strong>
       </span> that will be used to complete the requests.</p>
     <p><h3>1. On the top bar of the SAP Customer Data Cloud Console, you can see a new button that is now available </h3> </p>
-    <p>
-      <ac:image ac:width="439">
-        <ri:attachment ri:filename="Screenshot 2022-11-18 at 11.01.06.png"/>
-      </ac:image>
-    </p>
+ <span>
+
+![DifferentCredentials_FridgeIcon](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/497fdb66-770f-4b9e-97b2-36495e0d8817)
+      </span>
     <p><h3>2. After clicking the button, a popover will appear for you to configure your credentials</h3></p>
-    <p>
-      <ac:image ac:height="250" ac:thumbnail="true">
-        <ri:attachment ri:filename="emptyCredentials.png"/>
-      </ac:image>
-    </p>
+  <span>
+
+![emptyCredentials](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/729e3fde-5c6d-4db2-b39f-9e956bd80069)
+      </span>
     <p><h3>3. Please set your SAP Customer Data Cloud user credentials</h3></p>
-    <p>
-      <ac:image ac:height="250" ac:thumbnail="true">
-        <ri:attachment ri:filename="filledCredentials.png"/>
-      </ac:image>
-    </p>
+    <span>
+![filledCredentials](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/3bf9e3dd-4f48-436e-a273-e25cc11278c8)
+      </span>
     <p><h3>4. You can now use SAP Customer Data Cloud  toolkit</h3></p>
-  </ac:rich-text-body>
-</ac:structured-macro>
+
 <p class="auto-cursor-target">
   <br/>
 </p>
