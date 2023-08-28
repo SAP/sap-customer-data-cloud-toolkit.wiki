@@ -34,7 +34,7 @@ It is a chrome extension for the SAP Customer Data Cloud console. The design lan
 
 ## Solution Approach: Target Architecture
 
-![CDC Toolbox Architecture 3 drawio](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/92848022/186b34a7-255a-4981-b2c2-8c8e6d9e95bd)
+![CDCTOOLBOX Architecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Home/CDC%20Toolbox%20Architecture%203.drawio.png?raw=true)
 
 ## Project Deliverables – Site Deployer
 <table class="wrapped">
