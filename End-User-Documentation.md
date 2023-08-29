@@ -94,7 +94,7 @@
         <strong>
           <code>...</code>
         </strong>
-      </span> popover menu.</p>
+      </span> popover menu</p>
 <span>
 
 ![createChildAndParent](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/fee5871c-7013-4557-bfeb-df181d46b072)
@@ -104,8 +104,7 @@
 
 ![copyConfigurationSiteDeployer](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/2448fdcb-4416-4312-b410-f57f79957301)
       </span>
-   
-      <p>5.1 By clicking on Add button the Copy Configuration Dialog is displayed. There, you can select the source site from where you want to copy configurations to the new site </p>
+       <p>5.1 By clicking on Add button the Copy Configuration Dialog is displayed. There, you can select the source site from where you want to copy configurations to the new site </p>
 <span>
 
 ![sourceSiteCopyConfiguration](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/aa9f2592-8526-4b78-abd2-649edf7a0e4f)
