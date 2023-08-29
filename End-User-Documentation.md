@@ -121,16 +121,10 @@
 
 ![DataflowVariables](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/df732e49-4e4d-4c03-857e-613daf181179)
       </span>
-    <p>
-      <br/>
-    </p>
     <p>5.5 If a configuration was set to be copied to the new site, you can edit it or remove it by pressing one of the corresponding buttons</p>
 <span>
 
 ![CopyConfigurationEditAndDeleteButtons](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/a2011f27-5932-415f-91d5-775299b60323)
-      </span>
-    <p>
-      <br/>
     </p>
     <p>6. After you're happy with the structure, click on <span>
         <strong>
