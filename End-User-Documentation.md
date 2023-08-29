@@ -21,24 +21,24 @@
       <br/>
     </p>
     <p>3. Unzip the <strong>sap-customer-data-cloud-toolkit-&lt;version&gt;.zip</strong> file</p>
-    <p>4. Navigate to Google Chrome extensions <a href="chrome://extensions/">chrome://extensions/</a></p>
-    <p>5. Enable the <code>Developer mode</code> by clicking the switch in the top right of the window       
+    <p>4. Navigate to Google Chrome extensions (<a href="https://chrome://extensions/">chrome://extensions/</a>)</p>
+    <p>5. Enable the <strong><code>Developer mode</code></strong> by clicking the switch in the top right of the window       
 <span>
 
 ![developer_mode](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/34c5f861-6be6-4757-8ebc-fd9e5fdf2272)
       </span>
     </p>
-    <p>6. If you are already using the SAP Customer Data Cloud toolkit chrome extension then click the "Remove" button; otherwise, ignore this step.</p>
+    <p>6. If you are already using the SAP Customer Data Cloud toolkit chrome extension then click the <strong><code>Remove</code></strong> button; otherwise, ignore this step</p>
 <span>
 
 ![chromeExtension](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/1628afc1-2541-48fe-a384-5c58cdd8bec0)
       </span>
-    <p>7. Click the "Load unpacked" button in top left of the window</p>
+    <p>7. Click the <strong><code>Load unpacked</code></strong> button in top left of the window</p>
 <span>
 
 ![ExtensionsLoadUnpacked](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/af32db6f-6096-45ed-b25d-03794d856edd)
       </span>
-    <p>8. Go to the</code> <strong>sap-customer-data-cloud-toolkit-&lt;version&gt;</strong> <code>zip</code> file in the step 3 and select the <strong><code>build</code></strong> directory to load the extension
+    <p>8. Go to the <strong>sap-customer-data-cloud-toolkit-&lt;version&gt;.zip</strong> file in the step 3 and select the <strong><code>build</code></strong> directory to load the extension
 <span>
 
 ![buildDirectory](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/91091c40-cc8d-49ab-8cdb-57b4d5225e2b)
@@ -50,42 +50,39 @@
 
 ![newVersion](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/21b04cf8-9a49-41fa-a248-b4e6aa97a9bb)
       </span>
-<p class="auto-cursor-target">
+<p>
   <br/>
 </p>
-<p class="auto-cursor-target">
+<p>
   <br/>
 </p>
-<ac:structured-macro ac:macro-id="aadce6a0-0a6a-48ec-a9b7-6d0800f1489d" ac:name="expand" ac:schema-version="1">
-  <ac:parameter ac:name="title"><h1>Site Deployer</h1></ac:parameter>
-  <ac:rich-text-body>
-    <p><h2>The Site Deployer functionality can be used to create sites in bulk and also generate site structures based on best practices.</h2></p>
-    <p><h3>1. Open the <strong>
+ <h1>Site Deployer</h1>
+    <p>The Site Deployer functionality can be used to create sites in bulk and also generate site structures based on best practices.</p>
+    <p>1. Open the <strong>
           <code>Site Deployer</code>
-        </strong>  tab on the main menu </h3></p>
+        </strong>  tab on the main menu </p>
     <p>
 <span>
 
 ![siteDeployer](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/05f0b482-e7f3-4e68-bea1-5504b645b3c7)
       </span>
     </p>
-    <p><h3>2. Specify the site domain, choose the data centers, select the site structure you want to generate and click on <span>
+    <p>2. Specify the site domain, choose the data centers, select the site structure you want to generate and click on <span>
         <strong>
           <code>Create Structure</code>
         </strong>
       </span>
-</h3>
 <span>
 
 ![siteStructures](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/72ebc3da-b5c5-481c-ae73-4996695e565a)
       </span>
     </p>
-    <p><h3>3. You can personalize the sites that will be created on the preview table </h3> </p>
+    <p>3. You can personalize the sites that will be created on the preview table </p>
 <span>
 
 ![SiteTable](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/c21f968c-88e4-4e01-988a-f4e775e80d78)
       </span>
-    <p><h3>4. You can also add parent and child sites manually by clicking  <span>
+    <p>4. You can also add parent and child sites manually by clicking  <span>
         <strong>
           <code>Add Parent Site</code>
         </strong>
@@ -97,17 +94,18 @@
         <strong>
           <code>...</code>
         </strong>
-      </span> popover menu.</p></h3>
+      </span> popover menu.</p>
 <span>
 
 ![createChildAndParent](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/fee5871c-7013-4557-bfeb-df181d46b072)
       </span>
-    <p><h3>5. You can choose configurations from a source site to be copied to the new site </h3> </p>
+    <p>5. You can choose configurations from a source site to be copied to the new site </p>
 <span>
 
 ![copyConfigurationSiteDeployer](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/2448fdcb-4416-4312-b410-f57f79957301)
       </span>
-    <p>5.1 By clicking on Add button the Copy Configuration Dialog is displayed. There, you can select the source site from where you want to copy configurations to the new site</p>
+   
+      <p>5.1 By clicking on Add button the Copy Configuration Dialog is displayed. There, you can select the source site from where you want to copy configurations to the new site </p>
 <span>
 
 ![sourceSiteCopyConfiguration](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/aa9f2592-8526-4b78-abd2-649edf7a0e4f)
@@ -117,12 +115,12 @@
 
 ![SelectConfiguration](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/10429723-7376-4b14-87e7-75435f019099)
       </span>
-    <p>5.4. When copying the dataflows configuration, to attribute a value to the variables for the dataflow you will need to click on the gear icon that's after the dataflow name.  </p>
+    <p>5.4. When copying the dataflows configuration, to attribute a value to the variables for the dataflow you will need to click on the gear icon that's after the dataflow name  </p>
 <span>
 
 ![copyingDataflows](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/e011af0a-3c56-457c-b43d-4ab0ba90f4ab)
       </span>
-    <p>5.5. When you are happy with the name, you can press the Save button.</p>
+    <p>5.5. When you are happy with the name, you can press the Save button</p>
 <span>
 
 ![DataflowVariables](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/df732e49-4e4d-4c03-857e-613daf181179)
@@ -138,7 +136,7 @@
     <p>
       <br/>
     </p>
-    <p><h3>6. After you're happy with the structure, click on <span>
+    <p>6. After you're happy with the structure, click on <span>
         <strong>
           <code>Save</code>
         </strong>
@@ -146,12 +144,12 @@
         <strong>
           <code>Cancel</code>
         </strong>
-      </span> to clear the preview table</p></h3>
+      </span> to clear the preview table</p>
 <span>
 
 ![SaveButton](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/2a229f38-6263-48c9-894b-63f17514f9d4)
       </span>
-    <p><h3>7. If there is any error, you will receive an error message</h3></p>
+    <p>7. If there is any error, you will receive an error message</p>
 <span>
 
 ![Error_USERKEY_Not_Found](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/dc88fdf4-af79-4ab1-92fa-50850ece4aae)
@@ -161,12 +159,12 @@
 
 ![ERROR_DETAILS](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/2365a828-5cff-4dae-9e47-37ede7ecda10)
       </span>
-    <p><h3>8. If all sites were created successfully, a success message will appear</h3></p>
+    <p>8. If all sites were created successfully, a success message will appear</p>
 <span>
 
 ![Success_Message_SiteDeployer](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/feb1cc26-6d58-42b9-9f7a-427a7c48e793)
       </span>
-    <p><h3>9. If all sites were created successfully, but an error occurred while copying the site configurations, you will receive a success message followed by the error message</h3></p>
+    <p>9. If all sites were created successfully, but an error occurred while copying the site configurations, you will receive a success message followed by the error message</p>
 <span>
 
 ![Site_Were_created_sucessfully_with_warning](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/4f104ba0-3627-4ac1-ad05-e0ee59fdded2)
@@ -174,16 +172,13 @@
 <p class="auto-cursor-target">
   <br/>
 </p>
-<ac:structured-macro ac:macro-id="e0eb1665-be9e-4a4a-a191-31ca6d47bf95" ac:name="expand" ac:schema-version="1">
- <ac:parameter ac:name="title"><h1>Email Templates</h1></ac:parameter>
-  <ac:rich-text-body>
-    <p><h2>The Email Templates functionality can be used to import and export custom email templates.</h2></p>
+ <h1>Email Templates</h1>
+    <p>The Email Templates functionality can be used to import and export custom email templates.</p>
 <span>
 
 ![EmailTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/64c4a9aa-82b4-4aa6-b31f-e18aae6d2422)
       </span>
-    <ol>
-      <li>Open the <em>Email Templates tab on the main menu</em>
+    <p> 1. Open the <strong><code>Email Templates</strong></code> tab on the main menu</em>
       </li>
 <span>
 
