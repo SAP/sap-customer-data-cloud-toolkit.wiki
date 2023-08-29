@@ -274,8 +274,8 @@
     </p>
   <h1>Copy Configuration Extended</h1>
     <p>The Copy Configuration Extended functionality can be used to copy configurations from the current site to multiple target sites.</p>
+    <p>1. Open the Copy Configuration Extended tab in the main menu</p>
 
-      <p>1. Open the Copy Configuration Extended tab in the main menu</p>
   <span>
 
 ![CopyConfigurationExtended](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/9d896b0f-316f-4739-90ed-c91934ac4e7d)
@@ -300,88 +300,61 @@
 
 ![CopyConfiguration_SelectDataflows](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/4cfaa90d-10c7-4386-ba4d-bb91ab7ce9cb)
       </span>
-    <p>7.After clicking on the gear icon the user will need to insert the name of the variables on the textboxes. When all inputs are written, you can press the Save button.</p>
+    <p>7. After clicking on the gear icon the user will need to insert the name of the variables on the textboxes. When all inputs are written, you can press the <strong><code>Save</code></strong> button.</p>
     <span>
 
 ![CopyConfiguration_InputDataflowVariables](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/49f4346f-bcbf-4aef-adab-8b5425b18786)
       </span>
-    <p>5. If all configurations are copied without errors, a success message is presented</p>
+    <p>8. If all configurations are copied without errors, a success message is presented</p>
     <span>
 
 ![CopyConfiguration_SuccessMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/8add5ee2-0990-4e18-b33a-0ae30a9bd1df)
       </span>
-    <p>6. If an error occurs, an error message is presented and also associated with the corresponding configuration and target site</p>
+    <p>9. If an error occurs, an error message is presented and also associated with the corresponding configuration and target site</p>
   <span>
 
 ![CopyConfiguration_ErrorMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/d5de357c-f264-4103-b91b-ad54fc7a62ee)
       </span>
-  <br/>
 </p>
   <br/>
 </p>
   <h1>Upgrade Chrome Extension<h1>
     <p>Here you can learn where you can upgrade your chrome extension to a newer one.</p>
-    <ol>
-      <li><h3>If you notice a red exclamation point above the <em>Customer Data Cloud toolkit </em>that means that there's a new version and you should upgrade your extension, to do that click on the link that says <em>Download SAP Customer Data Cloud toolkit</h3></em>
-      </li>
-    </ol>
+    <p>1. If you notice a red exclamation point above the <strong>Customer Data Cloud toolkit</strong>that means that there's a new version and you should upgrade your extension, to do that click on the link that says <strong><code>Download SAP Customer Data Cloud toolkit</code></string></p>
    <span>
 
 ![UpgradeChromeExtension_RedExclamation](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/56ca66d5-66f2-4447-bce9-88e22be7532c)
       </span>
-    <p>    <h3>    2.That will take you to the github page that contains the newer version and you just have to click on the <em>build </em>file that's inside <strong>Assets </strong>and the <em>cdc-tools-chrome-extension-1.1.0.zip</em> will be downloaded. </h3></p>
+    <p>2. That will take you to the github page that contains the newer version and you just have to click on the <strong><code>build</code></strong>file that's inside <strong><code>Assets</code></strong> and the <strong>cdc-tools-chrome-extension-1.1.0.zip</strong> will be downloaded </p>
    <span>
 
 ![UpgradeChrome_Release](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/f993fa93-dbba-4998-8008-994379ec1c41)
       </span>
-    <p>  <h3>     3. The next will be replacing the previous extension with the newer one that was downloaded, for that click on puzzle piece that is on the top right corner of your browser and go to <em>Manage extensions</em> </h3>
+    <p>3. The next will be replacing the previous extension with the newer one that was downloaded. To achieve that, click on the puzzle piece that is in the top right corner of your browser and go to <strong><code>Manage extensions</code></strong>
     </p>
     <span>
-
 ![UpgradeChrome_Extension](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/5af48121-abf5-49ed-9837-ff457b162b90)
-      </span>
-    <p>
-      <br/>
-    </p>
-    <p>  <h3>     4. On the <em>Manage extensions </em>page you are going to remove the previous <em>SAP Customer Data Cloud toolkit </em>
-      <em> </em>
-         </h3>
-    </p>
-   <span>
+   </span>
 
+   <p>4. On the <strong><code>Manage extensions</code></strong> page you are going to remove the previous <strong>SAP Customer Data Cloud toolkit </strong></p>
+<span>
 ![UpgradeChrome_RemoveExtension](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/1592be94-1e7f-416d-b062-38d55bbebd48)
-      </span>
-    <p>  <h3>   5. Then after you extract the zip folder click on the <em>Load unpacked</em> option to load the new version </h3> </p>
+</span>
+<p>5. Then after you extract the zip folder click on the <strong><code>Load unpacked</code></strong> option to load the new version</p>
  <span>
 
 ![UpgradeChrome_LoadUnpacked](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/cbdd727f-5b63-435b-b5ac-1994e0a64600)
       </span>
-    <p>
-      <br/>
-    </p>
-    <p>  <h3>     6. To finalize, pick the <em>Build </em>folder that's inside the <em>cdc-tools-chrome-extension-1.1.0 </h3> </em>
-    </p>
+   <p>6. To finalize, pick the <strong><code>build</code></strong> folder that's inside the <strong>cdc-tools-chrome-extension-1.1.0 </strong></p>
   <span>
 
 ![UpgradeChrome_PickBuildFolder](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/28ff4278-baa3-4aec-9531-aa5d81d5ee22)
       </span>
-    <p>
+   <p>7. After you do all those steps, the extensions should be visible and you should have the newest version of the <strong>SAP Customer Data Cloud toolkit tool</strong></p>
       <br/>
     </p>
-    <p>   <h3>   7.After you do all those steps, the extensions should be visible and you should have the newest version of the SAP Customer Data Cloud toolkit tool </h3> </p>
-    <p>
-      <br/>
-    </p>
-    <p>
-      <br/>
-    </p>
-<p class="auto-cursor-target">
-  <br/>
-</p>
-<ac:structured-macro ac:macro-id="03965e97-17b6-42ba-bf16-a9c3a33e891d" ac:name="expand" ac:schema-version="1">
-  <ac:parameter ac:name="title">Use Different Credentials</ac:parameter>
-  <ac:rich-text-body>
-    <p><h2>To use the SAP Customer Data Cloud  toolkit Chrome extension, you must set the </h2><span>
+  <h1>Use Different Credentials</h1>
+    <p>To use the SAP Customer Data Cloud toolkit Chrome extension, you must set the<span>
         <strong>
           <code>User Key</code>
         </strong>
@@ -390,34 +363,33 @@
           <code>Secret Key</code>
         </strong>
       </span> that will be used to complete the requests.</p>
-    <p><h3>1. On the top bar of the SAP Customer Data Cloud Console, you can see a new button that is now available </h3> </p>
+    <p>1. On the top bar of the SAP Customer Data Cloud Console, you can see a new button that is now available</p>
  <span>
 
 ![DifferentCredentials_FridgeIcon](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/497fdb66-770f-4b9e-97b2-36495e0d8817)
       </span>
-    <p><h3>2. After clicking the button, a popover will appear for you to configure your credentials</h3></p>
+    <p>2. After clicking the button, a popover will appear for you to configure your credentials</p>
   <span>
 
 ![emptyCredentials](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/729e3fde-5c6d-4db2-b39f-9e956bd80069)
       </span>
-    <p><h3>3. Please set your SAP Customer Data Cloud user credentials</h3></p>
+    <p>3. Please set your SAP Customer Data Cloud user credentials</p>
     <span>
 ![filledCredentials](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/3bf9e3dd-4f48-436e-a273-e25cc11278c8)
       </span>
-    <p><h3>4. You can now use SAP Customer Data Cloud  toolkit</h3></p>
+    <p>4. You can now use SAP Customer Data Cloud toolkit</p>
 
-<p class="auto-cursor-target">
   <br/>
 </p>
-<h2>Usage Tracker</h2>
-<p>After a successful use of the tool, you are prompt to send a tracking e-mail to measure usage so that we can continue to improve this project.</p>
+<h1>Usage Tracker</h1>
+<p>After a successful use of the tool, you are prompted to send a tracking e-mail to measure usage so that we can continue to improve this project.</p>
 <p>If you don't have a default e-mail client application configured, this popup will appear:</p>
 
 ![image-2023-5-22_11-54-51](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/92848022/9153443d-38e8-4cc5-9b0a-f90161e498ca)
 
 
 
-<p>Select the option <strong>Microsoft Exchange</strong> and fill your <strong>SAP e-mail address</strong>.</p>
+<p>1. Select the option <strong>Microsoft Exchange</strong> and fill your <strong>SAP e-mail address</strong>.</p>
 <p>After configured, the email window will be something like this:</p>
 <p>
 
@@ -426,7 +398,7 @@
 
 
 </p>
-<p>Just fill with the name of the project you are working on and hit send.</p>
+<p>2. Just fill in the name of the project you are working on and hit send.</p>
 <p class="auto-cursor-target">
   <br/>
 </p>
