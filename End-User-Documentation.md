@@ -5,14 +5,11 @@
     <p>
       <span>The steps below describe how to download and install the SAP Customer Data Cloud toolkit Chrome extension.</span>
     </p>
-    <p>
-      <span>1.  Navigate to the releases page to download the latest release: <a href="https://github.tools.sap/sap/sap-customer-data-cloud-toolkit/releases">https://github.tools.sap/SAP/sap-customer-data-cloud-toolkit/releases</a> 
-      </span>
+    <p>1. Navigate to the releases page to download the latest release: <a href="https://github.tools.sap/sap/sap-customer-data-cloud-toolkit/releases">https://github.tools.sap/SAP/sap-customer-data-cloud-toolkit/releases</a>  
     </p>
-    <p>2. Expand the <strong>
-        <code>Assets</code>
-      </strong> and click <strong>sap-customer-data-cloud-toolkit<span>-&lt;version&gt;.zip</span>
-      </strong> to download the file</p>
+    <p>2. Expand the <strong><code>Assets</code> </strong> and click <strong>sap-customer-data-cloud-toolkit<span>-&lt;version&gt;.zip</span>
+      </strong> to download the file
+    </p>
 <span>
 
 ![release](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/47e7d8af-66e3-4321-991f-c7f024463962)
@@ -104,22 +101,22 @@
 
 ![copyConfigurationSiteDeployer](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/2448fdcb-4416-4312-b410-f57f79957301)
       </span>
-       <p>5.1 By clicking on Add button the Copy Configuration Dialog is displayed. There, you can select the source site from where you want to copy configurations to the new site </p>
+       <p>5.1 By clicking on <strong><code>Add</code></strong> button, the Copy Configuration Dialog is displayed. There, you can select the source site from where you want to copy configurations to the new site </p>
 <span>
 
 ![sourceSiteCopyConfiguration](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/aa9f2592-8526-4b78-abd2-649edf7a0e4f)
       </span>
-    <p>5.2 After selecting a source site, you can choose which configurations you want to copy to the new Site. Once you are done, press the Save button. If you press the Cancel button, the dialog is closed</p>
+    <p>5.2 After selecting a source site, you can choose which configurations you want to copy to the new site. Once you are done, press the <strong><code>Save</code></strong> button. If you press the <strong><code>Cancel</code></strong> button, the dialog is closed</p>
 <span>
 
 ![SelectConfiguration](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/10429723-7376-4b14-87e7-75435f019099)
       </span>
-    <p>5.4. When copying the dataflows configuration, to attribute a value to the variables for the dataflow you will need to click on the gear icon that's after the dataflow name  </p>
+    <p>5.3 When copying the dataflows configuration, to attribute a value to the variables for the dataflow you will need to click on the gear icon that's after the dataflow name</p>
 <span>
 
 ![copyingDataflows](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/e011af0a-3c56-457c-b43d-4ab0ba90f4ab)
       </span>
-    <p>5.5. When you are happy with the name, you can press the Save button</p>
+    <p>5.4 When you are happy with the name, you can press the <strong><code>Save</code></strong> button</p>
 <span>
 
 ![DataflowVariables](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/df732e49-4e4d-4c03-857e-613daf181179)
@@ -127,7 +124,7 @@
     <p>
       <br/>
     </p>
-    <p>5.6 If a configuration was set to be copied to the new site, you can edit it or remove it by pressing one of the corresponding buttons</p>
+    <p>5.5 If a configuration was set to be copied to the new site, you can edit it or remove it by pressing one of the corresponding buttons</p>
 <span>
 
 ![CopyConfigurationEditAndDeleteButtons](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/a2011f27-5932-415f-91d5-775299b60323)
@@ -178,23 +175,17 @@
 ![EmailTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/64c4a9aa-82b4-4aa6-b31f-e18aae6d2422)
       </span>
     <p> 1. Open the <strong><code>Email Templates</strong></code> tab on the main menu</em>
-      </li>
+      
 <span>
 
 ![EmailTemplates_TabMenu](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/58b77731-025d-41ba-bacd-97f771852272)
       </span>
-      <li>
-        <em>You can choose to export the templates that are already implemented or you can import new email templates
-        </em>
-      </li>
-      <li>If you choose to export the email templates the current email templates folder <em>cdc-toolkit-email-templates.zip </em>will be downloaded</li>
-    </ol>
-    <p>     </p>
-    <p>
-      <em> <h3> 4. To import a new email template click on the button </h3><strong>
+        <p>2. You can choose to export the templates that are already implemented or you can import new email templates
+        </p>
+      <p>3. If you choose to export the email templates the current email templates folder <strong>cdc-toolkit-email-templates.zip </strong>will be downloaded</p>
+      <p>4. To import a new email template click on the button <strong>
           <code>Import All</code>
-        </strong>
-      </em>
+        </strong></p>
 <span>
 
 ![Import_button](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/0d07445f-3be5-4ec3-86f6-1268adb1c4f6)
@@ -204,44 +195,29 @@
 ![ImportEmailTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/7f7c24e5-dcd2-4f29-85fa-cec24d46521e)
       </span>
 <p>
-      <br/>
-    </p>
-    <p> <h3>      5. Choose the zip file that you want to import and click on the <strong>Import</strong> button</p></h3>
+    <p> 5. Choose the zip file that you want to import and click on the <strong><code>Import</code></strong> button</p>
 <span>
 
 ![ImportEmailTemplates_FromExistingSite](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/98c32f72-e87e-4003-a8af-dd84e2e3401c)
       </span>
-    <p>
-      <br/>
-    </p>
-    <p>
-      <br/>
-    </p>
-    <p>
-      <em> <h3>      6. If there is any error with the html files you will receive an error, but you can still continue with the import, to continue click on the <strong>Continue </strong>button </h3></em>
+    <p>6. If there is any error in the html files you will receive an error message, but you can still continue with the import. To continue click on the <strong><code>Continue</code></strong> button
     </p>
 <span>
 
 ![Error_importing_email_templates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/6250c461-a787-418c-b84e-4aa017f655a3)
       </span>
-    <p>
-      <br/>
-    </p>
-    <p>
-      <em>       6.1. To see more details, just click on the error message </em>
-    </p>
+    <p>6.1. To see more details, just click on the error message</p>
 <span>
 
 ![Error_details_email_templates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/4adde494-1378-459c-bff3-13692e8064c2)
       </span>
-    <p>
-      <em>       6.2. If there's an error with the other files there will appear an error message that will not let you continue with the import </em>
+    <p> 6.2. If there's an error with the other files there will appear an error message that will not let you continue with the import
     </p>
  <span>
 
 ![EmailTemplates_wereNotImported](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/5d7b998f-9eeb-4c75-ab32-7e2445857838)
       </span>
-    <p> <h3>      7. If all email templates are imported successfully, a success message will appear</h3></p>
+    <p>7. If all email templates are imported successfully, a success message will appear</p>
  <span>
 
 ![EmailTemplatesWereImportedSuccessfully](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/ea7452cd-6dcf-4b63-998a-f86b0ccd1e24)
@@ -249,140 +225,102 @@
     <p>
       <br/>
     </p>
-    <p>          </p>
-    <p>
-      <br/>
-    </p>
-    <p>
-      <br/>
-    </p>
-<p class="auto-cursor-target">
   <br/>
 </p>
-<ac:structured-macro ac:macro-id="e95c6bb5-a3d4-4ea2-9f1d-3a17672320a0" ac:name="expand" ac:schema-version="1">
-  <ac:parameter ac:name="title">SMS Templates</ac:parameter>
-  <ac:rich-text-body>
-    <p><h2>The SMS Templates functionality can be used to import and export custom email templates.</h2></p>
+  <h1>SMS Templates</h1>
+    <p>The SMS Templates functionality can be used to import and export custom email templates.</p>
     <p>
       <br/>
     </p>
-    <ol>
-      <li><h3>Open the <strong>SMS Templates</strong> tab on the main menu</h3></li>
-    </ol>
+    <p>1. Open the <strong><code>SMS Templates</code></strong> tab on the main menu</p>
     <span>
 
 ![SMSTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/34254bd2-a870-4943-b24a-7f1199e07ae8)
       </span>
-    <p><h3>       2. Here you can choose to export the templates that are already in use by clicking on the <strong>Export All </strong>button or you can import a new set of sms templates by clicking on the <strong>Import All </strong>button </h3></p>
+<p>2. Here you can choose to export the templates that are already in use by clicking on the <strong><code>Export All</code></strong> button or you can import a new set of SMS templates by clicking on the <strong><code>Import All</code></strong>button</p>
       <span>
 
 ![SMS_Export_Import_Button](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/04369b96-7347-460a-8a83-a9a2611d92bb)
       </span>
-    <p> <h3>      3. If you choose to click on the <strong>Export All </strong>button the <em>cdc-toolkit-sms-templates.zip </em>file will be downloaded </h3> </p>
-    <p>   <h3>    4. If you choose to click on the <strong>Import All </strong>button the <em>Import SMS templates window </em>will open up and you need to choose the zip file that you want to import </h3> </p>
+    <p>3. If you choose to click on the <strong><code>Export All</code></strong> button the <strong>cdc-toolkit-sms-templates.zip </strong>file will be downloaded </p>
+    <p>4. If you choose to click on the <strong><code>Import All</code></strong> button the <em>Import SMS templates</em> window will open up and you need to choose the zip file that you want to import</p>
     <span>
 
 ![Import_SMS_Templates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/027f5b84-1366-4776-b2b0-635dcb705923)
       </span>
-    <p>   <h3>    5.After you choose the zip file you can click on the <strong>Import </strong>button to continue </h3></p>
+    <p>5. After you choose the zip file you can click on the <strong><code>Import</code></strong> button to continue</p>
     <span>
 
 ![Import_Existing_SMS_templates_](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/811a2501-1729-4c31-b505-42f7a2320249)
       </span>
-    <p>  <h3>     6. If there's an error with your import file, an error message will appear </h3> </p>
+    <p>6. If there's an error with your import file, an error message will appear</p>
     <span>
 
 ![ERROR_SMS_Templates_were_not_imported](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/5734fff5-fc56-4866-8a19-33274504c1b0)
       </span>
-    <p>       6.1. <span style="color: rgb(0,0,0);">To see more details, just click on the error message</span>
+    <p>6.1. To see more details, just click on the error message</span>
     <span>
 
 ![SMS_TEMPLATES_ERROR_DETAILS](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/c757d0ae-20e6-411e-97e3-376c930730b8)
       </span>
       <br/>
     </p>
-    <p> <h3>      7. <span style="color: rgb(0,0,0);">If the SMS templates are imported successfully, a success message will appear</span>
-    </h3> 
+    <p>7. If the SMS templates are imported successfully, a success message will appear</span>
     <span>
 
 ![SMS_SUCCESS_MESSAGE](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/fa0f4d86-6ad8-4171-8e3e-4ba14f4acfa0)
       </span>
       <br/>
     </p>
-    <p>
-      <br/>
-    </p>
-    <p>
-      <br/>
-    </p>
-    <p>
-      <br/>
-    </p>
-<p class="auto-cursor-target">
-  <br/>
-</p>
-<ac:structured-macro ac:macro-id="add2caac-a058-4e11-bbbb-c005ca483256" ac:name="expand" ac:schema-version="1">
-  <ac:parameter ac:name="title">Copy Configuration Extended</ac:parameter>
-  <ac:rich-text-body>
-    <p><h2>The Copy Configuration Extended functionality can be used to copy configurations from the current site to multiple target sites.</h2></p>
-    <ol>
-      <li><h/3>Open the Copy Configuration Extended tab in the main menu</h3></li>
-    </ol>
+  <h1>Copy Configuration Extended</h1>
+    <p>The Copy Configuration Extended functionality can be used to copy configurations from the current site to multiple target sites.</p>
+
+      <p>1. Open the Copy Configuration Extended tab in the main menu</p>
   <span>
 
 ![CopyConfigurationExtended](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/9d896b0f-316f-4739-90ed-c91934ac4e7d)
       </span>
-    <p><h3>2. You can choose multiple target to sites to copy the configurations. A list of the available target sites is present as suggestions that allow auto complete on input</h3></p>
+    <p>2. You can choose multiple target sites where to copy the configurations. A list of the available target sites is present as suggestions that allow auto-complete on input</p>
   <span>
 
 ![CopyConfigurationExtended_SelectTargetSites](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/f9ee3c3e-abe2-4e93-be7b-ef1500e6d1a4)
       </span>
-    <p><h3>3. You are not allowed to choose the current site as a target site, or to choose the same target site more than once. If you try, an error message is presented</h3></p>
+    <p>3. You are not allowed to choose the current site as a target site, or to choose the same target site more than once. If you try, an error message is presented</p>
   <span>
 
 ![Error_CopyConfiguration](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/302cf5c0-8e08-4093-9302-a3a1857fc664)
       </span>
-    <p><h3>4. You can select which configurations you want to copy. When all target sites and configurations are set, you can press the Save button </h3> </p>
+    <p>4. You can select which configurations you want to copy. When all target sites and configurations are set, you can press the <strong><code>Save</code></strong> button</p>
   <span>
 
 ![SelectConfigurations](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/2b4d6d4b-2af1-4aac-b6b9-b79b9dd28cc8)
       </span>
-    <p><h3> 6. To copy the dataflows you can just select the Dataflow checkbox, and if you need to attribute a value to the variables for the dataflow you will need to click on the gear icon after the dataflow name. </h3> </p>
+    <p>6. To copy the dataflows you can just select the <strong><code>Dataflow</code></strong> checkbox, and if you need to attribute a value to the variables for the dataflow you will need to click on the gear icon after the dataflow name.</p>
     <span>
 
 ![CopyConfiguration_SelectDataflows](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/4cfaa90d-10c7-4386-ba4d-bb91ab7ce9cb)
       </span>
-    <p><h3> 7.After clicking on the gear icon the user will need to insert the name of the variables on the textboxes. When all inputs are written, you can press the Save button. </h3> </p>
+    <p>7.After clicking on the gear icon the user will need to insert the name of the variables on the textboxes. When all inputs are written, you can press the Save button.</p>
     <span>
 
 ![CopyConfiguration_InputDataflowVariables](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/49f4346f-bcbf-4aef-adab-8b5425b18786)
       </span>
-    <p><h3> 5. If all configurations are copied without errors, a success message is presented </h3> </p>
+    <p>5. If all configurations are copied without errors, a success message is presented</p>
     <span>
 
 ![CopyConfiguration_SuccessMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/8add5ee2-0990-4e18-b33a-0ae30a9bd1df)
       </span>
-    <p><h3>6. If an error occurs, an error message is presented and also associated to the corresponding configuration and target site </h3> </p>
+    <p>6. If an error occurs, an error message is presented and also associated with the corresponding configuration and target site</p>
   <span>
 
 ![CopyConfiguration_ErrorMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/d5de357c-f264-4103-b91b-ad54fc7a62ee)
       </span>
-    <p>
-      <br/>
-    </p>
-    <p>
-      <br/>
-    </p>
-<p class="auto-cursor-target">
   <br/>
 </p>
-<p class="auto-cursor-target">
   <br/>
 </p>
-<ac:structured-macro ac:macro-id="59a0acfa-8a2c-4da4-9c80-23e41bf90c95" ac:name="expand" ac:schema-version="1">
-  <ac:parameter ac:name="title">Upgrade Chrome Extension</ac:parameter>
-  <ac:rich-text-body>
-    <p><h2>Here you can learn where you can upgrade your chrome extension to a newer one. </h2> </p>
+  <h1>Upgrade Chrome Extension<h1>
+    <p>Here you can learn where you can upgrade your chrome extension to a newer one.</p>
     <ol>
       <li><h3>If you notice a red exclamation point above the <em>Customer Data Cloud toolkit </em>that means that there's a new version and you should upgrade your extension, to do that click on the link that says <em>Download SAP Customer Data Cloud toolkit</h3></em>
       </li>
