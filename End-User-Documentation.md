@@ -287,8 +287,8 @@
     <p>4. You can select which configurations you want to copy. When all target sites and configurations are set, you can press the <strong><code>Save</code></strong> button
 </p>
 <span>
-![SelectConfigurations](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/2b4d6d4b-2af1-4aac-b6b9-b79b9dd28cc8)
 
+![SelectConfigurations](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/1766322f-5e16-4c18-bc3e-3ecd3c3f9fee)
 </span>
     <p>5. To copy the dataflows you can just select the <strong><code>Dataflow</code></strong> checkbox, and if you need to attribute a value to the variables for the dataflow you will need to click on the gear icon after the dataflow name.</p>
     <span>
