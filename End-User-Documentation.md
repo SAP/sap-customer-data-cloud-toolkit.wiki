@@ -284,27 +284,28 @@
 
 ![Error_CopyConfiguration](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/302cf5c0-8e08-4093-9302-a3a1857fc664)
       </span>
-    <p>4. You can select which configurations you want to copy. When all target sites and configurations are set, you can press the <strong><code>Save</code></strong> button</p>
-  <span>
-
+    <p>4. You can select which configurations you want to copy. When all target sites and configurations are set, you can press the <strong><code>Save</code></strong> button
+</p>
+<span>
 ![SelectConfigurations](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/2b4d6d4b-2af1-4aac-b6b9-b79b9dd28cc8)
-      </span>
-    <p>6. To copy the dataflows you can just select the <strong><code>Dataflow</code></strong> checkbox, and if you need to attribute a value to the variables for the dataflow you will need to click on the gear icon after the dataflow name.</p>
+
+</span>
+    <p>5. To copy the dataflows you can just select the <strong><code>Dataflow</code></strong> checkbox, and if you need to attribute a value to the variables for the dataflow you will need to click on the gear icon after the dataflow name.</p>
     <span>
 
 ![CopyConfiguration_SelectDataflows](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/4cfaa90d-10c7-4386-ba4d-bb91ab7ce9cb)
       </span>
-    <p>7. After clicking on the gear icon the user will need to insert the name of the variables on the textboxes. When all inputs are written, you can press the <strong><code>Save</code></strong> button.</p>
+    <p>6. After clicking on the gear icon the user will need to insert the name of the variables on the textboxes. When all inputs are written, you can press the <strong><code>Save</code></strong> button.</p>
     <span>
 
 ![CopyConfiguration_InputDataflowVariables](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/49f4346f-bcbf-4aef-adab-8b5425b18786)
       </span>
-    <p>8. If all configurations are copied without errors, a success message is presented</p>
+    <p>7. If all configurations are copied without errors, a success message is presented</p>
     <span>
 
 ![CopyConfiguration_SuccessMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/8add5ee2-0990-4e18-b33a-0ae30a9bd1df)
       </span>
-    <p>9. If an error occurs, an error message is presented and also associated with the corresponding configuration and target site</p>
+    <p>8. If an error occurs, an error message is presented and also associated with the corresponding configuration and target site</p>
   <span>
 
 ![CopyConfiguration_ErrorMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/d5de357c-f264-4103-b91b-ad54fc7a62ee)
@@ -372,7 +373,6 @@
 ![filledCredentials](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/3bf9e3dd-4f48-436e-a273-e25cc11278c8)
       </span>
     <p>4. You can now use SAP Customer Data Cloud toolkit</p>
-
   <br/>
 </p>
 <h1>Usage Tracker</h1>
