@@ -1,38 +1,36 @@
-<h1> SAP Customer Data Cloud toolkit </h1>
-
+# SAP Customer Data Cloud toolkit
 SAP Customer Data Cloud toolkit is an automation project to add new functionalities and improve existing ones in the SAP Customer Data Cloud product. It’s used to remove repetitive and manual tasks by implementing best practices while improving quality, productivity and well-being.
 
 Using agile methodologies, we have a controlled automation project creating a perfect environment for: tech skills improvement, x-cross team integration with the product team and our CX hub, improving the quality development process for new SAP Customer Data Cloud opportunities and the team motivation to focus on quality and customer satisfaction.
 
-<h2> Business Value </h2>
+## Business Value
 This project is being developed to remove repetitive and manual tasks by implementing best practices while improving quality, productivity and well-being.
 
-<strong>Site Deployer:</strong> Reduces the duration of the time-consuming and error prone task of creating big and complex site structures. Using the existing template structures based on best practices can reduce the effort from 1 to 2 days to some hours or minutes.
+**Site Deployer:** Reduces the duration of the time-consuming and error-prone task of creating big and complex site structures. Using the existing template structures based on best practices can reduce the effort from 1 to 2 days to some hours or minutes.
 
-<strong>Copy Configuration Extended:</strong> Drastically improves the duration of copying configuration from 1 site to many and adds functionalities to remove manual and time-consuming tasks. This reduces migration effort from 1 to 3 days to some minutes, depending on the amount of custom configurations, e-mail templates and languages.
+**Copy Configuration Extended:** Drastically improves the duration of copying configuration from 1 site to many and adds functionalities to remove manual and time-consuming tasks. This reduces migration effort from 1 to 3 days to some minutes, depending on the amount of custom configurations, e-mail templates, and languages.
 
-<strong>Export / Import E-mail Templates:</strong> Removes human error from a time-consuming task, saving time and increasing productivity. Depending on the amount of languages, reduces effort from ½ day to 2 days to some seconds.
+**Export / Import E-mail Templates:** Removes human error from a time-consuming task, saving time and increasing productivity. Depending on the amount of languages, reduces effort from ½ day to 2 days to some seconds.
 
-<strong>Export / Import SMS Templates:</strong> Removes human error from a time-consuming task, saving time and increasing productivity. Depending on the amount of languages, reduces effort from ½ day to 2 days to some seconds
+**Export / Import SMS Templates:** Removes human error from a time-consuming task, saving time and increasing productivity. Depending on the amount of languages reduces effort from ½ day to 2 days to some seconds
 
-<strong>Site deployer integration with Copy Configuration:</strong> Reduces the duration of the time-consuming and error prone task of creating big and complex site structures with custom configurations from other sites that already exists according the best practices can reduce the effort from 3 to 4 days to some hours or minutes.
+**Site deployer integration with Copy Configuration:** Reduces the duration of the time-consuming and error-prone task of creating big and complex site structures with custom configurations from other sites that already exist according to the best practices can reduce the effort from 3 to 4 days to some hours or minutes.
 
 
-
-<h2> Main Features Description </h2>
+## Main Features Description
 It is a chrome extension for the SAP Customer Data Cloud console. The design language is the same used in the SAP Customer Data Cloud console, to decrease learning time and to facilitate the add-ons integration in the existing UI.
 
-<strong> Site Deployer:</strong> Easily create big and complex site structures with patterns based on existing best practices instead of creating sites one by one manually.
+** Site Deployer:** Easily create big and complex site structures with patterns based on existing best practices instead of creating sites one by one manually.
 
-<strong> Copy Configuration Extended:</strong> The same functionality of "Copy Configuration" but with a "1 to many" approach, adding missing functionalities (copy Site Policies, Social Providers, E-mail Templates).
+** Copy Configuration Extended:** The same functionality of "Copy Configuration" but with a "1 to many" approach, adding missing functionalities (copy Site Policies, Social Providers, E-mail Templates).
 
-<strong> Export / Import E-mail Templates:</strong> Export and import e-mail templates in bulk, reducing human error and increasing productivity
+** Export / Import E-mail Templates:** Export and import e-mail templates in bulk, reducing human error and increasing productivity
 
-<strong> Export / Import SMS Templates:</strong> Export and import sms templates in bulk, reducing human error and increasing productivity
+** Export / Import SMS Templates:** Export and import SMS templates in bulk, reducing human error and increasing productivity
 
-<strong> Site deployer integration with Copy Configuration:</strong> Integration with “Copy Configuration Extended” using a “Main Template” to deploy sites with custom configurations.
+** Site deployer integration with Copy Configuration:** Integration with “Copy Configuration Extended” using a “Main Template” to deploy sites with custom configurations.
 
-<strong> Solution Approach:</strong> Target Architecture
+** Solution Approach:** Target Architecture
 
 ![CDCTOOLBOX Architecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Home/CDC%20Toolbox%20Architecture%203.drawio.png?raw=true)
 
