@@ -500,7 +500,6 @@ Site Deployer:
 * Single parent site Creation with the name *e2e_testing*
 * Validate if it was a success
 
-
 Email Templates:
 * Exporting and importing the default email templates
 * Validate if the import was successful
@@ -578,6 +577,7 @@ It corresponds to the yellow box on the architecture diagram.
 
 ### Email Templates
 The email templates service is responsible to export all the email templates and create a zip file for the user to download.
+
 The zip file will have a directory for each email template that will contain an html file for each template language. If an email template is not created for any language an empty directory is created inside the zip file, during the export, to make it easy for an user to import several new templates, the user just needs to add one or more html files inside that empty directory.
 
 The following image shows an example of the content of the zip file:
@@ -586,7 +586,9 @@ The following image shows an example of the content of the zip file:
 ![EmailTemplatesZipFile](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/3d27d021-901f-41f2-83da-6f15a4f5b264)
 
 The email templates service is also responsible for importing all the email templates from a zip file uploaded by the user.
+
 Additionally, the email templates are validated to the check if they are syntactically well-formed, during the import.
+
 A common use case for this service is when a user needs to change or add a sentence in several template files for a specific language, it can export all the templates, unzip them, find and replace the sentence on the files of the language, zip the root directory and import the zip file; instead of using the UI to navigate to each template, find the sentence to change, change it and then save it.
 
 
@@ -844,15 +846,19 @@ It has a *public* method "get" that calls all the configuration classes to read 
 
 ### Site Finder Paginated
 The SiteFinderPaginated service is responsible to get all the sites the user have access to. The user can have access to a big number of sites, so this service will get them in pages, a portion of data each time.
+
 It has a *public* method "getFirstPage" that will read all the partners the user have access to and returns the first page of data.
 It has a *public* method "getNextPage" that will read the next page of data. This method should be called successively until it returns undefined, which means all the data was read.
+
 The service will keep track of the data already returned to know how to read the next page.
 
 
  
 ### Tracker
 The Tracker module is responsible to prepare an email to be sent by the user to allow the track of the application usage.
+
 It has a *public* method "reportUsage" that will open the user's client email application and prepare an email to be sent to an internal SAP email distribution list with the subject and the static message filled, the user just need to append the project name to the message and send the email.
+
 The email is generated only in case of success using any feature and does not have any personal data besides the sender's email.
 If the user do not have its email client application configured the first time the email is generated the email client application will open and requests to user to configure it, it's necessary to configure the user's email so the application can sent an email.
 
