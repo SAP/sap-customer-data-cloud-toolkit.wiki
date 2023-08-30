@@ -1,56 +1,47 @@
-<h2>Chrome Extension</h2>
-<h3>Build</h3>
-<h4>scripts/postbuild.js</h4>
+<h1>Chrome Extension</h1>
+<h3>build</h3>
+<p><strong>scripts/postbuild.js</strong></p>
 <p>Use the Chrome Extension manifest file <code>"/public/manifest.json"</code> to update the <code>"/build/manifest.json"</code> file with the generated script files from <code>"static/js"</code> and <code>"static/css"</code>.</p>
 <p>
   <br/>
 </p>
-<h3>UI Injection</h3>
+<h1>UI Injection</h1>
 <p>All functions used to inject the containers and buttons to the SAP Customer Data Cloud Console DOM, as well as managing the browser navigation.</p>
-<h4>src/inject/injectMenu.js</h4>
+<p><strong>src/inject/injectMenu.js</strong></p>
 <p>Functions necessary to inject the menu buttons into the SAP Customer Data Cloud Console DOM, as well show them and hide them when depending on the state of the app.</p>
 <span>
 
 ![SiteDeployer](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/44c737f2-f0f6-44d6-a42e-54b7c368b509)
       </span>
-<h4>src/inject/injectAppContainer.js</h4>
+<p><strong>src/inject/injectAppContainer.js</strong></p>
 <p>Functions necessary to inject the main container for the React app.</p>
 <span>
 
 ![SiteDeployerMainContainer](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/d29a5554-cd62-4f95-81a9-4ce318da9e25)
       </span>
-<h4>src/inject/navigation.js</h4>
+<p><strong>src/inject/navigation.js</strong></p>
 <p>Functions that watch the browser URL hash and show correct containers based on that information, so that the user can not only use the menu buttons, but also the back and forward buttons of the browser.</p>
 <span>
 
 ![SiteDeployerURL](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/65126345-60a2-42de-a031-15faa2b3e23f)
       </span>
-<h4>src/inject/injectTopBarMenuPlaceholder.js</h4>
+<p><strong>rc/inject/injectTopBarMenuPlaceholder.js</strong></p>
 <p>Functions necessary to inject the placeholder for the menu button on the top bar. The button and popup are injected in React, on the src/App.js file by the element "&lt;CredentialsPopoverButton/&gt;".</p>
 <span>
 
 ![TopBarMenuPlaceholder](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/021d2869-90f0-4352-a57e-8c58ed229d27)
       </span>
-<p>
-  <br/>
-</p>
-<h4>UML Diagram</h4>
-<p>
-  <br/>
-</p>
+
+<p><strong>UML Diagram</strong></p>
+
 <span>
 
 ![UMLDiagram](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/75ee1a99-bb2d-4799-9a0b-1dcbcc09b8d5)
       </span>
-<p>
-  <br/>
-</p>
-<h4>src/App.js</h4>
+
+<p><strong>src/App.js</strong></p>
 <p>The entry point for the React componentes.</p>
-<h4>UML Diagram</h4>
-<p>
-  <br/>
-</p>
+<p><strong>UML Diagram</strong></p>
 <span>
 
 ![src_App](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/cbeb21c4-83bb-4aeb-b91e-90d8c09b4934)
@@ -58,21 +49,25 @@
 <p>
   <br/>
 </p>
-<h2>UI (React)</h2>
-<h3>src/routes/site-deployer/site-deployer.component.jsx</h3>
-<p>This is the root component to site deployment. It defines the entire page layout and contains all necessary input fields and handler functions to create a sites structure from a template (Create) or manually (Add Parent Site) and buttons to submit it (Save) or clean the structure (Cancel).</p>
+<h1>UI (React)</h1>
+
+<p><strong><p><strong>.src/routes/site-deployer/site-deployer.component.jsx</strong></p>
+
+<p>This is the root component to site deployment. It defines the entire page layout and contains all necessary input fields and handler functions to create a site structure from a template (Create) or manually (Add Parent Site) and buttons to submit it (Save) or clean the structure (Cancel).</p>
+
 <p>In this component the required fields are also checked:</p>
+
 <ul>
   <li>Create button will only be enabled when a Site Domain is set, when a Site Structure is selected and when at least one Data Center is selected.</li>
   <li>Save button will only be enabled when all parent and child sites have a Site Domain set and a Data Center selected. </li>
 </ul>
+
 <span>
 
 ![SiteDeployerComponent](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/5eebfefb-fcea-416f-8d8d-77e4df6c018a)
-      </span>
-<p>
-  <br/>
-</p>
+      
+</span>
+
 <h4>Data Center selection</h4>
 <p>The data center selection was implemented using a MultiComboBox whose values are populated from the dataCenters global state property.</p>
 <span>
@@ -96,22 +91,16 @@
     <span style="color: rgb(0,0,0);">" only support the CN data center.</span>
   </span>
 </p>
-<p>
-  <br/>
-</p>
+
 <h4>Site Structure selection</h4>
 <p>The Site Structure selection was implemented using a Dropdown whose values are loaded from the file <span style="color: rgb(0,0,0);">src/redux/siteStructures/siteStructures.json</span> into the Redux siteStructuresSlice that exposes them.</p>
 <span>
 
 ![SiteStructureSelection](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/984e03b7-ad27-4fbb-a2f0-cf78d2a165d9)
       </span>
-<p>
-  <br/>
-</p>
+
 <h4>UML Diagram</h4>
-<p>
-  <br/>
-</p>
+
 <span>
 
 ![SiteUMLDiagram](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/a3e3b3ca-e1b1-414e-86d1-661b685b7d1d)
