@@ -1,5 +1,5 @@
 <h1>Chrome Extension</h1>
-<h2>build</h3>
+<h3>build</h3>
 <h3>scripts/postbuild.js</h3>
 <p>Use the Chrome Extension manifest file <code>"/public/manifest.json"</code> to update the <code>"/build/manifest.json"</code> file with the generated script files from <code>"static/js"</code> and <code>"static/css"</code>.</p>
 <p>
