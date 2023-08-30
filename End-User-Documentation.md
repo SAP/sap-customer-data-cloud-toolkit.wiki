@@ -272,7 +272,7 @@
 
   <span>
 
-![CopyConfigurationExtended](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/9d896b0f-316f-4739-90ed-c91934ac4e7d)
+![CopyConfigurationExtended](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/CopyConfigurationExtended/CopyConfigurationExtended.png?raw=true)
       </span>
     <p>2. You can choose multiple target sites where to copy the configurations. A list of the available target sites is present as suggestions that allow auto-complete on input</p>
   <span>
@@ -283,6 +283,10 @@
   <span>
 
 ![Error_CopyConfiguration](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/302cf5c0-8e08-4093-9302-a3a1857fc664)
+      </span>
+ <span>
+
+![Error_CopyConfiguration_Site](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/CopyConfigurationExtended/Erro_CopyConfiguration_Site_Already.png?raw=true)
       </span>
     <p>4. You can select which configurations you want to copy. When all target sites and configurations are set, you can press the <strong><code>Save</code></strong> button
 </p>
@@ -318,7 +322,7 @@
     <p>1. If you notice a red exclamation point above the <strong>Customer Data Cloud toolkit</strong>that means that there's a new version and you should upgrade your extension, to do that click on the link that says <strong><code>Download SAP Customer Data Cloud toolkit</code></string></p>
    <span>
 
-![UpgradeChromeExtension_RedExclamation](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/56ca66d5-66f2-4447-bce9-88e22be7532c)
+![UpgradeChromeExtension_RedExclamation](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/UpgradeChromeExtension/UpgradeChromeExtension_RedExclamation.png?raw=true)
       </span>
     <p>2. That will take you to the github page that contains the newer version and you just have to click on the <strong><code>build</code></strong>file that's inside <strong><code>Assets</code></strong> and the <strong>cdc-tools-chrome-extension-1.1.0.zip</strong> will be downloaded </p>
    <span>
