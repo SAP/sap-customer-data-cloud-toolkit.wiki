@@ -1,47 +1,47 @@
 <h1>Chrome Extension</h1>
-<h3>build</h3>
-<p><strong>scripts/postbuild.js</strong></p>
+<h2>build</h3>
+<h3>scripts/postbuild.js</h3>
 <p>Use the Chrome Extension manifest file <code>"/public/manifest.json"</code> to update the <code>"/build/manifest.json"</code> file with the generated script files from <code>"static/js"</code> and <code>"static/css"</code>.</p>
 <p>
   <br/>
 </p>
 <h1>UI Injection</h1>
 <p>All functions used to inject the containers and buttons to the SAP Customer Data Cloud Console DOM, as well as managing the browser navigation.</p>
-<p><strong>src/inject/injectMenu.js</strong></p>
+<h3>src/inject/injectMenu.js</h3>
 <p>Functions necessary to inject the menu buttons into the SAP Customer Data Cloud Console DOM, as well show them and hide them when depending on the state of the app.</p>
 <span>
 
 ![SiteDeployer](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/44c737f2-f0f6-44d6-a42e-54b7c368b509)
       </span>
-<p><strong>src/inject/injectAppContainer.js</strong></p>
+<h3>src/inject/injectAppContainer.js</h3>
 <p>Functions necessary to inject the main container for the React app.</p>
 <span>
 
 ![SiteDeployerMainContainer](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/d29a5554-cd62-4f95-81a9-4ce318da9e25)
       </span>
-<p><strong>src/inject/navigation.js</strong></p>
+<h3>src/inject/navigation.js</h3>
 <p>Functions that watch the browser URL hash and show correct containers based on that information, so that the user can not only use the menu buttons, but also the back and forward buttons of the browser.</p>
 <span>
 
 ![SiteDeployerURL](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/65126345-60a2-42de-a031-15faa2b3e23f)
       </span>
-<p><strong>rc/inject/injectTopBarMenuPlaceholder.js</strong></p>
+<h3>src/inject/injectTopBarMenuPlaceholder.js</h3>
 <p>Functions necessary to inject the placeholder for the menu button on the top bar. The button and popup are injected in React, on the src/App.js file by the element "&lt;CredentialsPopoverButton/&gt;".</p>
 <span>
 
 ![TopBarMenuPlaceholder](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/021d2869-90f0-4352-a57e-8c58ed229d27)
       </span>
 
-<p><strong>UML Diagram</strong></p>
+<h3>UML Diagram</h3>
 
 <span>
 
 ![UMLDiagram](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/75ee1a99-bb2d-4799-9a0b-1dcbcc09b8d5)
       </span>
 
-<p><strong>src/App.js</strong></p>
+<h3>src/App.js</h3>
 <p>The entry point for the React componentes.</p>
-<p><strong>UML Diagram</strong></p>
+<h3>UML Diagram</h3>
 <span>
 
 ![src_App](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/cbeb21c4-83bb-4aeb-b91e-90d8c09b4934)
@@ -51,7 +51,7 @@
 </p>
 <h1>UI (React)</h1>
 
-<p><strong>.src/routes/site-deployer/site-deployer.component.jsx</strong></p>
+<h3>.src/routes/site-deployer/site-deployer.component.jsx</h3>
 
 <p>This is the root component to site deployment. It defines the entire page layout and contains all necessary input fields and handler functions to create a site structure from a template (Create) or manually (Add Parent Site) and buttons to submit it (Save) or clean the structure (Cancel).</p>
 <p>In this component the required fields are also checked:</p>
@@ -107,9 +107,7 @@
       </span>
 <h3>src/components/sites-table/sites-table.component.jsx</h3>
 <p>This component is embedded into the Site Deployer component and consists of a Table that is populated with both Parent and Child row components.</p>
-<p>
-  <br/>
-</p>
+
 <h3>src/components/sites-table-parent-row/sites-table-parent-row.component.jsx</h3>
 <p>This component contains the fields that are needed to define a Parent Site in the structure and also the necessary functions to update them, to add Child Sites and to delete the Parent Site with its Child Sites.</p>
 <p>To implement these last two features an ActionSheet was introduced:</p>
@@ -126,19 +124,15 @@
 
 ![ShowHideButtonList](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/8a7fdfed-7b8c-43ab-b3b9-de2a2a1bec7f)
 </span>
-<p>
-  <br/>
-</p>
+
 <h3>src/components/sites-table-child-row/sites-table-child-row.component.jsx</h3>
 <p>This component contains the fields that are needed to define a Child Site in the structure and also the necessary functions to update them and to delete the Child Site.</p>
 <p>To implement this feature an ActionSheet was also used:</p>
-<span>
 
+<span>
 ![DeleteButton](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/347698f7-0ad5-4567-bc6d-19a634f6c5d7)
 </span>
-<p>
-  <br/>
-</p>
+
 <h3>src/redux/sites/siteSlice.js</h3>
 <p>Used to manage application’s Site Deployer global state and export functions (reducers) to update it.</p>
 <p>Also exports the function sitesAsyncThunk where the call to SiteManager create function is performed.</p>
@@ -149,18 +143,21 @@
   <li>An Error array, that is used to store error messages when they occur;</li>
   <li>A showSuccessDialog boolean property, used to detect when Site Deployment creation occurred without errors and show a success message dialog.</li>
 </ul>
+
 <h3>src/redux/dataCenters/dataCentersSlice.js</h3>
 <p>Used to store and expose application’s Data Centers global state.</p>
 <p>The global state consists in:</p>
 <ul>
   <li>A Data Centers array, loaded with the configured data centers stored in the file src/redux/dataCenters/dataCenters.json and filtered by the correspondent Gigya console present in the current hostname.</li>
 </ul>
+
 <h3>src/redux/siteStructures/siteStructures.js</h3>
 <p>Used to store and expose application’s Site Structures global state.</p>
 <p>The global state consists in:</p>
 <ul>
   <li>A Site Structures array, loaded with the configured site structures stored in the file src/redux/siteStructures/siteStructures.json.</li>
 </ul>
+
 <h3>src/redux/credentials/credentialsSlice.js</h3>
 <p>Used to manage application’s Credentials global state and export functions (reducers) to update it.</p>
 <p>Also exports the function updateCredentialsAsync that triggers (from the useEffect hook) the update of the state credentials object properties.</p>
@@ -169,6 +166,7 @@
   <li>The Credentials object, that consists of two properties - user key and secret key;</li>
   <li>An isPopUpOpen boolean property, used to detect if the credentials pop up is open for manual credentials input.</li>
 </ul>
+
 <h3>src/redux/emails/emailSlice.js</h3>
 <p>Used to manage application’s Email templates global state and export functions (reducers) to update it.</p>
 <p>Also exports the functions getEmailTemplatesArrayBuffer and sendEmailTemplatesArrayBuffer (called in email-templates-component.jsx and in emails-import-popup.component.jsx respectively) where the call to EmailManager export and import functions are performed.</p>
@@ -180,6 +178,7 @@
   <li>An isImportPopupOpen boolean property, used to control the emails-import-popup.component.jsx open/close functionality;</li>
   <li>A showSuccessDialog boolean property, used to control the show success dialog on import.</li>
 </ul>
+
 <h3>src/redux/sms/smsSlice.js</h3>
 <p>Used to manage application’s SMS templates global state and export functions (reducers) to update it.</p>
 <p>Also exports the functions getSmsTemplatesArrayBuffer and sendSmsTemplatesArrayBuffer (called in sms-templates-component.jsx and in sms-import-popup.component.jsx respectively) where the call to SmsManager export and import functions are performed.</p>
@@ -191,9 +190,11 @@
   <li>An isImportPopupOpen boolean property, used to control the sms-import-popup.component.jsx open/close functionality;</li>
   <li>A showSuccessDialog boolean property, used to control the show success dialog on import.</li>
 </ul>
+
 <h3>src/redux/version/versionSlice.js</h3>
 <p>Used to manage application’s version information as global state. Exports the function checkNewVersion, used to update the version information from the back-end.</p>
 <p>When a new version is detected, a badge is displayed on the credentials popover button and a message is displayed on the credentials popup.</p>
+
 <h3>src/redux/copyConfigurationExtended/copyConfigurationExtendedSlice.js</h3>
 <p>Used to manage application’s copy configuration extended information as global state and export functions (reducers) to update it.</p>
 <p>Also exports the functions below that are called in the copyConfigurationExtended component:</p>
@@ -215,6 +216,7 @@
   <li>A currentSiteInformation object, that is used to store the api key and base domain of the current site;</li>
   <li>An isTargetInfoLoading boolean property, used to monitor if the the request to obtain information about a target site is getting performed.</li>
 </ul>
+
 <h3>src/redux/siteDeployerCopyConfiguration/siteDeployerCopyConfigurationSlice.js</h3>
 <p>Used to manage application’s site deployer copy configuration information as global state and export functions (reducers) to update it.</p>
 <p>Also exports the functions below that are called in the copyConfigurationDialog component:</p>
@@ -234,11 +236,14 @@
   <li>An isCopyConfigurationDialogOpen boolean property, used to identify when the copyConfigurationDialog is open or not; </li>
   <li>A sourceSiteAdded boolean property, used to flag when a new source site is selected.</li>
 </ul>
+
 <h3>src/redux/targetSiteTooltipIcon/targetSiteTooltipIconSlice.js</h3>
 <p>Used to manage application’s target site tooltip icon information as global state and export functions (reducers) to update it.</p>
 <p>The global state consists in an isMouseOverIcon boolean property, used to trigger the display of the information popover.</p>
+
 <h3>src/redux/store.js</h3>
 <p>Used to configure the reducers exported from all *Slice.js files into the React Redux engine.</p>
+
 <h3>src/components/message-popover-button/message-popover-button.component.jsx</h3>
 <p>This component is used to quickly inform the user that an error occurred on a specific Site Deployment creation. It is shown in an additional table column in both sites-table-parent-row and sites-table-child-row components:</p>
 <span>
@@ -253,14 +258,17 @@
 
 ![SiteDeployerHoverError](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/5efc9c24-f1b2-4dc3-959c-8f96747c75db)
 </span>
+
 <h3>src/components/message-list-item/message-list-item.component.jsx</h3>
 <p>This component is used to show in detail each error that occurred when the user tried to perform a Site Deployment creation:</p>
 <span>
 
 ![ErrorDetails](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/a7df30e0-b1c4-4a36-a392-48506ca88d56)
 </span>
+
 <h3>src/components/message-list/message-list.component.jsx</h3>
 <p>Used to show a list of message-list-item components with multiple error messages corresponding to all errors that occurred for all Site Deployments. If error with different severities occurred, it is possible to filter the list by severity type.</p>
+
 <h3>src/components/dialog-message-inform/dialog-message-inform.component.jsx</h3>
 <p>This component is used to show a success message when Site Deployment creation was successful in the Site Deployer component.</p>
 <p>After clicking "Ok", a redirect to the Site Selector page is performed.</p>
@@ -268,85 +276,57 @@
 
 ![SuccessMessageAllSitesHaveBeenCreated](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/42d4b60b-3ce5-4165-8f45-0bbd1eb5cf0c)
 </span>
-<p>
-  <br/>
-</p>
+
 <p>It is also used to show when Email and SMS templates are imported without errors. For Email Templates, the count of the imported templates is also calculated and part of the message:</p>
-<p>
-  <br/>
-</p>
+
 <span>
 
 ![SuccessMessageEmailTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/76561aff-6157-4824-95b1-f323fb9a01d8)
 </span>
-<span>
 
+<span>
 ![SuccessMessageSMSTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/ca8e8bdc-830f-4499-a20c-493df7b458d0)
 </span>
-<p>
-  <br/>
-</p>
+
 <p>In the Email Templates tab and in the SMS Templates tab, it is also used to display Import and Export Errors:</p>
-<p>
-  <br/>
-</p>
+
 <span>
 
 ![EmailTemplatesErrorMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/4e9b1f7b-a092-4156-af93-5539ff7dffe6)
 </span>
 
-<p>
-  <br/>
-</p>
 <span>
 
 ![SMSTemplatesErrorMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/46f85911-2cd6-4fcb-a72e-a4b28c93f56a)
 </span>
-<p>
-  <br/>
-</p>
-<p>
-  <br/>
-</p>
+
 <p>When only some Email templates were imported, the count of the imported templates is also calculated and part of the message:</p>
 <span>
 
 ![ErrorMessageSomeEmailTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/de5c2f49-e856-466b-bf21-abcc817aadba)
 </span>
-<p>
-  <br/>
-</p>
+
 <h3>src/components/dialog-message-confim/dialog-message-confim.component.jsx</h3>
 <p>This component is used to display HTML validation erros when importing HTML Email Templates. The user still has the option to continue the import anyway:</p>
 <span>
 
 ![ErrorEmailTemplatesImportingEmail](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/a3e90e86-de50-4023-bc2f-26a7c2819ed5)
 </span>
-<p>
-  <br/>
-</p>
+
 <h3>src/routes/email-templates/email-templates-component.jsx</h3>
 <p>This component is used to define the Email templates Export All and Import All buttons that are injected into the standard SAP Customer Data Cloud Email Templates page.</p>
-<p>
-  <br/>
-</p>
+
 <h4>UML Diagram</h4>
-<p>
-  <br/>
-</p>
+
 <span>
 
 ![Email TemplatesUML](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/f122e28b-6e98-4729-bf16-fc81d6629d72)
 </span>
 <h3>src/routes/sms-templates/sms-templates-component.jsx</h3>
 <p>This component is used to define the SMS templates Export All and Import All buttons that are injected into the standard SAP Customer Data Cloud Email Templates page.</p>
-<p>
-  <br/>
-</p>
+
 <h4>UML Diagram</h4>
-<p>
-  <br/>
-</p>
+
 <span>
 
 ![SMS TemplatesUMLDiagram](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/26ba1dff-ade3-4f91-b4c2-1cd2b7c44061)
@@ -359,9 +339,7 @@
 </span>
 <h3>src/components/sms-import-popup/sms-import-popup.component.jx</h3>
 <p>In this component, it was implemented the popup used to select a zip file containing the HTML SMS templates to import, open when the Import All button is clicked:</p>
-<p>
-  <br/>
-</p>
+
 <span>
 
 ![SMSTemplatesImport](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/b46504c1-e1ce-4e61-839f-da210a63d632)
@@ -375,9 +353,7 @@
 </span>
 <h3>src/components/credentials-popover-button/credentials-popover-button.component.jsx</h3>
 <p>This component consists in a toggle button that opens and closes a responsive popover who wraps the credentials popup component:</p>
-<p>
-  <br/>
-</p>
+
 <span>
 
 ![CreadentialsIcon](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/2139a441-f827-4ee0-b0b9-7af47c65a8c8)
@@ -385,9 +361,7 @@
 <h3>src/components/credentials-error-dialog/credentials-error-dialog.component.jsx</h3>
 <p>This component is used to display an error message when the user is performing an action that requires its credentials but these are empty.</p>
 <p>It consists of a wrapper for the dialog-message-dialog.component.jsx specifically parametrised to show this particular error case.</p>
-<p>
-  <br/>
-</p>
+
 <span>
 
 ![ErrorPleaseInsertCredentials](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/8cf8d14d-38ed-448e-b923-2ce254cfb9f6)
@@ -399,9 +373,7 @@
 
 ![RemovingSitesError](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/b2f34018-77a0-429d-a01d-b882357ec835)
 </span>
-<p>
-  <br/>
-</p>
+
 <h3>src/routes/copyConfigurationExtended/copy-configuration-extended.component.jsx</h3>
 <p>This is the Copy Configuration Extended page main component.</p>
 <p>It consists of a container for displaying the current site information and an input to search for the target api keys, a container to display the configuration trees and their checkboxes and a bar with the Save and Cancel buttons. Also makes available to the user a checkbox to select or unselect all configuration checkboxes:</p>
@@ -409,20 +381,14 @@
 
 ![CopyConfigurationExtended](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/71ed5f03-48ad-4e73-b409-66d696484230)
 </span>
-<p>
-  <br/>
-</p>
+
 <h4>UML Diagram</h4>
-<p>
-  <br/>
-</p>
+
 <span>
 
 ![Copy Config Extended](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/b1935577-9d5a-449c-97e0-f7b377235c56)
 </span>
-<p>
-  <br/>
-</p>
+
 <h3>src/components/configuration-tree/configuration-tree.component.jsx</h3>
 <p>This component is used to recursively display a configuration tree and its branches. It is used in the site-configurations.component.jsx.</p>
 <h3>src/components/site-configurations/site-configurations.component.jsx</h3>
@@ -465,9 +431,7 @@
 
 ![AutenticationGigya](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/eeb6b067-9db6-4122-a95b-851158787393)
 </span>
-<p>
-  <br/>
-</p>
+
 <p>The flow that will be tested in this file is:</p>
 <p>Creating a Site using <em>Site Deployer:</em>
 </p>
@@ -481,26 +445,21 @@
 ![ImportEmailTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/056b3098-b832-485d-a460-063df06c16ba)
 </span>
 
-  <br/>
 </p>
 <p>Exporting and importing templates from <em>SMS Templates</em>:</p>
 <span>
 
 ![ImportSMSTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/86d0081c-f7b0-455f-8fd2-d56e7b2754a3)
 </span>
+
 <p>
-  <br/>
-</p>
-<p>
-  <em>Lastly, deleting the site that was created for testing purposes </em>
+  Lastly, deleting the site that was created for testing purposes
 </p>
 <span>
 
 ![DeleteSites](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/c3dd1178-f9aa-448b-b579-6d4929bea07f)
 </span>
-<p>
-  <br/>
-</p>
+
 <h3>cypress/e2e/e<a href="http://e2e_site_deployer_tests.cy">mailTemplatesTests.cy</a>.js</h3>
 <p>Cypress file with Email templates end-to-end tests implementation.</p>
 <h3>cypress/e2e/<a href="http://e2e_site_deployer_tests.cy">smsTemplatesTests.cy</a>.js</h3>
@@ -510,62 +469,54 @@
 <h3>src/i18n.js</h3>
 <p>File where the react-18next (<a href="https://react.i18next.com/">https://react.i18next.com/</a>) internationalisation library is configured</p>
 <h3>src/locales/en/translation.json</h3>
-<p>File that stores the key value pairs for the english translated strings, used as the default idiom.</p>
-<p>
-  <br/>
-</p>
-<h2>Automated Tests</h2>
-<p>This are all the automated tests that are in the file <em>e2e_full_testing.cy.js</em>:</p>
-<p>
-  <br/>
-</p>
+<p>File that stores the key-value pairs for the english translated strings, used as the default idiom.</p>
+
+<h1>Automated Tests</h1>
+<p> These are all the automated tests that are in the file <strong>e2e_full_testing.cy.js</strong>:</p>
+
 <p>Site Deployer:</p>
 <p>    - Single parent site Creation with the name <em>e2e_testing</em>
 </p>
 <p>
-  <em>    - </em>Validate if it was a Success</p>
+  <em>    - </em>Validate if it was a <strong>Success</strong></p>
 <p>   </p>
 <p>Email Templates:</p>
 <p>    - Exporting and importing the default email templates</p>
-<p>    - Validate if the import was Successful</p>
+<p>    - Validate if the import was successful</p>
 <p>    - Importing email templates with more languages on <em>Account Deletion Confirmation</em>
 </p>
 <p>
-  <em>    - </em>Validate if the import was Successful and validate if the new languages were imported correctly </p>
-<p>
-  <em>  </em>
-</p>
+  <em>    - </em>Validate if the import was successful and validate if the new languages were imported correctly </p>
+
 <p>SMS Templates:</p>
 <p>    - Exporting and importing the default sms templates</p>
-<p>    - Validate if the import was Successful</p>
+<p>    - Validate if the import was successful</p>
 <p>    - Importing sms templates with more languages on <em>OTP</em>
 </p>
 <p>
-  <em>    - Validate if the import was Successful and validate if the new languages were imported correctly</em>
+  <em>    - Validate if the import was successful and validate if the new languages were imported correctly</em>
 </p>
 <p>
   <br/>
 </p>
-<h2>Services</h2>
-<p>The services layer is decoupled from the UI layer and contains the business logic of the different services. It is also responsible to interact with the gigya's rest API server.</p>
+<h1>Services</h1>
+<p>The services layer is decoupled from the UI layer and contains the business logic of the different services. It is also responsible for interacting with the Gigya's rest API server.</p>
 <h3>Site Deployer</h3>
-<p>The site deployer service is responsible to handle the site related features, e.g. site creation, site removal and site configuration.</p>
+<p>The site deployer service is responsible for handling the site-related features, e.g. site creation, site removal, and site configuration.</p>
 <h4>Architecture</h4>
 <span>
 
 ![Site DeployerArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/c483bbaf-fa42-44e3-9cd5-141e91ac22f0)
 </span>
-<p>
-  <br/>
-</p>
-<h4>Site Manager</h4>
+
+<h3>Site Manager</h3>
 <p>The <em>Site Manager</em> class is the service facade, that serves all the calls from the UI.</p>
 <p>It has a <em>public</em> method "create" that creates an entire site hierarchy. This method receives, as an argument, an object with a json payload explained in the next section.</p>
 <p>It returns a list of responses, one for each site creation. Each response list item is a gigya's response, for more details see gigya's documentation for <em>admin.createSite</em> endpoint.</p>
 <p>The <em>Site Manager</em> will try to create all the sites' hierarchies, provided in the argument, but if one site creation fails the request stops and all the sites that were already created will be deleted.</p>
 <p>Each response contains a boolean attribute called "deleted" that will have the value <em>true</em> if the correspondent site was rollbacked and deleted and <em>false</em> otherwise.</p>
 <p>Each response also contains a string attribute called "siteUiId" that will contains the request id, so each response can be linked to each request and a string attribute called "endpoint" that will have the gigya's endpoint name that was called, so similar responses can be linked to the each operation. </p>
-<h5>Create argument payload</h5>
+<h4>Create argument payload</h4>
 <span>
 
 ![SiteManagerPayload](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/01508a02-a75b-45c7-b532-50d834f07c10)
