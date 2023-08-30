@@ -506,7 +506,7 @@
 <h4>Architecture</h4>
 <span>
 
-![Site DeployerArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/c483bbaf-fa42-44e3-9cd5-141e91ac22f0)
+![Site DeployerArchitectureToolkit](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/Site%20DeployerArchitectureToolkit.png?raw=true)
 </span>
 
 <h3>Site Manager</h3>
@@ -552,7 +552,7 @@
 <h4>Architecture</h4>
 <span>
 
-![emailTemplatesArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/0ab0071c-9ebb-419d-96ba-2a8af18205b6)
+![emailTemplatesArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/emailTemplatesArchitecture.png?raw=true)
 </span>
 <h4>Email Manager</h4>
 <p>The <em>Email Manager</em> class is the service facade, that serves all the calls from the UI.</p>
@@ -597,7 +597,7 @@
 <h4>Architecture</h4>
 <span>
 
-![SmsTemplatesArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/e93d3ec7-3b70-4e49-be46-0a2b8c0e061a)
+![SmsTemplatesArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/SmsTemplatesArchitecture.png?raw=true)
 </span>
 <h4>Sms Manager</h4>
 <p>The <em>Sms Manager</em> class is the service facade, that serves all the calls from the UI.</p>
@@ -623,7 +623,7 @@
 <h4>Architecture</h4>
 <span>
 
-![GitHubArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/c41e49fa-f27b-43ab-99c7-8a5680494d69)
+![GitHubArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/GitHubArchitecture.png?raw=true)
 </span>
 <h4>GitHub Manager</h4>
 <p>The <em>GitHub Manager</em> class is the service facade, that serves all the calls from the UI.</p>
@@ -653,7 +653,7 @@
 <h4>Architecture</h4>
 <span>
 
-![CopyConfigArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/f78e79d2-640e-44b1-ab85-0ebf72ad6b98)
+![CopyConfigArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/CopyConfigArchitecture.png?raw=true)
 </span>
 <h4>Config Manager</h4>
 <p>The <em>ConfigManager</em> class is the service facade, that serves all the calls from the UI.</p>
