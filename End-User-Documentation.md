@@ -12,7 +12,7 @@
     </p>
 <span>
 
-![release](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/47e7d8af-66e3-4321-991f-c7f024463962)
+![release](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/Installation/release.png?raw=true)
       </span>
     <p>
       <br/>
