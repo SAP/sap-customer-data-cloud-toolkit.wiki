@@ -6,6 +6,7 @@ Using agile methodologies, we have a controlled automation project creating a pe
 ## Business Value
 This project is being developed to remove repetitive and manual tasks by implementing best practices while improving quality, productivity and well-being.
 
+
 **Site Deployer:** Reduces the duration of the time-consuming and error-prone task of creating big and complex site structures. Using the existing template structures based on best practices can reduce the effort from 1 to 2 days to some hours or minutes.
 
 **Copy Configuration Extended:** Drastically improves the duration of copying configuration from 1 site to many and adds functionalities to remove manual and time-consuming tasks. This reduces migration effort from 1 to 3 days to some minutes, depending on the amount of custom configurations, e-mail templates, and languages.
@@ -20,17 +21,17 @@ This project is being developed to remove repetitive and manual tasks by impleme
 ## Main Features Description
 It is a chrome extension for the SAP Customer Data Cloud console. The design language is the same used in the SAP Customer Data Cloud console, to decrease learning time and to facilitate the add-ons integration in the existing UI.
 
-** Site Deployer:** Easily create big and complex site structures with patterns based on existing best practices instead of creating sites one by one manually.
+**Site Deployer:** Easily create big and complex site structures with patterns based on existing best practices instead of creating sites one by one manually.
 
-** Copy Configuration Extended:** The same functionality of "Copy Configuration" but with a "1 to many" approach, adding missing functionalities (copy Site Policies, Social Providers, E-mail Templates).
+**Copy Configuration Extended:** The same functionality of "Copy Configuration" but with a "1 to many" approach, adding missing functionalities (copy Site Policies, Social Providers, E-mail Templates).
 
-** Export / Import E-mail Templates:** Export and import e-mail templates in bulk, reducing human error and increasing productivity
+**Export / Import E-mail Templates:** Export and import e-mail templates in bulk, reducing human error and increasing productivity
 
-** Export / Import SMS Templates:** Export and import SMS templates in bulk, reducing human error and increasing productivity
+**Export / Import SMS Templates:** Export and import SMS templates in bulk, reducing human error and increasing productivity
 
-** Site deployer integration with Copy Configuration:** Integration with “Copy Configuration Extended” using a “Main Template” to deploy sites with custom configurations.
+**Site deployer integration with Copy Configuration:** Integration with “Copy Configuration Extended” using a “Main Template” to deploy sites with custom configurations.
 
-** Solution Approach:** Target Architecture
+**Solution Approach:** Target Architecture
 
 ![CDCTOOLBOX Architecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Home/CDC%20Toolbox%20Architecture%203.drawio.png?raw=true)
 
