@@ -51,16 +51,16 @@
 </p>
 <h1>UI (React)</h1>
 
-<p><strong><p><strong>.src/routes/site-deployer/site-deployer.component.jsx</strong></p>
+<p><strong>.src/routes/site-deployer/site-deployer.component.jsx</strong></p>
 
 <p>This is the root component to site deployment. It defines the entire page layout and contains all necessary input fields and handler functions to create a site structure from a template (Create) or manually (Add Parent Site) and buttons to submit it (Save) or clean the structure (Cancel).</p>
-
 <p>In this component the required fields are also checked:</p>
 
 <ul>
-  <li>Create button will only be enabled when a Site Domain is set, when a Site Structure is selected and when at least one Data Center is selected.</li>
-  <li>Save button will only be enabled when all parent and child sites have a Site Domain set and a Data Center selected. </li>
+      <li>Create button will only be enabled when a Site Domain is set, when a Site Structure is selected and when at least one Data Center is selected.</li>
+      <li>Save button will only be enabled when all parent and child sites have a Site Domain set and a Data Center selected.</li>
 </ul>
+
 
 <span>
 
