@@ -189,8 +189,8 @@ multiple target sites.
 3. You are not allowed to choose the current site as a target site, or to choose the same target site more than once.
 
 If you try, an error message is presented
-![Error_CopyConfiguration](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/302cf5c0-8e08-4093-9302-a3a1857fc664)
-![Error_CopyConfiguration_Site](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/CopyConfigurationExtended/Erro_CopyConfiguration_Site_Already.png?raw=true)
+![Error_CopyConfiguration](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/CopyConfigurationExtended/Error_CopyConfiguration.png)
+![Error_CopyConfiguration_Site](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/CopyConfigurationExtended/Erro_CopyConfiguration_Site_Already.png)
 
 4. You can select which configurations you want to copy. When all target sites and configurations are set, you can press the **`Save`** button
 
@@ -198,18 +198,18 @@ If you try, an error message is presented
 
 5. To copy the dataflows you can just select the **`Dataflow`** checkbox, and if you need to attribute a value to the variables for the dataflow you will need to click on the gear icon after the dataflow name.
 
-![CopyConfiguration_SelectDataflows](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/4cfaa90d-10c7-4386-ba4d-bb91ab7ce9cb)
+![CopyConfiguration_SelectDataflows](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/CopyConfigurationExtended/CopyConfiguration_SelectDataflows.png)
 
 6. After clicking on the gear icon the user will need to insert the name of the variables on the textboxes. When all inputs are written, you can press the **`Save`** button.
-![CopyConfiguration_InputDataflowVariables](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/49f4346f-bcbf-4aef-adab-8b5425b18786)
+![CopyConfiguration_InputDataflowVariables](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/CopyConfigurationExtended/CopyConfiguration_InputDataflowVariables.png)
 
 7. If all configurations are copied without errors, a success message is presented
 
-![CopyConfiguration_SuccessMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/8add5ee2-0990-4e18-b33a-0ae30a9bd1df)
+![CopyConfiguration_SuccessMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/CopyConfigurationExtended/CopyConfiguration_SuccessMessage.png)
 
 8. If an error occurs, an error message is presented and also associated with the corresponding configuration and target site
 
-![CopyConfiguration_ErrorMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/d5de357c-f264-4103-b91b-ad54fc7a62ee)
+![CopyConfiguration_ErrorMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/CopyConfigurationExtended/CopyConfiguration_ErrorMessage.png)
 
 # Upgrade Chrome Extension
 Here you can learn where you can upgrade your chrome extension to a newer one.
