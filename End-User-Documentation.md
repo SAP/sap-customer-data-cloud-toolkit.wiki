@@ -261,13 +261,13 @@ To use the SAP Customer Data Cloud toolkit Chrome extension, you must set the **
 After a successful use of the tool, you are prompted to send a tracking e-mail to measure usage so that we can continue to improve this project.
 If you don't have a default e-mail client application configured, this popup will appear:
 
-![image-2023-5-22_11-54-51](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/92848022/9153443d-38e8-4cc5-9b0a-f90161e498ca)
+![Choose_mail_provider](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/UsageTracker/Choose_mail_provider.png)
 
 1. Select the option **Microsoft Exchange** and fill your **SAP e-mail address**.
 
 After configured, the email window will be something like this:
 
-![image2023-4-12_18-23-24](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/92848022/5bee129c-470e-4d34-bb2c-898d07291c95)
+![EmailWindow](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/UsageTracker/EmailWindow.png)
 
 2. Just fill in the name of the project you are working on and hit send.
             
