@@ -8,7 +8,6 @@ The steps below describe how to download and install the SAP Customer Data Cloud
 
 ![release](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/Installation/release.png)
 
-
 3. Unzip the **sap-customer-data-cloud-toolkit-&lt;version&gt;.zip** file
 4. Navigate to Google Chrome extensions [chrome://extensions/](https://chrome://extensions/)
 5. Enable the **`Developer mode`** by clicking the switch in the top right of the window
@@ -210,35 +209,6 @@ If you try, an error message is presented
 8. If an error occurs, an error message is presented and also associated with the corresponding configuration and target site
 
 ![CopyConfiguration_ErrorMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/CopyConfigurationExtended/CopyConfiguration_ErrorMessage.png)
-
-# Upgrade Chrome Extension
-Here you can learn where you can upgrade your chrome extension to a newer one.
-
-1. If you notice a red exclamation point above the **Customer Data Cloud toolkit**that means that there's a new version and you should upgrade your extension, to do that click on the link that says **`Download SAP Customer Data Cloud toolkit`**
-
-![UpgradeChromeExtension_RedExclamation](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/UpgradeChromeExtension/UpgradeChromeExtension_RedExclamation.png)
-
-2. That will take you to the github page that contains the newer version and you just have to click on the **`build`** file that's inside **`Assets`** and the **cdc-tools-chrome-extension-1.1.0.zip** will be downloaded
-
-![UpgradeChrome_Release](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/UpgradeChromeExtension/UpgradeChrome_Release.png)
-
-3. The next will be replacing the previous extension with the newer one that was downloaded. To achieve that, click on the puzzle piece that is in the top right corner of your browser and go to **`Manage extensions`**
-
-![UpgradeChrome_Extension](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/UpgradeChromeExtension/UpgradeChrome_Extension.png)
-
-4. On the **`Manage extensions`** page you are going to remove the previous **SAP Customer Data Cloud toolkit**
-
-![UpgradeChrome_RemoveExtension](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/UpgradeChromeExtension/UpgradeChrome_RemoveExtension.png)
-
-5. Then after you extract the zip folder click on the **`Load unpacked`** option to load the new version
-
-![UpgradeChrome_LoadUnpacked](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/Installation/ExtensionsLoadUnpacked.png)
-
-6. To finalize, pick the **`build`** folder that's inside the **cdc-tools-chrome-extension-1.1.0**
-
-![UpgradeChrome_PickBuildFolder](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/UpgradeChromeExtension/UpgradeChrome_PickBuildFolder.png)
-
-7. After you do all those steps, the extensions should be visible and you should have the newest version of the **SAP Customer Data Cloud toolkit tool** 
 
 # Use Different Credentials
 To use the SAP Customer Data Cloud toolkit Chrome extension, you must set the **`User Key`** and **`Secret Key`** that will be used to complete the requests.
