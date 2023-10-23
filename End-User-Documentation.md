@@ -169,7 +169,7 @@ The SMS Templates functionality can be used to import and export custom email te
 
 6.1. To see more details, just click on the error message
 
-![SMS_TEMPLATES_ERROR_DETAILS](docs/wiki/assets/End_User_Documentation/SMSTemplates/SMS_TEMPLATES_ERROR_DETAILS.png)
+![SMS_TEMPLATES_ERROR_DETAILS](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/SMSTemplates/SMS_TEMPLATES_ERROR_DETAILS.png)
 
 7. If the SMS templates are imported successfully, a success message will appear
 
@@ -180,11 +180,11 @@ The Copy Configuration Extended functionality can be used to copy configurations
 multiple target sites.
 1. Open the Copy Configuration Extended tab in the main menu
 
-![CopyConfigurationExtended](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/CopyConfigurationExtended/CopyConfigurationExtended.png?raw=true)
+![CopyConfigurationExtended](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/CopyConfigurationExtended/CopyConfigurationExtended.png)
 
 2. You can choose multiple target sites where to copy the configurations. A list of the available target sites is present as suggestions that allow auto-complete on input
 
-![CopyConfigurationExtended_SelectTargetSites](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/f9ee3c3e-abe2-4e93-be7b-ef1500e6d1a4)
+![CopyConfigurationExtended_SelectTargetSites](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/CopyConfigurationExtended/CopyConfigurationExtended_SelectTargetSites.png)
 
 3. You are not allowed to choose the current site as a target site, or to choose the same target site more than once.
 
