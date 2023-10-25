@@ -729,8 +729,8 @@ It has a *public* method "getSiteInformation" that retrieves the information of 
 #### Schema
 The *Schema* class handles the copy of the schema related data. It copies the properties of the following objects:
 
-  * dataSchema - all properties
-  * profileSchema - all properties, except any allowNull and any dynamicSchema. Also is not copied the properties fields.gender.format and fields.lastLoginLocation.coordinates.*.type. Additionally, for child target sites only is not copied the property required.
+  * dataSchema - all properties, except the property subType.
+  * profileSchema - all properties, except any allowNull and any dynamicSchema. Also is not copied the properties fields.gender.format and fields.lastLoginLocation.coordinates.*.type.
   * subscriptionsSchema - all properties
 
 It has a *public* method "copy" that copies the schema data for a destination api key. This method receives an argument that can filter the data to be copied.
