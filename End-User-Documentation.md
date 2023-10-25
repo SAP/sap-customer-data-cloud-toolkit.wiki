@@ -1,38 +1,12 @@
 # Installation
 The steps below describe how to download and install the SAP Customer Data Cloud toolkit Chrome extension.
 
-1. Navigate to the releases page to download the latest release:
-[https://github.tools.sap/SAP/sap-customer-data-cloud-toolkit/releases](https://github.tools.sap/sap/sap-customer-data-cloud-toolkit/releases)
+1. Navigate to the SAP Customer Data Cloud toolkit Chrome Store page:
+[https://chrome.google.com/webstore/detail/sap-customer-data-cloud-t/bdgkgahkohocjopmgdbgjjkagblobafb](https://chrome.google.com/webstore/detail/sap-customer-data-cloud-t/bdgkgahkohocjopmgdbgjjkagblobafb)
 
-2. Expand the **`Assets`** and click **sap-customer-data-cloud-toolkit-&lt;version&gt;.zip** to download the file
+2. Install the extension
 
-![release](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/Installation/release.png)
-
-3. Unzip the **sap-customer-data-cloud-toolkit-&lt;version&gt;.zip** file
-4. Navigate to Google Chrome extensions [chrome://extensions/](https://chrome://extensions/)
-5. Enable the **`Developer mode`** by clicking the switch in the top right of the window
-
-
-![developer_mode](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/Installation/developer_mode.png)
-
-
-6. If you are already using the SAP Customer Data Cloud toolkit chrome extension then click the
-**`Remove`** button; otherwise, ignore this step
-
-
-![chromeExtension](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/Installation/chromeExtension.png)
-
-7. Click the **`Load unpacked`** button in top left of the window
-
-
-![ExtensionsLoadUnpacked](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/UpgradeChromeExtension/UpgradeChrome_LoadUnpacked.png)
-
-8. Go to the **sap-customer-data-cloud-toolkit-&lt;version&gt;.zip** file in the step 3 and select the **`build`** directory to load the extension
-
-
-![buildDirectory](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/Installation/buildDirectory.png)
-
-9. Navigate to [https://console.gigya.com/](https://console.gigya.com/) and login, then check if the SAP Customer Data Cloud toolkit Chrome extension was loaded successfully
+3. Navigate to [https://console.gigya.com/](https://console.gigya.com/) and log in, then check if the SAP Customer Data Cloud toolkit Chrome extension was loaded successfully
 
 ![newVersion](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/SiteDeployer/newVersion.png)
 
