@@ -20,7 +20,7 @@ All functions used to inject the containers and buttons to the SAP Customer Data
 ### src/inject/injectMenu.js
 Functions necessary to inject the menu buttons into the SAP Customer Data Cloud Console DOM, as well show them and hide them when depending on the state of the app.
 
-![SiteDeployer](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/44c737f2-f0f6-44d6-a42e-54b7c368b509)
+![SiteDeployer](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/SiteDeployer.png)
     
 
  
@@ -32,19 +32,19 @@ Functions necessary to inject the main container for the React app.
 
 ### src/inject/navigation.js
 Functions that watch the browser URL hash and show correct containers based on that information, so that the user can not only use the menu buttons but also the back and forward buttons of the browser.
-![SiteDeployerURL](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/65126345-60a2-42de-a031-15faa2b3e23f)
+![SiteDeployerURL](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/SiteDeployerURL.png)
 
 
 
 ### src/inject/injectTopBarMenuPlaceholder.js
 Functions necessary to inject the placeholder for the menu button on the top bar. The button and popup are injected in React, on the src/App.js file by the element "&lt;CredentialsPopoverButton/&gt;".
 
-![TopBarMenuPlaceholder](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/021d2869-90f0-4352-a57e-8c58ed229d27)
+![TopBarMenuPlaceholder](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/TopBarMenuPlaceholder.png)
       
 
 
 ### UML Diagram
-![UMLDiagram](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/75ee1a99-bb2d-4799-9a0b-1dcbcc09b8d5)
+![UMLDiagram](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/UMLDiagram.png)
       
 
 
@@ -53,7 +53,7 @@ The entry point for the React componentes.
 
 
 ### UML Diagram
-![src_App](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/cbeb21c4-83bb-4aeb-b91e-90d8c09b4934)      
+![src_App](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/src_App.png)      
 
  
 
@@ -69,13 +69,13 @@ In this component, the required fields are also checked:
 * Create button will only be enabled when a Site Domain is set, when a Site Structure is selected and when at least one Data Center is selected.
 * Save button will only be enabled when all parent and child sites have a Site Domain set and a Data Center selected.
 
-![SiteDeployerComponent](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/5eebfefb-fcea-416f-8d8d-77e4df6c018a)      
+![SiteDeployerComponent](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/SiteDeployerComponent.png)      
 
 
 #### Data Center selection
 The data center selection was implemented using a MultiComboBox whose values are populated from the dataCenters global state property.
 
-![DataCenterSelection](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/19a8b6bb-6898-4678-a502-cb7558ddc64b)
+![DataCenterSelection](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/DataCenterSelection.png)
       
 The supported data centers are specified in the dataCenters.json file.
 
@@ -88,12 +88,12 @@ Different data centers are supported on different consoles:
 #### Site Structure selection
 The Site Structure selection was implemented using a Dropdown whose values are loaded from the file `src/redux/siteStructures/siteStructures.json` into the Redux siteStructuresSlice that exposes them.
 
-![SiteStructureSelection](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/984e03b7-ad27-4fbb-a2f0-cf78d2a165d9)
+![SiteStructureSelection](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/SiteStructureSelection.png)
       
 
 #### UML Diagram
 
-![SiteUMLDiagram](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/a3e3b3ca-e1b1-414e-86d1-661b685b7d1d)
+![SiteUMLDiagram](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/SiteUMLDiagram.png)
    
 
    
@@ -107,7 +107,7 @@ This component contains the fields that are needed to define a Parent Site in th
 To implement these last two features an ActionSheet was introduced:
 
 
-![CreateParentChildRow](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/776412fb-1d28-4f2d-934b-e2758619fe0e)
+![CreateParentChildRow](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/CreateParentChildRow.png)
      
 
 
@@ -115,7 +115,7 @@ To implement these last two features an ActionSheet was introduced:
 This component is used in the sites-table-parent-row component to show/hide its Child Site list using Arrow Buttons:
 
 
-![ShowHideButtonList](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/8a7fdfed-7b8c-43ab-b3b9-de2a2a1bec7f)
+![ShowHideButtonList](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/ShowHideButtonList.png)
 
 
 
@@ -124,7 +124,7 @@ This component contains the fields that are needed to define a Child Site in the
 To implement this feature an ActionSheet was also used:
 
 
-![DeleteButton](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/347698f7-0ad5-4567-bc6d-19a634f6c5d7)
+![DeleteButton](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/DeleteButton.png)
 
 
 
@@ -256,18 +256,18 @@ Used to configure the reducers exported from all *Slice.js files into the React 
 ### src/components/message-popover-button/message-popover-button.component.jsx
 This component is used to quickly inform the user that an error occurred on a specific Site Deployment creation. It is shown in an additional table column in both sites-table-parent-row and sites-table-child-row components:
 
-![ErrorSiteDeployer](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/5effadcd-5eef-4668-8530-26c0bc1a0186)
+![ErrorSiteDeployer](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/ErrorSiteDeployer.png)
 
 On button click, a ResponsivePopover is shown with the error message details:
 
-![SiteDeployerHoverError](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/5efc9c24-f1b2-4dc3-959c-8f96747c75db)
+![SiteDeployerHoverError](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/SiteDeployerHoverError.png)
 
 
 
 ### src/components/message-list-item/message-list-item.component.jsx
 This component is used to show in detail each error that occurred when the user tried to perform a Site Deployment creation:
 
-![ErrorDetails](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/a7df30e0-b1c4-4a36-a392-48506ca88d56)
+![ErrorDetails](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/ErrorDetails.png)
 
 
 
@@ -280,23 +280,23 @@ Used to show a list of message-list-item components with multiple error messages
 This component is used to show a success message when Site Deployment creation was successful in the Site Deployer component.
 After clicking "Ok", a redirect to the Site Selector page is performed.
 
-![SuccessMessageAllSitesHaveBeenCreated](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/42d4b60b-3ce5-4165-8f45-0bbd1eb5cf0c)
+![SuccessMessageAllSitesHaveBeenCreated](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/SuccessMessageAllSitesHaveBeenCreated.png)
 
 It is also used to show when Email and SMS templates are imported without errors. For Email Templates, the count of the imported templates is also calculated and part of the message:
 
-![SuccessMessageEmailTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/76561aff-6157-4824-95b1-f323fb9a01d8)
+![SuccessMessageEmailTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/SuccessMessageEmailTemplates.png)
 
-![SuccessMessageSMSTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/ca8e8bdc-830f-4499-a20c-493df7b458d0)
+![SuccessMessageSMSTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/SuccessMessageSMSTemplates.png)
 
 In the Email Templates tab and in the SMS Templates tab, it is also used to display Import and Export Errors:
 
-![EmailTemplatesErrorMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/4e9b1f7b-a092-4156-af93-5539ff7dffe6)
+![EmailTemplatesErrorMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/EmailTemplatesErrorMessage.png)
 
-![SMSTemplatesErrorMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/46f85911-2cd6-4fcb-a72e-a4b28c93f56a)
+![SMSTemplatesErrorMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/SMSTemplatesErrorMessage.png)
 
 When only some Email templates were imported, the count of the imported templates is also calculated and part of the message:
 
-![ErrorMessageSomeEmailTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/de5c2f49-e856-466b-bf21-abcc817aadba)
+![ErrorMessageSomeEmailTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/ErrorMessageSomeEmailTemplates.png)
 
 
 
@@ -304,7 +304,7 @@ When only some Email templates were imported, the count of the imported template
 This component is used to display HTML validation erros when importing HTML Email Templates. The user still has the option to continue the import anyway:
 
 
-![ErrorEmailTemplatesImportingEmail](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/a3e90e86-de50-4023-bc2f-26a7c2819ed5)
+![ErrorEmailTemplatesImportingEmail](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/ErrorEmailTemplatesImportingEmail.png)
 
 
 
@@ -314,7 +314,7 @@ This component is used to define the Email templates Export All and Import All b
 
 #### UML Diagram
 
-![Email TemplatesUML](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/f122e28b-6e98-4729-bf16-fc81d6629d72)
+![Email TemplatesUML](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/Email%20TemplatesUML.png)
 
 
 
@@ -324,19 +324,19 @@ This component is used to define the SMS templates Export All and Import All but
 
 #### UML Diagram
 
-![SMS TemplatesUMLDiagram](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/26ba1dff-ade3-4f91-b4c2-1cd2b7c44061)
+![SMS TemplatesUMLDiagram](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/SMS%20TemplatesUMLDiagram.png)
 
 
 
 ### src/components/emails-import-popup/emails-import-popup.component.jx
 In this component, it was implemented the popup used to select a zip file containing the HTML email templates to import, open when the Import All button is clicked:
 
-![SMS EmailTemplatesImport](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/b9e33b0f-1cca-4a1d-8e83-26ef148cd327)
+![EmailTemplatesImport](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/EmailTemplatesImport.png)
 
 ### src/components/sms-import-popup/sms-import-popup.component.jx
 In this component, it was implemented the popup used to select a zip file containing the HTML SMS templates to import, open when the Import All button is clicked:
 
-![SMSTemplatesImport](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/b46504c1-e1ce-4e61-839f-da210a63d632)
+![SMSTemplatesImport](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/SMSTemplatesImport.png)
 
 
 
@@ -345,7 +345,7 @@ With this component, it is implemented the credentials form where users must inp
 When the app starts, these fields are automatically filled with the user and secret key of the logged user.
 
 
-![credentialsPopUp](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/0246ad96-7b9a-48e3-b732-2f46a8c0ac58)
+![credentialsPopUp](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/credentialsPopUp.png)
 
 
 
@@ -353,7 +353,7 @@ When the app starts, these fields are automatically filled with the user and sec
 This component consists in a toggle button that opens and closes a responsive popover who wraps the credentials popup component:
 
 
-![CreadentialsIcon](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/2139a441-f827-4ee0-b0b9-7af47c65a8c8)
+![CreadentialsIcon](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/CreadentialsIcon.png)
 
 
 
@@ -361,7 +361,7 @@ This component consists in a toggle button that opens and closes a responsive po
 This component is used to display an error message when the user is performing an action that requires its credentials but these are empty.
 It consists of a wrapper for the dialog-message-dialog.component.jsx specifically parametrised to show this particular error case.
 
-![ErrorPleaseInsertCredentials](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/8cf8d14d-38ed-448e-b923-2ce254cfb9f6)
+![ErrorPleaseInsertCredentials](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/ErrorPleaseInsertCredentials.png)
 
 
 
@@ -370,17 +370,17 @@ This component is used to show a confirmation Popup when the rollback action fai
 The popup locks the screen until the user checks the acceptance Checkbox which will enable the Confirm button. On checking the Checkbox, the site list is automatically copied to the clipboard with a Toast getting shown informing that that action was performed.
 
 
-![RemovingSitesError](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/b2f34018-77a0-429d-a01d-b882357ec835)
+![RemovingSitesError](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/RemovingSitesError.png)
 
 ### src/routes/copyConfigurationExtended/copy-configuration-extended.component.jsx
 This is the Copy Configuration Extended page main component.
 It consists of a container for displaying the current site information and an input to search for the target api keys, a container to display the configuration trees and their checkboxes and a bar with the Save and Cancel buttons. Also makes available to the user a checkbox to select or unselect all configuration checkboxes:
 
 
-![CopyConfigurationExtended](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/71ed5f03-48ad-4e73-b409-66d696484230)
+![CopyConfigurationExtended](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/CopyConfigurationExtended.png)
 
 #### UML Diagram
-![Copy Config Extended](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/b1935577-9d5a-449c-97e0-f7b377235c56)
+![Copy Config Extended](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/Copy%20Config%20Extended.png)
 
 
 ### src/components/configuration-tree/configuration-tree.component.jsx
@@ -443,36 +443,36 @@ Cypress file with Site Deployer end-to-end tests implementation.
 This cypress file is used to demonstrate all the features that were built.
 To run this file, first you will need to comment the line '*excludeSpecPattern : ['cypress/e2e/e2e_full_testing.cy.js']* ' that is in located on the file *cypress.config.js* on the root of project.
 
-![CypressConfigFile](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/e4625db6-21db-4058-b537-60746521341b)
+![CypressConfigFile](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/CypressConfigFile.png)
 
 This will enable you to run the cypress spec when you run the command *npm run cypress:open*
 
 The next step is adding your gigya credentials on the .env file.
 
-![EnvFile](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/342fc49f-fd02-46b1-91a6-b937af479396)
+![EnvFile](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/EnvFile.png)
 
 The credentials will be used to log-in on gigya when you run the tests.
 After the credentials are inserted on gigya during the test, there will be the need to insert an authentication code that will be send to the user that matches the credentials, this is required to continue the testing. 
 
-![AutenticationGigya](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/eeb6b067-9db6-4122-a95b-851158787393)
+![AutenticationGigya](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/AutenticationGigya.png)
 
 
 The flow that will be tested in this file is:
 Creating a Site using *Site Deployer:*
 
-![CreateSiteSiteDeployer](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/716a0f64-87c5-4611-8f18-9e1201d2d12c)
+![CreateSiteSiteDeployer](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/CreateSiteSiteDeployer.png)
 
 Exporting and importing templates from *Email Templates*:
 
-![ImportEmailTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/056b3098-b832-485d-a460-063df06c16ba)
+![ImportEmailTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/ImportEmailTemplates.png)
 
 Exporting and importing templates from *SMS Templates*:
 
-![ImportSMSTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/86d0081c-f7b0-455f-8fd2-d56e7b2754a3)
+![ImportSMSTemplates](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/ImportSMSTemplates.png)
 
   Lastly, deleting the site that was created for testing purposes
 
-![DeleteSites](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/c3dd1178-f9aa-448b-b579-6d4929bea07f)
+![DeleteSites](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/DeleteSites.png)
 
 
 ### cypress/e2e/e<a href="http://e2e_site_deployer_tests.cy">mailTemplatesTests.cy</a>.js
@@ -525,7 +525,7 @@ The site deployer service is responsible for handling the site-related features,
 
 
 #### Architecture
-![Site DeployerArchitectureToolkit](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/Site%20DeployerArchitectureToolkit.png?raw=true)
+![Site DeployerArchitectureToolkit](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/Site%20DeployerArchitectureToolkit.png)
 
 
 #### Site Manager
@@ -543,9 +543,9 @@ Each response also contains a string attribute called "siteUiId" that will conta
 
 
 ##### Create argument payload
-![SiteManagerPayload](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/01508a02-a75b-45c7-b532-50d834f07c10)
+![SiteManagerPayload](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/SiteManagerPayload.png)
 
-The json payload contains an array of sites to be created and some authentication/identification atributes: partner id is the identifier of the partner where the sites will be created; the userKey and secret are the data used to perform the authentication to use the gigya's rest API. These attributes are mandatory.
+The json payload contains an array of sites to be created and some authentication/identification attributes: partner id is the identifier of the partner where the sites will be created; the userKey and secret are the data used to perform the authentication to use the gigya's rest API. These attributes are mandatory.
 
 Each sites array instance contains the information of the parent site (baseDomain, description, dataCenter and *tempId*) and also a list of child sites, each one containing the same information as the parent site. All these attributes are mandatory to be provided, except *description* and *tempId*.
 
@@ -583,7 +583,7 @@ The zip file will have a directory for each email template that will contain an 
 The following image shows an example of the content of the zip file:
 
 
-![EmailTemplatesZipFile](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/3d27d021-901f-41f2-83da-6f15a4f5b264)
+![EmailTemplatesZipFile](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/EmailTemplatesZipFile.png)
 
 The email templates service is also responsible for importing all the email templates from a zip file uploaded by the user.
 
@@ -593,7 +593,7 @@ A common use case for this service is when a user needs to change or add a sente
 
 
 #### Architecture
-![emailTemplatesArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/emailTemplatesArchitecture.png?raw=true)
+![emailTemplatesArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/emailTemplatesArchitecture.png)
 
 
 #### Email Manager
@@ -619,7 +619,7 @@ When importing, the templates inside the zip file will be imported, existing tem
 The *EmailTemplateNameTranslator* class translates the templates internal names, used by gigya, to the names that can be seen in the UI, to allow the user to easily identify them. The templates' internal names are translated to the following names:
 
 
-![EmailTemplateEmailList](https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/37254615/242260bd-3437-46b0-8fb1-27b92e710dc8)
+![EmailTemplateEmailList](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/EmailTemplateEmailList.png)
 
 It also translates the template's name, that can be seen in the UI, to the template's internal name used by gigya.
 
@@ -654,7 +654,7 @@ When importing, all the templates inside the zip file will be imported, and exis
 
 
 #### Architecture
-![SmsTemplatesArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/SmsTemplatesArchitecture.png?raw=true)
+![SmsTemplatesArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/SmsTemplatesArchitecture.png)
 
 
 #### SMS Manager
@@ -685,7 +685,7 @@ It is used to verify if there is a new SAP Customer Data Cloud toolkit release v
 
 
 #### Architecture
-![GitHubArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/GitHubArchitecture.png?raw=true)
+![GitHubArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/GitHubArchitecture.png)
 
 
 #### GitHub Manager
@@ -711,7 +711,7 @@ The copy configuration extended service is an extension to the already existing 
 
 #### Architecture
 
-![CopyConfigArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/CopyConfigArchitecture.png?raw=true)
+![CopyConfigArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/CopyConfigArchitecture.png)
 
 
 #### Config Manager
