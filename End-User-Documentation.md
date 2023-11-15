@@ -89,6 +89,8 @@ The following image shows an example of the content of the zip file:
 
 <img width="267" alt="Screenshot 2023-11-15 at 14 04 41" src="https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/139251295/a277c19c-6f6c-4724-8028-f2361b64a38a">
 
+Note that the "PasswordResetNotification" template is not available on the standard CDC Email Templates UI.
+
 4. To import a new email template click on the button **`Import All`**
 
 ![Import_button](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/EmailTemplates/Import_button.png)
