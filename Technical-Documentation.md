@@ -584,6 +584,7 @@ The following image shows an example of the content of the zip file:
 
 <img width="267" alt="Screenshot 2023-11-15 at 14 04 41" src="https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/139251295/13e5a24a-7f2d-418e-a6b1-ee8eeda0f6ad">
 
+
 The email templates service is also responsible for importing all the email templates from a zip file uploaded by the user.
 
 Additionally, the email templates are validated to the check if they are syntactically well-formed, during the import.
