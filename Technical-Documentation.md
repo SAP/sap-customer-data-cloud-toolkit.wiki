@@ -582,8 +582,7 @@ The zip file will have a directory for each email template that will contain an 
 
 The following image shows an example of the content of the zip file:
 
-
-![EmailTemplatesZipFile](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/EmailTemplatesZipFile.png)
+<img width="267" alt="Screenshot 2023-11-15 at 14 04 41" src="https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/139251295/13e5a24a-7f2d-418e-a6b1-ee8eeda0f6ad">
 
 The email templates service is also responsible for importing all the email templates from a zip file uploaded by the user.
 
