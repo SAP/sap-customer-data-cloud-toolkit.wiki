@@ -84,7 +84,11 @@ The Email Templates functionality can be used to import and export custom email 
 ![EmailTemplates_TabMenu](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/EmailTemplates/EmailTemplates_TabMenu.png)
 
 2. You can choose to export the templates that are already implemented or you can import new email templates
-3. If you choose to export the email templates the current email templates folder **cdc-toolkit-email-templates.zip** will be downloaded
+3. If you choose to export the email templates the current email templates folder **cdc-toolkit-email-templates.zip** will be downloaded.
+The following image shows an example of the content of the zip file:
+
+<img width="267" alt="Screenshot 2023-11-15 at 14 04 41" src="https://github.com/SAP/sap-customer-data-cloud-toolkit/assets/139251295/a277c19c-6f6c-4724-8028-f2361b64a38a">
+
 4. To import a new email template click on the button **`Import All`**
 
 ![Import_button](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/EmailTemplates/Import_button.png)
