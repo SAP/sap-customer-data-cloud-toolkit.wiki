@@ -25,4 +25,6 @@ It is a Chrome extension for the SAP Customer Data Cloud console. The design lan
 * **[Install from the Chrome Web Store](https://chrome.google.com/webstore/detail/sap-customer-data-cloud-t/bdgkgahkohocjopmgdbgjjkagblobafb)**
 * **[Documentation](https://github.com/SAP/sap-customer-data-cloud-toolkit/wiki/End-User-Documentation)**
 * **[Open Issues](https://github.com/SAP/sap-customer-data-cloud-toolkit/issues)**
+* **[Support Team](anon_9ebcfd1a0486499@global.corp.sap)**
+* **[SAP Customer Data Cloud Documentation](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD)**
 * **[SAP Partner Edge Portal](https://partneredge.sap.com/en/library/assets/partnership/dgl/47/33/SAP1014733.html)**
