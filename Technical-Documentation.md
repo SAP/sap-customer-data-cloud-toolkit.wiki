@@ -1,10 +1,23 @@
 # Chrome Extension
 
+## Main Features Description
+It is a Chrome extension for the SAP Customer Data Cloud console. The design language is the same used in the SAP Customer Data Cloud console, to decrease learning time and to facilitate the add-ons integration in the existing UI.
 
+**Site Deployer:** Easily create big and complex site structures with patterns based on existing best practices instead of creating sites one by one manually.
 
-### build
+**Copy Configuration Extended:** The same functionality of "Copy Configuration" but with a "1 to many" approach, adding missing functionalities (copy Site Policies, Social Providers, E-mail Templates).
 
+**Export / Import E-mail Templates:** Export and import e-mail templates in bulk, reducing human error and increasing productivity
 
+**Export / Import SMS Templates:** Export and import SMS templates in bulk, reducing human error and increasing productivity
+
+**Site deployer integration with Copy Configuration:** Integration with “Copy Configuration Extended” using a “Main Template” to deploy sites with custom configurations.
+
+## Architecture
+
+![CDCTOOLBOX Architecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Home/CDC%20Toolbox%20Architecture%203.drawio.png?raw=true)
+
+## build
 
 ### scripts/postbuild.js
 Use the Chrome Extension manifest file `"/public/manifest.json"` to update the `"/build/manifest.json"` file with the generated script files from `"static/js"` and `"static/css"`.
