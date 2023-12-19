@@ -20,6 +20,13 @@ It is a Chrome extension for the SAP Customer Data Cloud console. The design lan
 
 * **Site deployer integration with Copy Configuration:** Reduces the duration of the time-consuming and error-prone task of creating big and complex site structures with custom configurations from other sites that already exist according to the best practices can reduce the effort from 3 to 4 days to some hours or minutes.
 
+# Value Proposition
+
+* Accelerates time-to-value
+* Accelerates knowledge dissemination and reduces the cost of delivery
+* Removes human error from a time-consuming task, saving time and increasing productivity resulting in the delivery of more projects
+* Flattens the learning curve and removes the unknowns.
+
 # Additional Resources
 
 * **[Install from the Chrome Web Store](https://chrome.google.com/webstore/detail/sap-customer-data-cloud-t/bdgkgahkohocjopmgdbgjjkagblobafb)**
