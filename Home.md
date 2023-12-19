@@ -4,9 +4,9 @@
 
 # Overview
 
-SAP Customer Data Cloud toolkit is an automation open-source project to add new functionalities and improve existing ones in the SAP Customer Data Cloud product. It’s used to remove repetitive and manual tasks by implementing best practices while improving quality, productivity and well-being.
+SAP Customer Data Cloud toolkit is an open-source tool designed to enhance the SAP Customer Data Cloud solution. It automates tasks, enhances functionality, and promotes best practices, reducing manual work and improving quality, productivity, and user well-being.
 
-It is a Chrome extension for the SAP Customer Data Cloud console. The design language is the same used in the SAP Customer Data Cloud console, to decrease learning time and to facilitate the add-ons integration in the existing UI.
+It is a Chrome extension for the SAP Customer Data Cloud console that maintains a consistent design language with the product, making it easy to learn and integrate add-ons seamlessly into the existing user interface.
 
 # Features
 
