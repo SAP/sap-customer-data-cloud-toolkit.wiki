@@ -1,9 +1,8 @@
-# SAP Customer Data Cloud toolkit
 SAP Customer Data Cloud toolkit is an automation project to add new functionalities and improve existing ones in the SAP Customer Data Cloud product. It’s used to remove repetitive and manual tasks by implementing best practices while improving quality, productivity and well-being.
 
 Using agile methodologies, we have a controlled automation project creating a perfect environment for: tech skills improvement, x-cross team integration with the product team and our CX hub, improving the quality development process for new SAP Customer Data Cloud opportunities and the team motivation to focus on quality and customer satisfaction.
 
-## Business Value
+# Business Value
 This project is being developed to remove repetitive and manual tasks by implementing best practices while improving quality, productivity and well-being.
 
 
@@ -18,7 +17,7 @@ This project is being developed to remove repetitive and manual tasks by impleme
 **Site deployer integration with Copy Configuration:** Reduces the duration of the time-consuming and error-prone task of creating big and complex site structures with custom configurations from other sites that already exist according to the best practices can reduce the effort from 3 to 4 days to some hours or minutes.
 
 
-## Main Features Description
+# Main Features Description
 It is a chrome extension for the SAP Customer Data Cloud console. The design language is the same used in the SAP Customer Data Cloud console, to decrease learning time and to facilitate the add-ons integration in the existing UI.
 
 **Site Deployer:** Easily create big and complex site structures with patterns based on existing best practices instead of creating sites one by one manually.
