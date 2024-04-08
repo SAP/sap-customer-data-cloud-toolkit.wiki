@@ -8,6 +8,8 @@ SAP Customer Data Cloud toolkit is an open-source tool designed to enhance the S
 
 It is a Chrome extension for the SAP Customer Data Cloud console that maintains a consistent design language with the product, making it easy to learn and integrate add-ons seamlessly into the existing user interface.
 
+<a href="https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/screenshots/Site-Deployer.png"><img src="https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/screenshots/Site-Deployer.png" alt="Site Deployer" height="350"></a><a href="https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/screenshots/Export-Import-SMS-E-mail-Templates.png"><img src="https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/screenshots/Export-Import-SMS-E-mail-Templates.png" alt="Import/Export SMS and E-mail templates" height="350"></a><a href="https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/screenshots/Copy-Config-Extended.png"><img src="https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/screenshots/Copy-Config-Extended.png" alt="Copy Configuration extended" height="350"></a>
+
 # Features
 
 * **Export / Import E-mail Templates:** Export and import e-mail templates in bulk, reducing human error and increasing productivity. Depending on the number of languages, reduces effort from ½ day to 2 days to some seconds.
