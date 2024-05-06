@@ -4,10 +4,7 @@ The steps below describe how to download and install the SAP Customer Data Cloud
 1. Navigate to the SAP Customer Data Cloud toolkit Chrome Store page and install the extension:
 [https://chrome.google.com/webstore/detail/sap-customer-data-cloud-t/bdgkgahkohocjopmgdbgjjkagblobafb](https://chrome.google.com/webstore/detail/sap-customer-data-cloud-t/bdgkgahkohocjopmgdbgjjkagblobafb)
 
-2. Navigate to [https://console.gigya.com/](https://console.gigya.com/) and log in, then check if the SAP Customer Data Cloud toolkit Chrome extension was loaded successfully
-
-![newVersion](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/SiteDeployer/newVersion.png)
-
+2. Navigate to [https://console.gigya.com/](https://console.gigya.com/) and log in, then check if the new features are available to validate if the SAP Customer Data Cloud toolkit Chrome extension was loaded successfully
 
 # Site Deployer
 The Site Deployer functionality can be used to create sites in bulk and also generate site structures based on best
