@@ -353,15 +353,6 @@ In this component, it was implemented the popup used to select a zip file contai
 
 
 
-### src/components/credentials-popover/credentials-popover.component.jsx
-With this component, it is implemented the credentials form where users must input their user key and secret key.
-When the app starts, these fields are automatically filled with the user and secret key of the logged user.
-
-
-![credentialsPopUp](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/credentialsPopUp.png)
-
-
-
 ### src/components/credentials-popover-button/credentials-popover-button.component.jsx
 This component consists in a toggle button that opens and closes a responsive popover who wraps the credentials popup component:
 
