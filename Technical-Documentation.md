@@ -827,6 +827,18 @@ This feature supports the existence of variables in a dataflow. Any name that ap
 During the copy, when a variable is detected its placeholder is replaced with the variable's value. It's possible to copy a dataflow template to several destination sites and each one will have its specific values.
 
 
+#### Rule Based Authentication
+The *Rba* class handles the copy of the rule based authentication related data.
+
+It has a *public* method "copy" that copies the rule based authentication data, for a destination api key that corresponds to a parent site. It is not possible to copy rule based authentication data to a child site.
+This data is composed by 3 parts:
+* Account Takeover Protection - Obtained from the method accounts.rba.riskAssessment.getConfig
+* Unknown Location Notification - Obtained from the method accounts.getPolicies, it is used the property security.sendUnknownLocationNotification of the response
+* RBA Rules and Settings - Obtained from the method accounts.rba.getPolicy
+The copy is done sending a separate request for each data part.
+This method receives an argument that can filter the rule based authentication data to be copied.
+
+
 #### Info
 The *Info* class reads all the "copiable" properties of a site.
 It has a *public* method "get" that calls all the configuration classes to read the "copiable" properties they are responsible for and returns a structure with the existing properties. This structure will be used by the UI to generate the configurations checkboxes tree.
