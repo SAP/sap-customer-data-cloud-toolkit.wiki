@@ -201,23 +201,6 @@ If you try, an error message is presented
 
 ![CopyConfiguration_ErrorMessage](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/CopyConfigurationExtended/CopyConfiguration_ErrorMessage.png)
 
-# Use Different Credentials
-To use the SAP Customer Data Cloud toolkit Chrome extension, you must set the **`User Key`** and **`Secret Key`** that will be used to complete the requests.
-
-1. On the top bar of the SAP Customer Data Cloud Console, you can see a new button that is now available
-
-![DifferentCredentials_FridgeIcon](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/DifferentCredentials/DifferentCredentials_FridgeIcon.png)
-
-2. After clicking the button, a popover will appear for you to configure your credentials
-
-![emptyCredentials](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/DifferentCredentials/emptyCredentials.png)
-
-3. Please set your SAP Customer Data Cloud user credentials
-
-![filledCredentials](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/DifferentCredentials/filledCredentials.png)
-
-4. You can now use SAP Customer Data Cloud toolkit
-
 # Usage Tracker
 After a successful use of the tool, you are prompted to send a tracking e-mail to measure usage so that we can continue to improve this project.
 If you don't have a default e-mail client application configured, this popup will appear:
