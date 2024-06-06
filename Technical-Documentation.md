@@ -692,32 +692,6 @@ It returns a promise with the gigya server response.
 The *SMS* class is the gigya client to get and set all the SMS templates of a site.
 
 
-### GitHub
-The GitHub service is responsible to interact with the GitHub server.
-It is used to verify if there is a new SAP Customer Data Cloud toolkit release version available to warn the user that he should update its chrome extension.
-
-
-#### Architecture
-![GitHubArchitecture](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/GitHubArchitecture.png)
-
-
-#### GitHub Manager
-The *GitHub Manager* class is the service facade, that serves all the calls from the UI.
-It has a *public* method "getLatestReleaseInformation" that checks if there is a new SAP Customer Data Cloud toolkit release version available, using the *GitHubClient* class. It returns an object with the following information:
-
-  * isNewReleaseAvailable (boolean) : true if a new release version is available; false otherwise
-  
-  * latestReleaseVersion     (string)     : the release version
-  
-  * latestReleaseUrl            (string)     : the url to get the latest release
-
-
-
-#### GitHub Client
-The *GitHub Client* class is the github server client to get the releases information.
-
-
-
 ### Copy Configuration Extended
 The copy configuration extended service is an extension to the already existing gygia's copy configuration feature. It copies the same data and more.
 
