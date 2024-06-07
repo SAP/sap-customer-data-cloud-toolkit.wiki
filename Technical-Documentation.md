@@ -378,7 +378,7 @@ The popup locks the screen until the user checks the acceptance Checkbox which w
 
 ### src/routes/copyConfigurationExtended/copy-configuration-extended.component.jsx
 This is the Copy Configuration Extended page main component.
-It consists of a container for displaying the current site information and an input to search for the target api keys, a container to display the configuration tree and their checkboxes and a bar with the Save and Cancel buttons. Also makes available to the user a checkbox to select or unselect all configuration checkboxes and a button to unselect all links and credentials' configuration:
+It consists of a container for displaying the current site information and an input to search for the target api keys, a container to display the configuration tree and their checkboxes and a bar with the Save and Cancel buttons. Also makes available to the user a checkbox to select or unselect all configuration checkboxes and a button to unselect all links and credentials' configuration, more specifically Social Identities, some email links and some policies' links:
 
 
 ![CopyConfigurationExtended](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/CopyConfigurationExtended.png)
