@@ -353,14 +353,6 @@ In this component, it was implemented the popup used to select a zip file contai
 
 
 
-### src/components/credentials-popover-button/credentials-popover-button.component.jsx
-This component consists in a toggle button that opens and closes a responsive popover who wraps the credentials popup component:
-
-
-![CreadentialsIcon](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/Technical_Documentation/CreadentialsIcon.png)
-
-
-
 ### src/components/credentials-error-dialog/credentials-error-dialog.component.jsx
 This component is used to display an error message when the user is performing an action that requires its credentials but these are empty.
 It consists of a wrapper for the dialog-message-dialog.component.jsx specifically parametrised to show this particular error case.
@@ -941,5 +933,3 @@ The steps below describe how to download and install the SAP Customer Data Cloud
 ![buildDirectory](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/Installation/buildDirectory.png)
 
 9. Navigate to [https://console.gigya.com/](https://console.gigya.com/) and login, then check if the SAP Customer Data Cloud toolkit Chrome extension was loaded successfully
-
-![newVersion](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/SiteDeployer/newVersion.png)
