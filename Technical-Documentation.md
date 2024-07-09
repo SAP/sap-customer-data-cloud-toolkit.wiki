@@ -784,7 +784,7 @@ It has a *public* method "copy" that copies the communication data, one by one, 
 
 When copying the channels to a parent site all the data is copied; no channels are copied to a child site. 
 
-When copying the topics to a parent site all the data is copied, except the *CommunicationSettings.*.dependsOn* and *CommunicationSettings.*.lastModified* properties; but when copying the topics to a child site only the property *isActive* can be copied.
+When copying the topics to a parent site all the data is copied, but when copying the topics to a child site no data is copied.
  
 
 #### Webhooks
