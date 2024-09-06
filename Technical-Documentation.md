@@ -839,24 +839,52 @@ The service will keep track of the data already returned to know how to read the
 
 
  
+
 ### Tracker
-The Tracker module is responsible to prepare an email to be sent by the user to allow the track of the application usage.
+The Tracker module is responsible for collecting anonymous usage data. It uses the `@sap_oss/automated-usage-tracking-tool` library to track various features within the application.
 
-It has a *public* method "reportUsage" that will open the user's client email application and prepare an email to be sent to an internal SAP email distribution list with the subject and the static message filled, the user just need to append the project name to the message and send the email.
+#### How It Works
 
-The email is generated only in case of success using any feature and does not have any personal data besides the sender's email.
-If the user do not have its email client application configured the first time the email is generated the email client application will open and requests to user to configure it, it's necessary to configure the user's email so the application can sent an email.
+1. **Tracker Initialization**: The tracker is initialized based on the environment variables specified in the `.env` file.
+2. **Consent Confirmation**: Upon loading the application, a consent confirmation is requested from the user. This is done with the `requestConsentConfirmation` method. The tracker will show a message requesting consent, where the user needs to press a button to confirm.
+3. **Usage Tracking**: The tracker provides a `trackUsage` method, which is used throughout the app to track the usage of specific features.
 
-  <ac:image ac:height="250">
-    <ri:attachment ri:filename="image2023-4-12_16-45-5.png"/>
-  </ac:image>
+#### Affected Files
 
-For example, the user can select the option Microsoft Exchange and fill the user's SAP email.
-After configured the email window will be something like
+- `/src/lib/tracker.js`: Contains the core logic to integrate the automated usage tracking tool, including initialization, consent confirmation request, and usage tracking functions.
+- `/src/App.js`: The initial call for consent confirmation is included in the App component.
+- **Usage Throughout the Application**: Calls to the `trackUsage` function are used in various components to track feature usage.
+- `.release-it.json`: The `REACT_APP_RELEASE_BUILD=true` variable was added to the release-it configuration to enable API key switching during the build phase.
 
-  <ac:image ac:height="250">
-    <ri:attachment ri:filename="image2023-4-12_18-23-24.png"/>
-  </ac:image>
+#### Usage Example
+
+The `trackUsage` function is used throughout different parts of the code to track feature usage. Ensure it is called as shown in the example below:
+
+```javascript
+import { trackUsage } from './lib/tracker';
+
+// ... in some feature file
+await trackUsage({ featureName: <your-feature-name> });
+```
+#### API Key and Data Center Switching
+
+Because the tracker is initialized based on the environment settings, it requires API keys and data center configurations specified in the `.env` file. The application reads different keys and data centers based on whether it is in production or development mode.
+
+In addition, the API keys and data center required for the tracker will be changed automatically when releasing a new version. The release script will set a build-time environment variable (`REACT_APP_RELEASE_BUILD`), which will automatically use the production API key and data center for the build. Other builds, where this environment variable is not set, will use the development API key and data center.
+
+#### Configuration
+
+Create or update the `.env` file with the following variables for the configurations:
+
+```plaintext
+# Configuration for Development
+REACT_APP_TRACKER_API_KEY_DEV=<your-development-api-key>
+REACT_APP_TRACKER_DATA_CENTER_DEV=<your-development-data-center>
+
+# Configuration for Production
+REACT_APP_TRACKER_API_KEY_PROD=<your-production-api-key>
+REACT_APP_TRACKER_DATA_CENTER_PROD=<your-production-data-center>
+```
 
 
 
