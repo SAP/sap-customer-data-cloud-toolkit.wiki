@@ -823,6 +823,27 @@ The copy is done sending a separate request for each data part.
 This method receives an argument that can filter the rule based authentication data to be copied.
 
 
+#### Recaptcha 
+
+The RecaptchaConfiguration class is responsible for managing the copying of reCAPTCHA-related data between sites.
+
+The copy method is designed to copy reCAPTCHA configurations from one site (parent site) to another.
+
+The data copied is divided into three main parts:
+1. reCAPTCHA Configuration:
+    * This part of the data is obtained using the admin.captcha.getConfig method. The configuration defines how reCAPTCHA is enabled and set up on the parent site.
+2. Security and Registration Policies:
+    * These policies are retrieved using the accounts.getPolicies method. Specifically, the method retrieves security configurations such as CAPTCHA enforcement during registration and security questions.
+3. Risk Providers Configuration:
+    * This data is obtained using the admin.riskProviders.getConfig method. It deals with providers that assess the security risks associated with the site, allowing the configuration of external providers for enhanced risk assessment.
+
+Each of these data parts is copied separately to the target site via individual API requests.
+
+Example of Copy Operations:
+* reCAPTCHA Config: The reCAPTCHA settings (like API keys, secret, and configuration details) are copied from the source site to the destination using admin.captcha.setConfig.
+* Security Policies: Policies related to CAPTCHA enforcement and other registration-related security settings are set on the target site using accounts.setPolicies.
+* Risk Providers: Configuration for risk providers (such as external services that evaluate risk) is copied using admin.riskProviders.setConfig.
+
 
 #### Info
 The *Info* class reads all the "copiable" properties of a site.
