@@ -841,8 +841,6 @@ Example of Copy Operations:
 * reCAPTCHA Config: The reCAPTCHA settings (like API keys, secret, and configuration details) are copied from the source site to the destination using admin.captcha.setConfig.
 * Security Policies: Policies related to CAPTCHA enforcement and other registration-related security settings are set on the target site using accounts.setPolicies.
 * Risk Providers: Configuration for risk providers (such as external services that evaluate risk) is copied using admin.riskProviders.setConfig.
-The method ensures that each configuration is copied successfully by checking the responses from the API. If any step fails, an error is logged and thrown
-
 
 
 #### Info
