@@ -515,6 +515,11 @@ SMS Templates:
 The services layer is decoupled from the UI layer and contains the business logic of the different services. It is also responsible for interacting with the Gigya's rest API server.
 
 
+### Prettier
+The prettier is responsible for formatting the code that is inside the UI Builder, inside the Javascript tab.
+There is two buttons that split the functionality of the prettier service.
+When the user is on the UI Builder tab there is a button that is named "Prettify All Screen-Sets’ Javascript.", when the user presses that button the javascript inside all the Screen-Sets will be formatted, showing a success popUp with a list of all the screen-sets that contain javascript and were prettified.
+When the user enters a specific screen-set the button will change it's name to "Prettify Javascript", and when clicked it will format only the javascript inside that screen-set.
 
 ### Site Deployer
 The site deployer service is responsible for handling the site-related features, e.g. site creation, site removal, and site configuration.
