@@ -215,7 +215,7 @@ After configured, the email window will be something like this:
 
 2. Just fill in the name of the project you are working on and hit send.
 
-#Prettiier
+# Prettier
 After successfully installing the extension, you can navigate to the UI Builder tab, inside you will see a button called "Prettify All Screen-Sets’ Javascript".
 When clicked it will format all the javascript inside all the Screen-Sets using prettier. If successfull it will show you a PopUp with all the Screen-Sets that were formatted. If there is an error on a single Screen-Set it will show a PopUp explaining where the error is.
 When the user enters a Screen-Set, the button will change it's name to "Prettify Javascript". The functionality will remain the same except it will only format the screen the user is on.
