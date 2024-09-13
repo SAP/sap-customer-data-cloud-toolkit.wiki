@@ -516,10 +516,17 @@ The services layer is decoupled from the UI layer and contains the business logi
 
 
 ### Prettier
-The prettier is responsible for formatting the code that is inside the UI Builder, inside the Javascript tab.
+The prettier is responsible for formatting the code that is inside the UI Builder, on the Javascript tab.
 There is two buttons that split the functionality of the prettier service.
-When the user is on the UI Builder tab there is a button that is named "Prettify All Screen-Sets’ Javascript.", when the user presses that button the javascript inside all the Screen-Sets will be formatted, showing a success popUp with a list of all the screen-sets that contain javascript and were prettified.
-When the user enters a specific screen-set the button will change it's name to "Prettify Javascript", and when clicked it will format only the javascript inside that screen-set.
+When the user is on the UI Builder tab there is a button that is named "Prettify All Screen-Sets’ Javascript.", when the user presses that button the Javascript inside all the Screen-Sets will be formatted, showing a success popUp with a list of all the screen-sets that contain javascript and were prettified.
+When the user enters a specific screen-set the button will change it's name to "Prettify Javascript", and when clicked it will format only the Javascript inside that screen-set.
+If there is no Javascript on this screen-set, a popUp will show the user that there were no changes in the Javascript.
+
+#### PrettierFormatter
+The PrettierFormatter class is responsible for formatting the code inside a screen-set using prettier.
+
+It has a public method that receives all the screen-sets given the apikey the site the user is currently, and if the user is inside a screen-set, the method will also receive the screen-set he is currently in.
+
 
 ### Site Deployer
 The site deployer service is responsible for handling the site-related features, e.g. site creation, site removal, and site configuration.
