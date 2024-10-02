@@ -924,8 +924,17 @@ REACT_APP_TRACKER_DATA_CENTER_PROD=<your-production-data-center>
 
 
 ## Application release
-To release a new application version was decided that, as pre-requisite, the code should be committed on the main branch.
-To start the release process the user should open a terminal window, checkout the main branch and execute the following command:
+To release a new application version was decided that, as pre-requisite, the code should be committed on the dev branch, then do a PR so that the main branch is updated with the latest changes.
+To start the release process the user should have a GITHUB_TOKEN, to create one follow these steps (if the user already has one he can skip the step):
+1. Go to your github.com account
+2. Click on the account avatar and go to the "Settings" option
+3. Click on the last option "Developer Settings"
+4. Click on the "Personal access tokens" and choose "Tokens (classic)"
+5. Select the "Generate new token" dropBox and select the "Generate new token (classic)" option
+6. Select the expiration date of the token and select the "repo" checkBox then hit the "Generate Token" button
+7.Copy the Github token and open a terminal window to write "export GITHUB_TOKEN=<GITHUB_TOKEN>" if you are using a windows OS change the export to set so that the command is like this "set GITHUB_TOKEN=<GITHUB_TOKEN>"
+
+After you check that the GITHUB_TOKEN is properly set, checkout the main branch and execute the following command:
 <pre>npm run release -- &lt;version&gt;</pre>
 Where &lt;version&gt; can have one of the following values:
 
@@ -995,3 +1004,10 @@ The steps below describe how to download and install the SAP Customer Data Cloud
 ![buildDirectory](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/Installation/buildDirectory.png)
 
 9. Navigate to [https://console.gigya.com/](https://console.gigya.com/) and login, then check if the SAP Customer Data Cloud toolkit Chrome extension was loaded successfully
+
+10. Check if all the features are working properly
+
+11. See if the usage tracker is working and is saved on localStorage.
+
+12.To check, inspect the gigya page, click on the "Application" tab then go to the "LocalStorage" dropbox and click on "https://console.gigya.com" option and see if the "usageTracker" is saved.
+
