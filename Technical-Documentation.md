@@ -932,7 +932,8 @@ To start the release process the user should have a GITHUB_TOKEN, to create one 
 4. Click on the "Personal access tokens" and choose "Tokens (classic)"
 5. Select the "Generate new token" dropBox and select the "Generate new token (classic)" option
 6. Select the expiration date of the token and select the "repo" checkBox then hit the "Generate Token" button
-7.Copy the Github token and open a terminal window to write "export GITHUB_TOKEN=<GITHUB_TOKEN>" if you are using a windows OS change the export to set so that the command is like this "set GITHUB_TOKEN=<GITHUB_TOKEN>"
+7. Copy the Github token and open a terminal window to write "export GITHUB_TOKEN=<GITHUB_TOKEN>" if you are using a windows OS change the export to set so that the command is like this "set GITHUB_TOKEN=<GITHUB_TOKEN>"
+8. To check if the GITHUB_TOKEN is properly set write on the terminal window "echo $GITHUB_TOKEN"
 
 After you check that the GITHUB_TOKEN is properly set, checkout the main branch and execute the following command:
 <pre>npm run release -- &lt;version&gt;</pre>
