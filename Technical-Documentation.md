@@ -925,7 +925,15 @@ REACT_APP_TRACKER_DATA_CENTER_PROD=<your-production-data-center>
 
 ## Application release
 To release a new application version was decided that, as pre-requisite, the code should be committed on the dev branch, then do a PR so that the main branch is updated with the latest changes.
+The first step is to remove the main branch protection to allow the release to go through, to do that:
+
+1. Click on the "Settings" option next to the "Insights".
+2. Go to the "Branches" option and edit the "main" branch
+3. Check the option "Require a pull request before merging" and verify that it's not checked.
+4. Save the changes
+
 To start the release process the user should have a GITHUB_TOKEN, to create one follow these steps (if the user already has one he can skip the step):
+
 1. Go to your github.com account
 2. Click on the account avatar and go to the "Settings" option
 3. Click on the last option "Developer Settings"
@@ -960,7 +968,7 @@ If a step fails, for example due to a unit test not passing, the process stops a
 If the process executes successfully should be seen a message on the terminal window like the following one:
 <pre class="p1">echo Successfully released sap-customer-data-cloud-toolkit v1.0.1 to cx-servicesautomation/cdc-tools-chrome-extension.</pre>
 <p class="p1">
-  <span class="s1">Additionally, the new release should appear on <a href="https://github.tools.sap/cx-servicesautomation/cdc-tools-chrome-extension/releases" rel="nofollow">https://github.tools.sap/cx-servicesautomation/cdc-tools-chrome-extension/releases</a>
+  <span class="s1">Additionally, the new release should appear on <a href="https://github.com/SAP/sap-customer-data-cloud-toolkit/releases/" rel="nofollow">https://github.com/SAP/sap-customer-data-cloud-toolkit/releases/</a>
   
 
 
@@ -974,7 +982,7 @@ If the process executes successfully should be seen a message on the terminal wi
 The steps below describe how to download and install the SAP Customer Data Cloud toolkit Chrome extension.
 
 1. Navigate to the releases page to download the latest release:
-[https://github.tools.sap/SAP/sap-customer-data-cloud-toolkit/releases](https://github.tools.sap/sap/sap-customer-data-cloud-toolkit/releases)
+[https://github.com/SAP/sap-customer-data-cloud-toolkit/releases/](https://github.com/SAP/sap-customer-data-cloud-toolkit/releases/)
 
 2. Expand the **`Assets`** and click **sap-customer-data-cloud-toolkit-&lt;version&gt;.zip** to download the file
 
