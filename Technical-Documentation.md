@@ -219,6 +219,9 @@ Also exports the functions below that are called in the copyConfigurationExtende
   * getAvailableTargetSites, where siteFinderPaginated getFirstPage and getNextPage functions are performed;
   * getCurrentSiteInformation and getTargetSiteInformation, where ConfigManager getSiteInformation function is performed.
 
+
+
+
 The global state consists in:
 
   * A currentSiteApiKey property, that is initialised from the current api key present in the URL when the component loads;
@@ -232,7 +235,21 @@ The global state consists in:
   * A currentSiteInformation object, that is used to store the api key and base domain of the current site;
   * An isTargetInfoLoading boolean property, used to monitor if the the request to obtain information about a target site is getting performed.
 
+### src/redux/importAccounts/importAccountsSlice.js:
+Used to manage applications's import accounts information as a global stae and export functions (reducers) to update it. Also exports the functions below that are called in the importAccounts component:
 
+  * getConfigurationTree, setConfigurations, where importAccounts getConfigurationTree and export options are performed;
+
+The global state consists in:
+
+  * A currentSiteApiKey property, that is initialised from the current api key present in the URL when the component loads;
+  * A configurations array, used to populate the configuration trees and update their checkboxes state;
+  * A parent node, used to get the node hier in the tree hierarchy;
+  * An errors array, used to store errors that may occur while getting or copying the configurations;
+  * An isLoading boolean property, used to monitor when the creation process is getting executed;
+  * A showSuccessMessage boolean property, used to control the show success dialog on exporting;
+  * A currentSiteInformation object, that is used to store the api key and base domain of the current site;
+  * A selectedConfiguration array, used to populate the configuration tree and update their checkboxes statate from the search input;
 
 ### src/redux/siteDeployerCopyConfiguration/siteDeployerCopyConfigurationSlice.js
 Used to manage application’s site deployer copy configuration information as global state and export functions (reducers) to update it.
@@ -423,7 +440,19 @@ To integrate the copy configuration feature with the site deployer feature, this
 ### src/components/dataflow-settings/dataflow-settings.component.jsx
 This component was implemented to allow the definition of new values for Dataflows variables when these are copied both in copy-configuration-extended.component.jsx and in copy-configuration-dialog.component.jsx. This component is rendered in the configuration-tree.component.jsx, when the configuration tree contains a node for a root configuration with at least one of its branches containing an array called "variables" and has its checkbox checked. 
 
+### src/routes/import-accounts/import-accounts.component.jsx
+This is the Import Accounts page main CompositionEvent. It consists of a container for displaying the schemas, preferences and communications information, an input to search those configurations and a dropdown container to select the account type. 
+Inside the Schema nodes ( profile, data, internal) there are dropdowns to select the property the schema will have when exporting. 
+It also has a button to export the selected configurations and a dialog to show the success message after exporting.
 
+### src/components/import-accounts-configuration-tree/import-accounts-configuration-tree.component.jsx
+This component is used to recursively display a configuration tree and its branches. It is used in the import-accounts-configuration-tree.component.jsx.
+
+### src/components/search-schena-input/search-schema-input.component.jsx
+This component is used to allow the search for specific configurations.
+
+### src/components/schema-property-type/schema-property-type.component.jsx
+This component is used to change the property of the parent node and the children node.
 
 ### cypress/component/<a href="http://component_site_deployer_tests.cy">componentSiteDeployerTests.cy</a>.js
 Cypress file with Site Deployer component tests implementation.
