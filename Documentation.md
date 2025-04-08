@@ -226,3 +226,4 @@ The import data functionality can be used to streamline the data import process.
 
 ![importData](https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/docs/wiki/assets/End_User_Documentation/ImportData/ImportData.png)
             
+![ImportData](https://github.com/user-attachments/assets/80b3f866-11bf-4dc5-9396-675362399602)
