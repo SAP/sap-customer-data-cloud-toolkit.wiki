@@ -892,9 +892,44 @@ The *Info* class reads all the "copiable" properties of a site.
 It has a *public* method "get" that calls all the configuration classes to read the "copiable" properties they are responsible for and returns a structure with the existing properties. This structure will be used by the UI to generate the configurations checkboxes tree.
 
 
+### Import Data
+
+The Import Data is responsible for allowing users to effortlessly generate CSV files based on schema fields for lite or full accounts through a user-friendly interface. Once the CSV is populated with the data to be imported, use the second section of the feature and easily point to the Azure repository and import accounts based on the CSV file and account type.
+
+#### Deploy And Import
+
+Deploy and import feature is responsible for deploying the dataflow consists of various interconnected steps, leveraging transformations, external data sources, and CDC APIs.
+Azure Blob Storage serves as the file server for this phase, with plans to incorporate support for additional file servers in future phases. 
+The dataflow is fully compatible with CSV file templates from the CDC toolkit, enabling IT administrators to import accounts seamlessly without requiring coding. Data must adhere to the formatting specifications outlined by CDC for successful integration.
+
+##### Dataflow for Full Account Creation in CDC from CSV File
+
+This will outline the dataflow designed for importing Full Accounts into a CDC (Customer Data Cloud) system. The solution reads CSV files from a File Server, processes the data, and upsert Full Accounts in the CDC system using the accounts.importFullAccount endpoint.
+
+Steps:
+* Read CSV files stored on Azure Blob Storage.
+* Transform the raw data into CDC-compatible structures.
+* Check for existing accounts in CDC using unique identifier UID present in the file.
+* Create or update accounts as needed.
+* Throw error if the match is not found for the UID.
+* Log and handle errors in account processing.
+* Write failed records to an error file.
+* Save successful or errored records to designated storage.
+
+##### Dataflow for Full Account Creation in CDC from CSV File
+This will outline the dataflow designed for importing Lite Accounts into a CDC (Customer Data Cloud) system. The solution reads CSV files from an Azure File Server, processes the data, and creates Lite Accounts in the CDC system using the accounts.importLiteAccount endpoint.
+
+Steps:
+* JSON files containing Lite Account details are hosted on a file server.
+* The CDC solution retrieves the files based on a predefined schedule or event trigger.
+* Validate the JSON structure and required fields to ensure completeness.
+* Map the Lite Account attributes from the JSON file to the CDC platform schema.
+* Create a new Lite Account if it does not exist in the CDC platform.
+* Update existing Lite Account records (identified by email) with changes from the JSON file.
+* Log errors encountered during ingestion, validation, or upsert operations.
 
 ### Site Finder Paginated
-The SiteFinderPaginated service is responsible to get all the sites the user have access to. The user can have access to a big number of sites, so this service will get them in pages, a portion of data each time.
+The Site Finder Paginated service is responsible to get all the sites the user have access to. The user can have access to a big number of sites, so this service will get them in pages, a portion of data each time.
 
 It has a *public* method "getFirstPage" that will read all the partners the user have access to and returns the first page of data.
 It has a *public* method "getNextPage" that will read the next page of data. This method should be called successively until it returns undefined, which means all the data was read.
