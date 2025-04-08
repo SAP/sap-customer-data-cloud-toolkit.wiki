@@ -817,6 +817,7 @@ When copying the consent statement to a parent site all the data is copied; but 
 
 When copying the legal statement to a parent site all the data is copied, except the statements with the status *Historic*; no legal statements are copied to child sites. 
 
+Copying consents using copy configuration extended only works with the new consent solution.
 
 #### Communication topics
 The *Communication* class handles the copy of the channels and topics related data.
