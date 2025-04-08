@@ -252,10 +252,10 @@ After that the user is able to import the populated CSV files from their Azure r
 
 ![ImportData_SuccessMessage](https://github.com/user-attachments/assets/fd4807b8-9c39-4ef3-be47-fbc3fae964c0)
 
-7.1. If there is no more space on the partner for more dataflows, it will show an error describing that.
+7.1. If there is no more space on the partner for more dataflows, it will show the following error:
 
 ![ImportData_PartnerLimitError](https://github.com/user-attachments/assets/47d8e8f6-124f-45db-b22b-b685983ded96)
 
-7.2. If the user reaches the maximum allowed full extract jobs, it will show on the error popup
+7.2. If the user reaches the maximum allowed full extract jobs, it will show the following error:
 
 ![ImportData_SchedulerErrorMessage](https://github.com/user-attachments/assets/04295028-0607-485e-a3f5-356de67a3e03)
