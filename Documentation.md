@@ -221,8 +221,8 @@ When clicked it will format all the javascript inside all the Screen-Sets using 
 When the user enters a Screen-Set, the button will change it's name to "Prettify Javascript". The functionality will remain the same except it will only format the Screen-Set the user is on.
 
 # Import Data
-The import data functionality can be used to streamline the data import process. The user can generate CSV files based on schema fields for full or lite accounts.
-After that the user is able to import the populated CSV files from their Azure repository.
+The import data functionality can be used to streamline the data import process. CSV files can be generated based on schema fields for full or lite accounts.
+After that you are able to import the populated CSV files from your Azure repository.
 
 1. Open the **`Import Data`** tab on the main menu
             
@@ -232,30 +232,31 @@ After that the user is able to import the populated CSV files from their Azure r
 
 ![ImportData_DownloadTemplates](https://github.com/user-attachments/assets/a0179550-d8a9-44ae-b324-2e85c9d7a134)
 
-3. Choose the account type and the schema fields that the user wishes to download
+3. Choose the account type and the schema fields that you wish to download
 
 ![ImportData_GenerateTemplate](https://github.com/user-attachments/assets/839ff7d0-ac75-4264-b359-c2de75b70389)
 
-4. If the user can't find the specific schema it can search for it on the search tab
+4. If you can't find the specific schema, search for it on the search tab
 
 ![ImportData_SearchSchema](https://github.com/user-attachments/assets/521b8c6e-189d-4991-9440-c673fc3f4600)
 
-5. When the CSV finished generating, it should appear on the download tab.
+5. When the CSV has finished generating, it should appear on the download tab.
 
 ![ImportData_GenerateTemplateResult](https://github.com/user-attachments/assets/01b4a09a-f322-43a0-bc1a-55390c28663b)
 
-6. After populating the CSV file the user can then use the other functionality to import the accounts through the Azure Server provider by filling the text inputs with the correct Azure credentials and the file name that you wish to import.
+6. After populating the CSV file you can then use Server Import to import the accounts through the Azure Server provider by filling the text inputs with the correct Azure credentials and the file name you wish to import.
 
 ![ImportData_DeployDataflow](https://github.com/user-attachments/assets/4397f3f3-f042-44a6-b0c5-72ab41fd0a94)
 
-7. Lastly when all the mandatory inputs are filled, the user can click on the button "Import" and the id of the dataflow created and a link for the dataflow page will appear on the success popup.
+7. Lastly when all the mandatory inputs are filled, click on the "Import" button.
+ The id of the created dataflow and a link for the dataflow page will appear on the success popup.
 
 ![ImportData_SuccessMessage](https://github.com/user-attachments/assets/fd4807b8-9c39-4ef3-be47-fbc3fae964c0)
 
-7.1. If there is no more space on the partner for more dataflows, it will show the following error:
+7.1. If there is no more space on the partner for more dataflows, the following error will be shown:
 
 ![ImportData_PartnerLimitError](https://github.com/user-attachments/assets/47d8e8f6-124f-45db-b22b-b685983ded96)
 
-7.2. If the user reaches the maximum allowed full extract jobs, it will show the following error:
+7.2. If your partner reaches the maximum allowed full extract jobs, the following error will be shown:
 
 ![ImportData_SchedulerErrorMessage](https://github.com/user-attachments/assets/04295028-0607-485e-a3f5-356de67a3e03)
