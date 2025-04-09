@@ -898,7 +898,7 @@ The Import Data is responsible for allowing users to effortlessly generate CSV f
 
 #### Deploy And Import
 
-Deploy and import feature is responsible for deploying the dataflow consists of various interconnected steps, leveraging transformations, external data sources, and CDC APIs.
+Deploy and import feature is responsible for deploying the dataflow. It consists of various interconnected steps, leveraging transformations, external data sources, and using the CDC APIs endpoints.
 Azure Blob Storage serves as the file server for this phase, with plans to incorporate support for additional file servers in future phases. 
 The dataflow is fully compatible with CSV file templates from the CDC toolkit, enabling IT administrators to import accounts seamlessly without requiring coding. Data must adhere to the formatting specifications outlined by CDC for successful integration.
 
