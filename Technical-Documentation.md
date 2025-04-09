@@ -894,11 +894,11 @@ It has a *public* method "get" that calls all the configuration classes to read 
 
 ### Import Data
 
-The Import Data is responsible for allowing users to effortlessly generate CSV files based on schema fields for lite or full accounts through a user-friendly interface. Once the CSV is populated with the data to be imported, use the second section of the feature and easily point to the Azure repository and import accounts based on the CSV file and account type.
+The Import Data is responsible for allowing users to effortlessly generate CSV files based on schema fields for lite or full accounts through a user-friendly interface. Once the CSV is populated with the data to be imported, use the second section of the feature, choose the Azure repository and import accounts based on the CSV file and account type.
 
 #### Deploy And Import
 
-Deploy and import feature is responsible for deploying the dataflow. It consists of various interconnected steps, leveraging transformations, external data sources, and using the CDC APIs endpoints.
+Deploy and import feature is responsible for deploying the pre-built dataflow using the CSV generated previously and stored in your Azure Blob Storage. These dataflows are built to use the CSV, make the necessary transformations and create the accounts in CDC.
 Azure Blob Storage serves as the file server for this phase, with plans to incorporate support for additional file servers in future phases. 
 The dataflow is fully compatible with CSV file templates from the CDC toolkit, enabling IT administrators to import accounts seamlessly without requiring coding. Data must adhere to the formatting specifications outlined by CDC for successful integration.
 
@@ -907,16 +907,72 @@ The dataflow is fully compatible with CSV file templates from the CDC toolkit, e
 This will outline the dataflow designed for importing Full Accounts into a CDC (Customer Data Cloud) system. The solution reads CSV files from a File Server, processes the data, and upsert Full Accounts in the CDC system using the accounts.importFullAccount endpoint.
 
 Steps:
-* Read CSV files stored on Azure Blob Storage.
-* Transform the raw data into CDC-compatible structures.
-* Check for existing accounts in CDC using unique identifier UID present in the file.
-* Create or update accounts as needed.
+<details>
+<summary> Read CSV files stored on Azure Blob Storage. </summary>
+##### Ingest File from Azure Blob Storage
+* Step ID: azure.blob.
+* Type: datasource.read.azure.blob.
+* Purpose: Reads CSV files containing account data from Azure Blob Storage.
+* Parameters:	
+        * accountName: Azure Storage account name.
+	* accountKey: Securely stored access key.
+	* container: Storage container name.
+	* fileNameRegex: Regex to match relevant CSV files.
+	* blobPrefix: Blob path prefix.
+
+* Output: Pass the blob to the file parsing step.
+</details>
+<details>
+<summary> Transform the raw data into CDC-compatible structures. </summary>
+##### Parse CSV File
+* Step ID: file.parse.dsv
+* Type: file.parse.dsv
+* Purpose: Reads CSV files containing account data from Azure Blob Storage.
+* Parameters:	
+        * columnSeparator
+	* fileCharset: UTF-8.
+	* inferTypes: false
+	* Gigya.importaccount writer doesn’t support internal, address and custom identifiers as of Nov’24. So, a separate set account is used to update it after the import account.
+	* log responses
+
+* Error Handling: Redirect errored records to error handling steps.
+</details>
+<details>
+<summary> Check for existing accounts in CDC using unique identifier UID present in the file. </summary>
+##### Subscription Processing
+* Step ID: Transform to CDC Structure
+* Type: record.evaluate
+* Logic: A custom script transforms incoming data into CDC-compatible objects.
+* Output: Prepared records.
+* Key Functionalities:	
+        * Takes structured input and builds nested objects dynamically based on property paths
+	* Uses helper functions (buildNestedObject, mergeDeep) to handle nested data and array transformations.
+	* Outputs transformed payload for further processing.
+
+</details>
+<details>
+<summary> Create or update accounts as needed. </summary>
+##### Login ID Processing
+
+* Type: record.evaluate
+* Purpose:	
+      *	Process login identifiers within the record payload.
+      *	This step ensures that login identifiers are extracted, validated, and logged for further processing.
+* Script:
+      *	Parses login identifiers in the record.
+      *	Returns an updated record object.
+
+##### If UID is [Not] Present
+
+
+</details>
+
 * Throw error if the match is not found for the UID.
 * Log and handle errors in account processing.
 * Write failed records to an error file.
 * Save successful or errored records to designated storage.
 
-##### Dataflow for Full Account Creation in CDC from CSV File
+##### Dataflow for Lite Account Creation in CDC from CSV File
 This will outline the dataflow designed for importing Lite Accounts into a CDC (Customer Data Cloud) system. The solution reads CSV files from an Azure File Server, processes the data, and creates Lite Accounts in the CDC system using the accounts.importLiteAccount endpoint.
 
 Steps:
