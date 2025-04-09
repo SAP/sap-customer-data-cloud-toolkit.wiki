@@ -909,6 +909,7 @@ This will outline the dataflow designed for importing Full Accounts into a CDC (
 Steps:
 <details>
 <summary> Read CSV files stored on Azure Blob Storage. </summary>
+
 ##### Ingest File from Azure Blob Storage
 * Step ID: azure.blob.
 * Type: datasource.read.azure.blob.
@@ -924,6 +925,7 @@ Steps:
 </details>
 <details>
 <summary> Transform the raw data into CDC-compatible structures. </summary>
+
 ##### Parse CSV File
 * Step ID: file.parse.dsv
 * Type: file.parse.dsv
@@ -939,7 +941,9 @@ Steps:
 </details>
 <details>
 <summary> Check for existing accounts in CDC using unique identifier UID present in the file. </summary>
+
 ##### Subscription Processing
+
 * Step ID: Transform to CDC Structure
 * Type: record.evaluate
 * Logic: A custom script transforms incoming data into CDC-compatible objects.
@@ -952,6 +956,7 @@ Steps:
 </details>
 <details>
 <summary> Create or update accounts as needed. </summary>
+
 ##### Login ID Processing
 
 * Type: record.evaluate
@@ -962,15 +967,70 @@ Steps:
       *	Parses login identifiers in the record.
       *	Returns an updated record object.
 
-##### If UID is [Not] Present
 
 
 </details>
+<details>
+<summary>  Throw error if the match is not found for the UID. </summary>
 
-* Throw error if the match is not found for the UID.
-* Log and handle errors in account processing.
-* Write failed records to an error file.
-* Save successful or errored records to designated storage.
+##### If UID is [Not] Present
+
+* Type: conditional.branch
+* Purpose:	
+      *	Evaluate if the record contains a UID (Unique Identifier).
+      * Direct processing to appropriate steps based on the presence of the UID.
+
+* Parameters:
+      *	Condition:
+        * Checks if the field UID exists and is not null in the current record payload.
+      * If true:
+        * Next Step(s):
+        * Performs Account lookup.
+      * If false:
+        * Next Step(s): 
+        * Generates UID using Handle UID step.
+* Decision Points:
+      * Acts as a gateway for bifurcating records based on the presence of UID.
+
+</details>
+<details>
+<summary> Log and handle errors in account processing. </summary>
+
+##### Handle UID 
+
+* ID: Handle UID
+* Type: record.evaluate
+* Purpose: Ensures that each record is assigned a unique identifier (UID).
+* Key Functionalities:	
+       * Generates a UID if absent, using a custom hashing mechanism.
+       * Updates the record payload with the UID.
+</details>
+
+<details>
+<summary> Write failed records to an error file. </summary>
+
+##### Error Handling 
+        * Error File Creation
+          * Step ID: Error File
+          * Write invalid records to a CSV file for debugging.
+        * Azure Blob Writing
+          * Step ID: Write to Azure Blobs
+          * Save the error file to Azure Blob Storage for later analysis.
+</details>
+
+<details>
+<summary> Save successful or errored records to designated storage. </summary> 
+
+##### Account Creation/Update
+
+        * Step ID: gigya.importaccount
+	* Type: datasource.write.gigya.importaccount
+	* Logic:
+	   * Use the upsert import policy for creation or update.
+	   * Gigya.importaccount writer doesn’t support internal, address and custom identifiers as of Nov’24. So, a separate set account is used to update it after the import account.
+	   * Log responses.
+	* Error Handling: Redirect errored records to error handling steps.
+</details>
 
 ##### Dataflow for Lite Account Creation in CDC from CSV File
 This will outline the dataflow designed for importing Lite Accounts into a CDC (Customer Data Cloud) system. The solution reads CSV files from an Azure File Server, processes the data, and creates Lite Accounts in the CDC system using the accounts.importLiteAccount endpoint.
