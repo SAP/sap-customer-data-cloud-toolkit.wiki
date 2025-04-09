@@ -222,7 +222,7 @@ When the user enters a Screen-Set, the button will change it's name to "Prettify
 
 # Import Data
 The import data functionality can be used to streamline the data import process. CSV files can be generated based on schema fields for full or lite accounts.
-After that you are able to import the populated CSV files from your Azure repository.
+After that you are able to import the populated CSV files from your Azure repository, and import accounts to CDC, using our pre-built dataflows
 
 1. Open the **`Import Data`** tab on the main menu
             
