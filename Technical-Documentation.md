@@ -1131,7 +1131,9 @@ Steps:
   * Transformations and intermediate steps for debugging.
 
 </details>
+
 ### Site Finder Paginated
+
 The Site Finder Paginated service is responsible to get all the sites the user have access to. The user can have access to a big number of sites, so this service will get them in pages, a portion of data each time.
 
 It has a *public* method "getFirstPage" that will read all the partners the user have access to and returns the first page of data.
