@@ -1010,12 +1010,12 @@ Steps:
 <summary> Write failed records to an error file. </summary>
 
 ##### Error Handling 
-        * Error File Creation
-          * Step ID: Error File
-          * Write invalid records to a CSV file for debugging.
-        * Azure Blob Writing
-          * Step ID: Write to Azure Blobs
-          * Save the error file to Azure Blob Storage for later analysis.
+* Error File Creation
+  * Step ID: Error File
+  * Write invalid records to a CSV file for debugging.
+* Azure Blob Writing
+   * Step ID: Write to Azure Blobs
+   * Save the error file to Azure Blob Storage for later analysis.
 </details>
 
 <details>
@@ -1023,27 +1023,114 @@ Steps:
 
 ##### Account Creation/Update
 
-        * Step ID: gigya.importaccount
-	* Type: datasource.write.gigya.importaccount
-	* Logic:
-	   * Use the upsert import policy for creation or update.
-	   * Gigya.importaccount writer doesn’t support internal, address and custom identifiers as of Nov’24. So, a separate set account is used to update it after the import account.
-	   * Log responses.
-	* Error Handling: Redirect errored records to error handling steps.
+* Step ID: gigya.importaccount
+* Type: datasource.write.gigya.importaccount
+* Logic:
+  * Use the upsert import policy for creation or update.
+  * Gigya.importaccount writer doesn’t support internal, address and custom identifiers as of Nov’24. So, a separate set account is used to update it after the import account.
+  * Log responses.
+  * Error Handling: Redirect errored records to error handling steps.
 </details>
 
 ##### Dataflow for Lite Account Creation in CDC from CSV File
 This will outline the dataflow designed for importing Lite Accounts into a CDC (Customer Data Cloud) system. The solution reads CSV files from an Azure File Server, processes the data, and creates Lite Accounts in the CDC system using the accounts.importLiteAccount endpoint.
 
 Steps:
-* JSON files containing Lite Account details are hosted on a file server.
-* The CDC solution retrieves the files based on a predefined schedule or event trigger.
-* Validate the JSON structure and required fields to ensure completeness.
-* Map the Lite Account attributes from the JSON file to the CDC platform schema.
-* Create a new Lite Account if it does not exist in the CDC platform.
-* Update existing Lite Account records (identified by email) with changes from the JSON file.
-* Log errors encountered during ingestion, validation, or upsert operations.
+<details>
+<summary> JSON files containing Lite Account details are hosted on a file server.</summary>
 
+##### Azure Blob Storage Read
+* Action: Reads the CSV files matching the specified regex pattern from Azure Blob Storage.
+* Params:
+  * accountName: Azure account name.
+  * accountKey: Authentication key.
+  * container: Azure Blob container name.
+  * fileNameRegex: Regular expression for matching file names.
+
+</details>
+<details>
+<summary> The CDC solution retrieves the files based on a predefined schedule or event trigger.</summary>
+
+##### Parse CSV
+
+* Action: Parses the CSV file.
+* Params:
+  * columnSeparator: ,.
+  * fileCharset: UTF-8.
+
+</details>
+<details>
+<summary> Validate the JSON structure and required fields to ensure completeness.</summary>
+
+##### Transform to CDC Structure
+
+* Action: Transforms the parsed records to match the CDC schema.
+* Logic:
+  * Recursive function processes keys and builds nested objects if required.
+  * Ensures keys and values conform to CDC's expected structure.
+
+</details>
+<details>
+<summary> Map the Lite Account attributes from the JSON file to the CDC platform schema. </summary>
+
+##### Subscription Processing
+
+* ID: Subscriptions
+* Type: record.evaluate
+* Purpose: Processes subscription details for records, ensuring subscription status and metadata are updated.
+* Key Functionalities:
+  * Transforms input subscription objects by adding isSubscribed flags based on conditions.
+
+</details>
+
+<details>
+<summary> Create a new Lite Account if it does not exist in the CDC platform.</summary> 
+
+##### Build Payload
+
+* Action: Constructs a JSON payload for each input parameter for the accounts.importLiteAccount API.
+* Payload Fields:
+  * email: Extracted from the profile.email field.
+  * profile: User profile data.
+  * data: Custom user data.
+  * subscriptions: Subscription preferences.
+  * context: Additional contextual data, if present.
+
+
+</details>
+
+<details>
+<summary> Update existing Lite Account records (identified by email) with changes from the JSON file.</summary> 
+
+##### Api Call to CDC
+
+* API Endpoint: accounts.importLiteAccount.
+* Concurrency: Supports up to 10 concurrent API connections.
+* Params Mapping:
+  * Dynamically maps source fields to API parameters (e.g., email, profile, etc.).
+* Purpose: Create/ Update lite account in CDC.
+
+##### Success and Error Handling
+
+* Success Records:
+  * Transformed into a CSV file named Success_importLiteAccount_${now}.csv.
+  * Stored back into Azure Blob Storage.
+* Error Records:
+  * Captured into a CSV file named Error_LiteAccount_Upload_${now}.csv.
+  * Contains details for troubleshooting.
+  * Stored in Azure Blob Storage.
+
+</details>
+<details>
+<summary> Log errors encountered during ingestion, validation, or upsert operations.</summary> 
+
+##### Logging
+
+* Logs:
+  * Import request and response for success and failure scenarios.
+  * Transformations and intermediate steps for debugging.
+
+</details>
 ### Site Finder Paginated
 The Site Finder Paginated service is responsible to get all the sites the user have access to. The user can have access to a big number of sites, so this service will get them in pages, a portion of data each time.
 
