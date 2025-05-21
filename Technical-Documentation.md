@@ -1132,6 +1132,39 @@ Steps:
 
 </details>
 
+### Version Control
+
+The version control service enables to manage and track CDC configuration changes using Github. Any changes made on the features of the Gigya product are recorded and backed up on the github by creating a branch with the apikey of the specific site and that way the user can then revert to the previous changes or can create more backups with the changes made in Gigya.
+It backs up all the features that are already being copied or used in the copy configuration feature.
+
+#### Version Control Manager
+
+The Version Control Manager class is an interface that servers all the calls related to the version control tool that the user decides to use (ex: Github, bitbucket...).
+
+The class is responsible for the calls, read/write made to the version control that are used to connect the data that comes from the CDC and vice-versa.
+
+The method validateVersionControlCredentials() is responsible checking if the user is authenticated in the respected version control, meaning it will check the owner, the developer key for that version control and if the repository exists.
+After the user passes that verification the method getCommits(apiKey) will read the commits that exits in the repository. If there are none, a message will be displayed saying that there are no commits, if they exist the commits will be displayed in a table with the time and message of the commit with a button for the user to revert to the previous version of that commit.
+When the user decides to create a backup, the public method storeCdcDataInVersionControl will create a branch with the site apikey as the branch name and will check the changes made by the user, if it's the first commit it will backup all the features if not it will only backup the features that suffered changes by the user.
+
+##### Features that are being backed up on the Version Control
+
+* WebSdk
+* Dataflow
+* Emails
+* Policies
+* Rba
+* RiskAssessment
+* Schema
+* ScreenSets
+* Sms
+* Channel
+* Topic
+* Webhook
+* Consent
+* Social
+* Recaptcha
+
 ### Site Finder Paginated
 
 The Site Finder Paginated service is responsible to get all the sites the user have access to. The user can have access to a big number of sites, so this service will get them in pages, a portion of data each time.
