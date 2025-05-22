@@ -288,4 +288,10 @@ In the screenshot below, all files have been backed up, since It's the first tim
 
 ![Success message Backup](https://raw.githubusercontent.com/SAP/sap-customer-data-cloud-toolkit/refs/heads/main/docs/wiki/assets/End_User_Documentation/VersionControl/Version_Control_success_backup.jpg)
 
-6.
+6. To revert to a certain backup, click the Revert button of the desired backup.
+
+https://raw.githubusercontent.com/SAP/sap-customer-data-cloud-toolkit/refs/heads/main/docs/wiki/assets/End_User_Documentation/VersionControl/Version_Control_VersionList.jpg
+
+7. If the revert is successfull, a success message will appear.
+
+![restore success](https://raw.githubusercontent.com/SAP/sap-customer-data-cloud-toolkit/refs/heads/main/docs/wiki/assets/End_User_Documentation/VersionControl/Version_Control_successRestore.jpg)
