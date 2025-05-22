@@ -269,3 +269,13 @@ Version Control: Improves flexibility and control by giving the ability to manag
 1. Open the **`Version Control`** tab on the main menu
 
 ![Tabs](https://raw.githubusercontent.com/SAP/sap-customer-data-cloud-toolkit/refs/heads/main/docs/wiki/assets/End_User_Documentation/VersionControl/Version_Control_Tab.jpg)
+
+2. Input your credentials
+![Credentials](https://raw.githubusercontent.com/SAP/sap-customer-data-cloud-toolkit/refs/heads/main/docs/wiki/assets/End_User_Documentation/VersionControl/Version_Control_Credentials_Error.jpg)
+
+3. If the entered credentials are correct, you will set a list of the backups done.
+![Version list](https://raw.githubusercontent.com/SAP/sap-customer-data-cloud-toolkit/refs/heads/main/docs/wiki/assets/End_User_Documentation/VersionControl/Version_Control_VersionList.jpg)
+
+4. To create a backup, click the "Create backup" button. This will create a branch in github.
+A pop up with the files that have been changed since the last backup will be shown.
+![](https://raw.githubusercontent.com/SAP/sap-customer-data-cloud-toolkit/refs/heads/main/docs/wiki/assets/End_User_Documentation/VersionControl/Version_Control_features_backup.jpg)
