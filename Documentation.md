@@ -263,7 +263,7 @@ After that you are able to import the populated CSV files from your Azure reposi
 
 
 
-# Verstion Control
+# Version Control
 Version Control: Improves flexibility and control by giving the ability to manage and track CDC configuration changes using Github. It allows users to back up configurations, monitor changes, and restore to previous versions when needed. This functionality allows clients to analyze configuration changes, identify causes of behavioral changes, and roll back to previous versions.
 
 1. Open the **`Version Control`** tab on the main menu
@@ -271,17 +271,21 @@ Version Control: Improves flexibility and control by giving the ability to manag
 ![Tabs](https://raw.githubusercontent.com/SAP/sap-customer-data-cloud-toolkit/refs/heads/main/docs/wiki/assets/End_User_Documentation/VersionControl/Version_Control_Tab.jpg)
 
 2. Input your credentials
+
 ![Credentials](https://raw.githubusercontent.com/SAP/sap-customer-data-cloud-toolkit/refs/heads/main/docs/wiki/assets/End_User_Documentation/VersionControl/Version_Control_Credentials_Error.jpg)
 
 3. If the entered credentials are correct, you will set a list of the backups done.
+
 ![Version list](https://raw.githubusercontent.com/SAP/sap-customer-data-cloud-toolkit/refs/heads/main/docs/wiki/assets/End_User_Documentation/VersionControl/Version_Control_VersionList.jpg)
 
 4. To create a backup, click the "Create backup" button. This will create a branch in github.
 A pop up with the files that have been changed since the last backup will be shown.
 In the screenshot below, all files have been backed up, since It's the first time doing a backup.
+
 ![](https://raw.githubusercontent.com/SAP/sap-customer-data-cloud-toolkit/refs/heads/main/docs/wiki/assets/End_User_Documentation/VersionControl/Version_Control_features_backup.jpg)
 
 5. If the backup is done successfully, a success messaage is triggered.
+
 ![Success message Backup](https://raw.githubusercontent.com/SAP/sap-customer-data-cloud-toolkit/refs/heads/main/docs/wiki/assets/End_User_Documentation/VersionControl/Version_Control_success_backup.jpg)
 
 6.
