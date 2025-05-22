@@ -278,4 +278,10 @@ Version Control: Improves flexibility and control by giving the ability to manag
 
 4. To create a backup, click the "Create backup" button. This will create a branch in github.
 A pop up with the files that have been changed since the last backup will be shown.
+In the screenshot below, all files have been backed up, since It's the first time doing a backup.
 ![](https://raw.githubusercontent.com/SAP/sap-customer-data-cloud-toolkit/refs/heads/main/docs/wiki/assets/End_User_Documentation/VersionControl/Version_Control_features_backup.jpg)
+
+5. If the backup is done successfully, a success messaage is triggered.
+![Success message Backup](https://raw.githubusercontent.com/SAP/sap-customer-data-cloud-toolkit/refs/heads/main/docs/wiki/assets/End_User_Documentation/VersionControl/Version_Control_success_backup.jpg)
+
+6.
