@@ -454,6 +454,18 @@ This component is used to allow the search for specific configurations.
 ### src/components/schema-property-type/schema-property-type.component.jsx
 This component is used to change the property of the parent node and the children node.
 
+### src/routes/version-control/version-control.component.jsx
+
+This is the main component for the Version Control page. It provides a user interface for managing version control operations such as creating backups, reverting changes, and synchronizing configurations. The page includes:
+
+* Input Fields: For entering GitHub credentials (owner, token, and repository name).
+
+* Backup Button: Allows users to create a backup of the current site configurations.
+
+* Version List Table: Displays a list of commits with options to revert changes.
+
+* Dialogs: Includes a dialog for confirming backups and displaying success or error messages.
+
 ### cypress/component/<a href="http://component_site_deployer_tests.cy">componentSiteDeployerTests.cy</a>.js
 Cypress file with Site Deployer component tests implementation.
 
