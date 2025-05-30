@@ -466,6 +466,83 @@ This is the main component for the Version Control page. It provides a user inte
 
 * Dialogs: Includes a dialog for confirming backups and displaying success or error messages.
 
+
+### src/redux/versionControl/versionControlSlice.js
+
+This Redux slice manages the state for the Version Control feature. It includes:
+
+* State Management: Tracks commits, GitHub credentials, repository details, and errors.
+* Reducers: Handles actions such as setting credentials, clearing commits, and updating the state during operations.
+* Async Thunks: Implements asynchronous operations for fetching commits, preparing files for updates, and validating credentials.
+
+### src/services/versionControl/versionControlService.js
+
+This service acts as the main logic layer for the Version Control feature. It provides methods to:
+
+* Fetch Configurations: Retrieve the current configurations from CDC.
+* Apply Commit Configurations: Apply configurations from a specific commit to CDC.
+* Prepare Files for Update: Prepare configuration files for updates by comparing them with the GitHub repository.
+* Backup Configurations: Store CDC configurations in the GitHub repository.
+
+### src/services/versionControl/versionControlManager/versionControlManager.js
+
+This is the base class for version control managers. It defines the structure for interacting with version control systems and includes abstract methods such as:
+
+* getCommitFiles(): Retrieve files from a specific commit.
+* storeCdcDataInVersionControl(): Store CDC configurations in the version control system.
+* validateCredentials(): Validate the credentials for the version control system.
+
+### src/services/versionControl/versionControlManager/github.js
+
+This class extends VersionControlManager to implement GitHub-specific functionality. It includes:
+
+* Branch Management: Methods to list branches, create branches, and check branch existence.
+* Commit Management: Methods to fetch commits, retrieve commit files, and update files in a single commit.
+* File Content Management: Methods to fetch and update file content in the GitHub repository.
+
+### src/services/versionControl/versionControlManager/versionControlProviderFactory.js
+
+This factory class provides instances of version control providers based on the specified type. For example:
+
+* Returns an instance of Octokit for GitHub.
+* Throws an error for unsupported version control systems.
+
+### src/services/versionControl/versionControlManager/versionControlFactory.js
+
+This factory class creates instances of version control managers based on the specified type. For example:
+
+* Returns an instance of GitHub for GitHub-based version control.
+* Throws an error for unsupported version control systems.
+
+src/services/versionControl/dataSanitization.js
+
+This utility module provides functions to sanitize configuration data before storing it in the version control system. It includes:
+
+* removeIgnoredFields(): Removes specified fields from an object.
+* cleanEmailResponse(): Cleans unnecessary fields from email configuration responses.
+* cleanResponse(): Cleans unnecessary fields from general configuration responses.
+
+### src/services/versionControl/utils.js
+
+This utility module provides helper functions for version control operations. It includes:
+
+* createOptions(): Creates options for version control operations.
+* extractConsentIdsAndLanguages(): Extracts consent IDs and languages from preferences.
+* generateFileObjects(): Generates file objects from configuration data.
+* skipForChildSite(): Determines whether a file can be copied for a child site.
+
+### src/routes/version-control/version-control.styles.js
+
+This file contains the styles for the Version Control page. It defines the CSS-in-JS styles used in the VersionControlComponent to ensure consistent design and layout.
+
+### src/services/versionControl/cdcService.js
+
+This service interacts with the CDC to fetch and apply configurations. It includes:
+
+* Fetching Configurations: Retrieves configurations such as schemas, policies, and consents from the CDC.
+* Applying Configurations: Applies configurations from a commit to CDC.
+* Error Handling: Logs and handles errors during configuration operations.
+
 ### cypress/component/<a href="http://component_site_deployer_tests.cy">componentSiteDeployerTests.cy</a>.js
 Cypress file with Site Deployer component tests implementation.
 
