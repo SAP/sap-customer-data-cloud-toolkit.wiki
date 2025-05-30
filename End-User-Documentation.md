@@ -267,7 +267,7 @@ After that you are able to import the populated CSV files from your Azure reposi
 
 The Version Control feature within the SAP Customer Data Cloud Toolkit extension improves flexibility and control by giving the ability to manage and track CDC configuration changes using Github. It allows users to back up configurations, monitor changes, and restore to previous versions when needed. This functionality allows clients to analyze configuration changes, identify causes of behavioral changes, and roll back to previous versions.
 
-## Key Features
+Key Features
 
 * Track Changes: Monitor changes of configurations across the Customer Data Cloud ecosystem.
 
@@ -276,6 +276,24 @@ The Version Control feature within the SAP Customer Data Cloud Toolkit extension
 * Revert Configurations: Revert to previous configurations in case of errors or exploratory changes.
 
 * Version Control for Configurations: New functionality to store configurations in version control repositories, enabling better management and tracking of changes.
+
+Setup Instructions
+
+Prerequisites
+
+* Repository Account (e.g., Github): A repository account to access its functionalities.
+
+* Access Token: Required for access with appropriate repository credentials.
+
+* Main Branch: Required to use as a reference so other branches can be created and store the configurations.
+
+Limitations
+
+* On child Api keys, it is not possible to save configurations related to Social Identities, Data Flow, Webhooks, and Risk-Based Authentication. To save this configurations, use the parent Api Key
+
+Important Notes
+
+* While checking modifications, this feature ignores certain fields such as callId, time, version and lastModified. These fields are not considered in the change tracking process as they do not affect the configuration logic. This helps in focusing on substantial changes that impact the system's behavior.
 
 1. Open the **`Version Control`** tab on the main menu
 
