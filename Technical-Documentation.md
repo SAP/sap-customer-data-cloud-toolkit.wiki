@@ -1165,6 +1165,36 @@ When the user decides to create a backup, the public method storeCdcDataInVersio
 * Social
 * Recaptcha
 
+Backup Process
+
+1. Fetch Configurations:
+* The system retrieves the current configurations from CDC using the fetchCDCConfigs method.
+
+2. Prepare Files:
+* The configurations are converted into JSON files and sanitized to remove unnecessary fields.
+
+3. Commit to GitHub:
+* The files are committed to the GitHub repository with a user-defined commit message.
+
+Revert Process
+
+1. Select Commit:
+* The user selects a specific commit from the GitHub repository.
+
+2. Fetch Files:
+* The system retrieves the files from the selected commit using the getCommitFiles method.
+
+3. Apply Configurations:
+* The configurations are applied to CDC using the applyCommitConfig method.
+
+Error Handling
+
+* Validation Errors: The system validates the GitHub credentials and repository details before performing any operations.
+
+* Commit Errors: If an error occurs during the commit process, the system logs the error and provides detailed feedback to the user.
+
+* Revert Errors: If an error occurs during the revert process, the system logs the error and provides detailed feedback to the user.
+
 ### Site Finder Paginated
 
 The Site Finder Paginated service is responsible to get all the sites the user have access to. The user can have access to a big number of sites, so this service will get them in pages, a portion of data each time.
