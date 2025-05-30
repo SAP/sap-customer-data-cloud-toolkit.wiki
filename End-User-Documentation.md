@@ -264,7 +264,8 @@ After that you are able to import the populated CSV files from your Azure reposi
 
 
 # Version Control
-Version Control: Improves flexibility and control by giving the ability to manage and track CDC configuration changes using Github. It allows users to back up configurations, monitor changes, and restore to previous versions when needed. This functionality allows clients to analyze configuration changes, identify causes of behavioral changes, and roll back to previous versions.
+
+The Version Control feature within the SAP Customer Data Cloud Toolkit extension improves flexibility and control by giving the ability to manage and track CDC configuration changes using Github. It allows users to back up configurations, monitor changes, and restore to previous versions when needed. This functionality allows clients to analyze configuration changes, identify causes of behavioral changes, and roll back to previous versions.
 
 1. Open the **`Version Control`** tab on the main menu
 
